@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "organize-whatsapp-website-sheet-orders",
+    "field": "body_ar",
+    "old": "لو متجرك وصل لمرحلة الأوردرات فيها متفرقة والمخزون مش مظبوط،",
+    "new": "وده نفس المبدأ اللي بنينا بيه متجر [Original Software](/ar/projects/original-software): الدفع والتسليم الرقمي وإدارة المتجر كلها من لوحة تحكم واحدة.\n\nلو متجرك وصل لمرحلة الأوردرات فيها متفرقة والمخزون مش مظبوط،"
+  },
+  {
+    "slug": "organize-whatsapp-website-sheet-orders",
+    "field": "body",
+    "old": "If your orders are scattered and your stock is not accurate,",
+    "new": "It is the same principle behind the [Original Software](/projects/original-software) store we built: checkout, digital delivery and the whole store run from one admin dashboard.\n\nIf your orders are scattered and your stock is not accurate,"
+  },
+  {
+    "slug": "website-or-mobile-app-or-custom-software",
+    "field": "body_ar",
+    "old": "لاختبار الطلب قبل الالتزام بتطبيق كامل.",
+    "new": "لاختبار الطلب قبل الالتزام بتطبيق كامل. ومن أمثلة هذا النهج منصة [Etqan Tutor](/ar/projects/etqan-tutor) التي بنيناها لإدارة الأكاديميات، فهي تعمل على الويب وتُثبَّت على الهواتف وأجهزة الكمبيوتر دون متجر تطبيقات."
+  },
+  {
+    "slug": "website-or-mobile-app-or-custom-software",
+    "field": "body",
+    "old": "test demand before committing to\na full app.",
+    "new": "test demand before committing to\na full app. One example of this approach is [Etqan Tutor](/projects/etqan-tutor), the academy management platform we built: it runs on the web and installs on phones and computers without an app store."
+  },
+  {
+    "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+    "field": "body_ar",
+    "old": "ولترتيب المزايا التي تحتاجها في النسخة الأولى،",
+    "new": "وتكييف اللغة ووسائل الدفع مع السوق هو ما طبّقناه في متجر [Original Software](/ar/projects/original-software) في العراق: واجهة عربية أولًا مع الإنجليزية والكردية، والتسعير بالعملة المحلية، ودفع محلي عبر Zain Cash وFIB إلى جانب فيزا وماستركارد.\n\nولترتيب المزايا التي تحتاجها في النسخة الأولى،"
+  },
+  {
+    "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+    "field": "body",
+    "old": "To list the features you need in a first release,",
+    "new": "Adapting language and payment to the market is what we did in the [Original Software](/projects/original-software) store in Iraq: Arabic first with English and Kurdish, pricing in the local currency, and local payment through Zain Cash and FIB alongside Visa and Mastercard.\n\nTo list the features you need in a first release,"
+  },
+  {
+    "slug": "erp-crm-system-cost-small-business",
+    "field": "body_ar",
+    "old": "إذا كنت تقدّر تكلفة نظام ERP أو CRM",
+    "new": "ومن الأنظمة التي بنيناها [Etqan Tutor](/ar/projects/etqan-tutor)، وهو نظام يدير الأكاديمية كاملة في منصة واحدة: الاشتراكات والحضور وفواتير الأسر ورواتب المعلمين.\n\nإذا كنت تقدّر تكلفة نظام ERP أو CRM"
+  },
+  {
+    "slug": "erp-crm-system-cost-small-business",
+    "field": "body",
+    "old": "If you are weighing a custom CRM, ERP or internal tool,",
+    "new": "One system we built is [Etqan Tutor](/projects/etqan-tutor), which runs a whole academy in one platform: subscriptions, attendance, family invoicing and teacher payroll.\n\nIf you are weighing a custom CRM, ERP or internal tool,"
+  },
+  {
+    "slug": "website-development-cost-egypt-gulf",
+    "field": "body_ar",
+    "old": "وإذا أردت مناقشة مشروعك مع فريق يبني مواقع عربية وثنائية اللغة،",
+    "new": "ومن المواقع ثنائية اللغة التي بناها فريقنا موقع [Teslla Study](/ar/projects/teslla-study)، وهو موقع بالعربية والإنجليزية يرشد الطلاب العرب في التقديم إلى الجامعات التركية. وإذا أردت مناقشة مشروعك مع فريق يبني مواقع عربية وثنائية اللغة،"
+  },
+  {
+    "slug": "website-development-cost-egypt-gulf",
+    "field": "body",
+    "old": "If you would like to discuss it with a team",
+    "new": "One bilingual site our team built is [Teslla Study](/projects/teslla-study), an Arabic and English site that guides Arab students applying to universities in Türkiye. If you would like to discuss it with a team"
+  },
+  {
+    "slug": "mobile-app-development-cost-egypt-gulf",
+    "field": "body_ar",
+    "old": "ويمكنك أيضًا معرفة المزيد عن طريقة عملنا في صفحة",
+    "new": "وقبل تأسيس إتقان، بنى مؤسسنا بصفته مهندس React Native تطبيق [Hawadeet](/ar/projects/hawadeet) المنشور على App Store وGoogle Play، وتطبيق [Tazakka](/ar/projects/tazakka) المنشور على Google Play. ويمكنك أيضًا معرفة المزيد عن طريقة عملنا في صفحة"
+  },
+  {
+    "slug": "mobile-app-development-cost-egypt-gulf",
+    "field": "body",
+    "old": "You can also read more about how we work on our",
+    "new": "Before founding ETQAN, our founder built, as a React Native engineer, the [Hawadeet](/projects/hawadeet) app, published on the App Store and Google Play, and the [Tazakka](/projects/tazakka) app on Google Play. You can also read more about how we work on our"
+  },
+  {
+    "slug": "flutter-vs-react-native",
+    "field": "body_ar",
+    "old": "كما بنى فريقنا تطبيق Hawadeet،",
+    "new": "كما بنى فريقنا تطبيق [Hawadeet](/ar/projects/hawadeet)،"
+  },
+  {
+    "slug": "flutter-vs-react-native",
+    "field": "body",
+    "old": "built Hawadeet, an Arabic social app",
+    "new": "built [Hawadeet](/projects/hawadeet), an Arabic social app"
+  },
+  {
+    "slug": "7-signs-your-store-outgrew-spreadsheets",
+    "field": "body_ar",
+    "old": "لو لقيت شغلك بيتكرر في أغلب العلامات دي، تقدر [تتواصل مع إتقان]",
+    "new": "ولما المتجر يكبر، الدفع والتسليم وإدارة الطلبات بيحتاجوا مكان واحد، وده اللي بنيناه في متجر [Original Software](/ar/projects/original-software) اللي بيتدار كله من لوحة تحكم واحدة.\n\nلو لقيت شغلك بيتكرر في أغلب العلامات دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "7-signs-your-store-outgrew-spreadsheets",
+    "field": "body",
+    "old": "If you see your work repeating in most of these signs, you can [get in touch with Etqan]",
+    "new": "When a store grows, checkout, delivery and order handling need one place, which is what we built into the [Original Software](/projects/original-software) store, run entirely from one admin dashboard.\n\nIf you see your work repeating in most of these signs, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "لو حاسس إن شغلك وصل للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "وده نفس النوع من الأنظمة اللي بنيناه في [Etqan Tutor](/ar/projects/etqan-tutor): الاشتراكات والحضور وفواتير الأسر ورواتب المدرسين في نظام واحد للأكاديمية.\n\nلو حاسس إن شغلك وصل للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "If you feel your business has reached that stage, you can [get in touch with Etqan]",
+    "new": "It is the same kind of system we built in [Etqan Tutor](/projects/etqan-tutor): subscriptions, attendance, family invoicing and teacher payroll in one system for an academy.\n\nIf you feel your business has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "academy-schedule-and-classes-management",
+    "field": "body_ar",
+    "old": "لو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "في [Etqan Tutor](/ar/projects/etqan-tutor)، المنصة اللي بنيناها للأكاديميات، الاشتراك هو اللي بيولّد الحصص والحضور بيتسجل للطالب والمدرس، وعليها شغالة أكاديمية [Qalamy](/ar/projects/qalamy-academy).\n\nلو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "academy-schedule-and-classes-management",
+    "field": "body",
+    "old": "If your academy has reached that stage, you can [get in touch with Etqan]",
+    "new": "In [Etqan Tutor](/projects/etqan-tutor), the academy platform we built, subscriptions generate the sessions and attendance is recorded for students and teachers, and [Qalamy Academy](/projects/qalamy-academy) runs on it.\n\nIf your academy has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "what-is-api-and-system-integration-simple-explanation",
+    "field": "body_ar",
+    "old": "لو عايز تتكلم عن ربط أنظمتك، تقدر [تتواصل مع إتقان]",
+    "new": "ومثال على الربط ده متجر [Original Software](/ar/projects/original-software) اللي بنيناه، والعميل بيدفع فيه محليًا بـ Zain Cash وFIB والفيزا والماستركارد.\n\nلو عايز تتكلم عن ربط أنظمتك، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "what-is-api-and-system-integration-simple-explanation",
+    "field": "body",
+    "old": "If you want to talk about integrating your systems, you can [get in touch with Etqan]",
+    "new": "One example is the [Original Software](/projects/original-software) store we built, where customers pay locally with Zain Cash, FIB, Visa or Mastercard.\n\nIf you want to talk about integrating your systems, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "teacher-accounts-and-payouts-for-online-academies",
+    "field": "body_ar",
+    "old": "لو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "وده اللي بيعمله [Etqan Tutor](/ar/projects/etqan-tutor)، منصة الأكاديميات اللي بنيناها: حضور المدرس بيتسجل، ورواتب المدرسين في نفس النظام، وللمدرسين بوابة خاصة بيهم.\n\nلو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "teacher-accounts-and-payouts-for-online-academies",
+    "field": "body",
+    "old": "If your academy has reached that stage, you can [get in touch with Etqan]",
+    "new": "This is what [Etqan Tutor](/projects/etqan-tutor), the academy platform we built, does: teacher attendance is recorded, teacher payroll sits in the same system, and teachers have their own portal.\n\nIf your academy has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "difference-between-erp-and-crm",
+    "field": "body_ar",
+    "old": "لو مش متأكد شغلك محتاج إيه منهم، تقدر [تتواصل مع إتقان]",
+    "new": "ومثال على الاتنين مع بعض [Etqan Tutor](/ar/projects/etqan-tutor) اللي بنيناه: جوه الأكاديمية بيدير الحضور ورواتب المدرسين، ومع الأسر بيدير الفواتير وتقارير التقدم اللي أولياء الأمور بيتابعوها.\n\nلو مش متأكد شغلك محتاج إيه منهم، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "difference-between-erp-and-crm",
+    "field": "body",
+    "old": "If you are not sure which one your work needs, you can [get in touch with Etqan]",
+    "new": "[Etqan Tutor](/projects/etqan-tutor), which we built, shows both sides together: inside the academy it runs attendance and teacher payroll, and with families it runs invoicing and the progress reports parents follow.\n\nIf you are not sure which one your work needs, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "لو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "وده اللي بنيناه في [Etqan Tutor](/ar/projects/etqan-tutor): حضور الطلاب والمدرسين وفواتير الأسر في مكان واحد، وعليه شغالة أكاديمية [Qalamy](/ar/projects/qalamy-academy).\n\nلو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "If your academy has reached that stage, you can [get in touch with Etqan]",
+    "new": "This is what we built in [Etqan Tutor](/projects/etqan-tutor): student and teacher attendance and family invoicing in one place, and [Qalamy Academy](/projects/qalamy-academy) runs on it.\n\nIf your academy has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "لو عايز تنظم شغل فريقك في نظام مخصص، تقدر [تتواصل مع إتقان]",
+    "new": "في [Etqan Tutor](/ar/projects/etqan-tutor) مثلًا، المنصة اللي بنيناها للأكاديميات، فيه أربع بوابات منفصلة: للإدارة والمدرس وولي الأمر والطالب.\n\nلو عايز تنظم شغل فريقك في نظام مخصص، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "If you want to organize your team's work in a custom system, you can [get in touch with Etqan]",
+    "new": "In [Etqan Tutor](/projects/etqan-tutor), for example, the academy platform we built, there are four separate portals: office, teacher, parent and student.\n\nIf you want to organize your team's work in a custom system, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "connect-store-inventory-whatsapp-in-one-system",
+    "field": "body_ar",
+    "old": "لو متجرك وصل للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "وعلى جانب المتجر، بنينا [Original Software](/ar/projects/original-software): متجر عربي أولًا بدفع محلي وتسليم رقمي، وكله بيتدار من لوحة تحكم واحدة.\n\nلو متجرك وصل للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "connect-store-inventory-whatsapp-in-one-system",
+    "field": "body",
+    "old": "If your store has reached that stage, you can [get in touch with Etqan]",
+    "new": "On the store side, we built [Original Software](/projects/original-software): an Arabic-first store with local payment and digital delivery, all run from one admin dashboard.\n\nIf your store has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "لو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "في [Etqan Tutor](/ar/projects/etqan-tutor)، المنصة اللي بنيناها للأكاديميات، الاشتراك هو اللي بيولّد الحصص، ورواتب المدرسين وفواتير الأسر في نفس النظام.\n\nلو أكاديميتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "If your academy has reached that stage, you can [get in touch with Etqan]",
+    "new": "In [Etqan Tutor](/projects/etqan-tutor), the academy platform we built, the subscription generates the sessions, and teacher payroll and family invoicing sit in the same system.\n\nIf your academy has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "ai-customer-conversation-summary-inside-crm",
+    "field": "body_ar",
+    "old": "لو عايز تشوف الفكرة على أرض الواقع، تقدر [تتواصل مع إتقان]",
+    "new": "وده نفس المبدأ اللي بنى بيه مؤسس إتقان منصة [Agentopia](/ar/projects/agentopia): شغل وكلاء الـ AI بيتراجع قبل ما يتحسب، وتعديل الملفات بيستنى موافقة.\n\nلو عايز تشوف الفكرة على أرض الواقع، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "ai-customer-conversation-summary-inside-crm",
+    "field": "body",
+    "old": "If you want to see the idea in practice, you can [get in touch with Etqan]",
+    "new": "It is the same principle ETQAN's founder built into [Agentopia](/projects/agentopia): work by AI agents is reviewed before it counts, and file edits wait for approval.\n\nIf you want to see the idea in practice, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "automation-for-small-business-how-to-start",
+    "field": "body_ar",
+    "old": "لو شركتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "new": "مثال بسيط من [Etqan Tutor](/ar/projects/etqan-tutor) اللي بنيناه: الاشتراك هو اللي بيولّد الحصص، بدل ما حد يكتبها بإيده.\n\nلو شركتك وصلت للمرحلة دي، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "automation-for-small-business-how-to-start",
+    "field": "body",
+    "old": "If your company has reached that stage, you can [get in touch with Etqan]",
+    "new": "A simple example from [Etqan Tutor](/projects/etqan-tutor), which we built: the subscription generates the sessions, instead of someone entering them by hand.\n\nIf your company has reached that stage, you can [get in touch with Etqan]",
+    "verify_live": true
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "إذا حاب تتكلم عن شغلك، تقدر [تتواصل مع إتقان]",
+    "new": "وعندنا في إتقان الطريقين: [Etqan Tutor](/ar/projects/etqan-tutor) منتج جاهز للأكاديميات، وجنبه نبني أنظمة مخصصة للشغل اللي ما يغطيه الجاهز.\n\nإذا حاب تتكلم عن شغلك، تقدر [تتواصل مع إتقان]",
+    "verify_live": true
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "If you would like to talk about your work, you can [get in touch with Etqan]",
+    "new": "At Etqan we do both: [Etqan Tutor](/projects/etqan-tutor) is a ready product for academies, and alongside it we build custom systems for work a ready product does not cover.\n\nIf you would like to talk about your work, you can [get in touch with Etqan]",
+    "verify_live": true
+  }
+]

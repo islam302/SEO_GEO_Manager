@@ -1,0 +1,16 @@
+[
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "لو عرفت نفسك في أكتر من علامة، ده معناه إن الأوردرات اتجمعت أكتر من قدرة الشيت، مش إنك غلطت في حاجة.",
+  "new": "لو عرفت نفسك في أكتر من علامة، ده معناه إن الأوردرات اتجمعت أكتر من قدرة الشيت، مش إنك غلطت في حاجة. ولو المشكلة عندك إن الأرقام على الشيت مش زي اللي على الرف، اقرا [ليه المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix) وإزاي تلاقي السبب.",
+  "reason": "Internal link to store-inventory-not-accurate-causes-and-fix (review linkmap: organize-whatsapp after 21/12). Apply only after it is public (2026-12-21 08:00Z)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body",
+  "old": "If you recognize more than one of these, it means your orders have outgrown what the spreadsheet can handle, not that you did something wrong.",
+  "new": "If you recognize more than one of these, it means your orders have outgrown what the spreadsheet can handle, not that you did something wrong. And if the numbers in your sheet do not match what is on the shelf, read [why your stock numbers are wrong](/blog/store-inventory-not-accurate-causes-and-fix) and how to find the cause.",
+  "reason": "Internal link to store-inventory-not-accurate-causes-and-fix (review linkmap). Apply only after it is public (2026-12-21 08:00Z)"
+ }
+]

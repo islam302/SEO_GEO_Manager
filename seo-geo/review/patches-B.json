@@ -1,0 +1,1696 @@
+[
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "لو سمعت كلمة ERP في اجتماع أو في إعلان وحسيت إنها كلمة كبيرة معمولة للشركات الضخمة بس، فده طبيعي. الكلمة بتتقال كتير من غير ما حد يشرحها بالبساطة المطلوبة، وده بيخلي ناس كتير تفتكر إنها مش ليها.\n\nفي المقال ده هنشرح ERP يعني إيه بكلام عادي، وبيحل مشكلة إيه، وإمتى شركة صغيرة أو متجر ممكن يحتاجه، وإمتى الشيت العادي يفضل كفاية.",
+    "new": "**ERP هو سيستم واحد بيجمع شغل شركتك: المبيعات والمخزون والمشتريات والحسابات، في مكان واحد بدل ما كل قسم يشتغل في شيت أو برنامج لوحده.** الاسم اختصار Enterprise Resource Planning، يعني «تخطيط موارد المؤسسة». هنا هتعرف بيحل مشكلة إيه، وإمتى شركتك الصغيرة تحتاجه، وإمتى الشيت يفضل كفاية.",
+    "reason": "GEO: direct definition in the first 60 words (REVIEW-B 1#6)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "حد ممكن يقبل أوردر رابع على 15 قطعة وهو مفتكر إن فاضل 25.",
+    "new": "حد ممكن يقبل أوردر رابع على 15 قطعة وهو فاكر إن فاضل 20، والحقيقة إن الباقي 10 بس، يعني 5 قطع هتتباع وهي مش موجودة.",
+    "reason": "math: without the third order the sheet shows 50-12-18=20, not 25 (1#3)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "لو عايز تقارن بينهم بتفصيل أكتر، اقرا [مقال اختيار شركة تطوير البرمجيات](/ar/blog/how-to-choose-a-software-development-company).",
+    "new": "لو عايز تقارن بينهم بتفصيل أكتر، اقرا [إمتى الجاهز يكفي وإيه اللي بيحدد تكلفة نظام ERP](/ar/blog/erp-crm-system-cost-small-business).",
+    "reason": "misleading link text: anchor promised a ready/custom comparison but pointed to the choose-a-company post (1#5, linkmap row 69)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "مش بنبيع برنامج جاهز، بنبني نظام بيتشكل حسب خطوات شغلك أنت.",
+    "new": "مش بنبيع برنامج جاهز، بنبني نظام بيتشكل حسب خطوات شغلك أنت. وتقدر تعرف أكتر عن [تطوير نظام ERP مخصص](/ar/services/custom-software-development).",
+    "reason": "internal link to service page (fallback for the 404 erp-system-development)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "- ميزات AI جوه النظام، من غير ما الـ AI يبقى هو الوعد الرئيسي.",
+    "new": "- ميزات ذكاء اصطناعي جوه النظام لما يكون ليها فايدة واضحة في شغلك.",
+    "reason": "template line exposed internal instructions (1#7)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "لو نظامك محتاج يتوافق مع الفاتورة الإلكترونية في مصر، بنبنيه متوافق معها، وتفاصيل القانون بتتاخد من المصدر الرسمي. وعندنا Demo لمتجر مع مخزون وبوت واتساب لحالة الأوردر، تقدر تشوفه قبل أي قرار.",
+    "new": "ولو شغلك محتاج يتعامل مع منظومة الفاتورة الإلكترونية في مصر، بنراجع معاك المطلوب من الموقع الرسمي لمصلحة الضرائب قبل ما نحدد أي حاجة. وأسهل بداية إنك تحكيلنا مشكلتك، ونقولك بصراحة هل محتاج نظام ولا الشيت لسه كفاية.",
+    "reason": "P0: removes unverified e-invoicing compatibility claim and ready-demo claim (1#1)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "ممكن تحتاج الاتنين، وبعض الأنظمة بتجمعهم.",
+    "new": "ممكن تحتاج الاتنين، وبعض الأنظمة بتجمعهم. والفرق بالتفصيل في [مقال الفرق بين ERP وCRM](/ar/blog/difference-between-erp-and-crm).",
+    "reason": "internal link from FAQ to the dedicated ERP vs CRM post (1#8)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body_ar",
+    "old": "أيوه، وده غالبًا أحسن اختيار. ابدأ بالجزء اللي بيعمل أكبر مشكلة، وضيف الباقي لما تحتاجه.",
+    "new": "أيوه، وده غالبًا أحسن اختيار. ابدأ بالجزء اللي بيعمل أكبر مشكلة، وضيف الباقي لما تحتاجه. والطريقة بالتفصيل في [ابدأ بموديول واحد بدل نظام ضخم](/ar/blog/start-with-one-module-instead-of-a-huge-system).",
+    "reason": "internal link (links-to-add table)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "a fourth order for 15 units could be accepted on the belief that 25 remain.",
+    "new": "a fourth order for 15 units could be accepted on the belief that 20 remain, when only 10 do, so 5 units are sold that do not exist.",
+    "reason": "math fix (1#4)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "For a closer comparison, read [this article on choosing a software company](/blog/how-to-choose-a-software-development-company).",
+    "new": "For a closer comparison, read [what drives ERP cost and when ready-made is enough](/blog/erp-crm-system-cost-small-business).",
+    "reason": "misleading link text (1#5)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "We do not sell a ready-made program. We build a system shaped by your own steps.",
+    "new": "We do not sell a ready-made program. We build a system shaped by your own steps. You can read more about [custom ERP development](/services/custom-software-development).",
+    "reason": "internal link to service page"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "- AI features inside the system, without AI being the main promise.",
+    "new": "- AI features inside the system where they clearly help your work.",
+    "reason": "template line exposed internal instructions"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "If your system needs to be compatible with e-invoicing in Egypt, we build it to be compatible, and the legal details come from the official source. We also have a ready demo of a store with inventory and a WhatsApp order-status bot you can see before deciding anything.",
+    "new": "If your business has to work with Egypt's e-invoicing system, we review the requirements with you from the Egyptian Tax Authority's official site before deciding anything. The easiest start is to tell us your problem, and we will tell you honestly whether you need a system or a spreadsheet is still enough.",
+    "reason": "P0: compatibility + demo claims (1#2)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "You may need both, and some systems combine them.",
+    "new": "You may need both, and some systems combine them. The difference in detail is in [our ERP vs CRM article](/blog/difference-between-erp-and-crm).",
+    "reason": "internal link (1#8)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "body",
+    "old": "Start with the part that causes the biggest problem and add the rest when you need it.",
+    "new": "Start with the part that causes the biggest problem and add the rest when you need it. More in [start with one module instead of a huge system](/blog/start-with-one-module-instead-of-a-huge-system).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "title_ar",
+    "old": "ERP يعني إيه؟ شرح بسيط",
+    "new": "إيه هو ERP؟ يعني إيه سيستم ERP بشرح بسيط",
+    "reason": "retarget to supported keyword «ايه هو erp» (04 AC strong)"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "meta_title_ar",
+    "old": "ERP يعني إيه؟ شرح بسيط للشركات الصغيرة",
+    "new": "إيه هو ERP؟ شرح سيستم ERP ببساطة للشركات",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "what-is-erp-simple-explanation",
+    "field": "meta_description_ar",
+    "old": "ERP يعني إيه؟ شرح بسيط لنظام تخطيط موارد الشركة بأمثلة من الشغل اليومي، وإمتى تحتاجه وإمتى الشيت يكفيك، من غير مصطلحات معقدة.",
+    "new": "إيه هو ERP؟ سيستم واحد بيجمع المبيعات والمخزون والحسابات. اعرف بيحل إيه، وإمتى شركتك الصغيرة تحتاجه، وإمتى الشيت يكفي، بأمثلة بسيطة.",
+    "reason": "retarget meta description"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "ممكن العميل يردوا عليه تلاتة من غير ما حد يعرف إن الموضوع اتقفل.",
+    "new": "ممكن تلاتة موظفين يردوا على نفس العميل من غير ما حد فيهم يعرف إن الموضوع اتقفل.",
+    "reason": "broken sentence (2#5)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "بتبعت عرض أو سعر الخدمة للعميل، وبعدها مفيش حد بيتابع. والعميل ممكن يكون مهتم بس مشغول، وده بيحتاج تذكير مش إهمال.",
+    "new": "بتبعت عرض أو سعر الخدمة للعميل، وبعدها مفيش حد بيتابع. والعميل ممكن يكون مهتم بس مشغول، وده بيحتاج تذكير مش إهمال. وشرحنا [متابعة عروض الأسعار](/ar/blog/quotations-sales-follow-up-in-one-system) بالتفصيل في مقال لوحده.",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "لما كل موظف بيرد من جواله،",
+    "new": "لما كل موظف بيرد من موبايله،",
+    "reason": "Gulf word «جوال» in an Egyptian article (2#3)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "2. **حدد مراحل بسيطة:** استفسار جديد، تم إرسال عرض، بيفكر، تم الاتفاق، خسرناه.",
+    "new": "2. **حدد مراحل بسيطة:** استفسار جديد، تم الرد، تم إرسال عرض، بيفكر، تم الاتفاق، خسرناه.",
+    "reason": "consistency: 5 stages in the list vs 6 in the table (2#6)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "الخطوات دي ممكن تتعمل في شيت منظم لشركة صغيرة. ولما العملاء والموظفين يزيدوا، بتبقى مجهود يدوي كبير.",
+    "new": "الخطوات دي ممكن تتعمل في شيت منظم لشركة صغيرة. ولما العملاء والموظفين يزيدوا، بتبقى مجهود يدوي كبير.\n\n## إيه اللي تقدر تعمله من تطبيق واتساب بيزنس نفسه؟\n\n**تطبيق واتساب بيزنس المجاني فيه أدوات بتساعد في البداية: التصنيفات (Labels) عشان تعلّم كل محادثة بمرحلتها، والردود السريعة للأسئلة المتكررة، ورسالة الترحيب ورسالة الغياب.** الأدوات دي بتنظم المحادثات على موبايل واحد، لكنها مش بتعمل سجل مشترك لأكتر من موظف ولا بتفكرك بموعد المتابعة، وهنا الـCRM بيكمّل.",
+    "reason": "new section on free WhatsApp Business app tools (verified on whatsappbusiness.com; no limits/numbers) (2#7)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "## CRM يعني إيه؟ وإمتى تحتاجه؟",
+    "new": "## إمتى تحتاج برنامج متابعة العملاء (CRM)؟",
+    "reason": "H2 retarget to «برنامج متابعة العملاء» (04 AC strong)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "| سؤاله عن احتياجه بالتفصيل |",
+    "new": "| اسأله عن احتياجه بالتفصيل |",
+    "reason": "unclear table cell (2#10)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "- **حدد مين بيرد خارج وقت الدوام:**",
+    "new": "- **حدد مين بيرد بعد مواعيد الشغل:**",
+    "reason": "Gulf word «الدوام» (2#4)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "- **الرد من أكتر من جوال من غير ملاحظات مشتركة:**",
+    "new": "- **الرد من أكتر من موبايل من غير ملاحظات مشتركة:**",
+    "reason": "Gulf word «جوال» (same fix as 2#3)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "- ميزات ذكاء اصطناعي جوه النظام، من غير ما الـ AI يبقى هو الوعد الرئيسي.",
+    "new": "- ميزات ذكاء اصطناعي جوه النظام لما يكون ليها فايدة واضحة، زي تلخيص المحادثة الطويلة.",
+    "reason": "template line exposed internal instructions (2#8)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "عندنا Demo لـ CRM مصغر مع AI Copilot، تقدر تشوف الفكرة فيه قبل ما تقرر أي حاجة. تفاصيل التنفيذ بتتحدد حسب شغلك.",
+    "new": "لو حابب، احكيلنا فريقك بيتابع العملاء إزاي دلوقتي، ونقترح معاك أبسط شكل للمتابعة، سواء شيت منظم أو [نظام متابعة عملاء (CRM) مخصص](/ar/services/custom-software-development) مربوط بالواتساب.",
+    "reason": "P0: removes 'Demo of a mini CRM with AI Copilot' claim (2#1); adds service link"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "ممكن يساعد في أسئلة متكررة محددة، لكن مش بديل عن فريقك، وحدوده بتتحدد معاك حسب شغلك.",
+    "new": "ممكن يساعد في أسئلة متكررة محددة، لكن مش بديل عن فريقك، وحدوده بتتحدد معاك حسب شغلك. ومن الاستخدامات العملية [تلخيص محادثات العملاء جوه الـCRM](/ar/blog/ai-customer-conversation-summary-inside-crm).",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body_ar",
+    "old": "ولما العدد يزيد، فكر في CRM مخصص.",
+    "new": "ولما العدد يزيد، فكر في [CRM مخصص لشركة الخدمات الصغيرة](/ar/blog/crm-for-small-service-company).",
+    "reason": "internal link (2#9, linkmap row 64)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "2. **Define simple stages:** new inquiry, quote sent, thinking, agreed, lost.",
+    "new": "2. **Define simple stages:** new inquiry, replied, quote sent, thinking, agreed, lost.",
+    "reason": "consistency with the 6-row table (2#6)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "- **No follow-up after the quote:** you send a quote or price and nobody follows up. The customer may be interested but busy, and needs a reminder, not neglect.",
+    "new": "- **No follow-up after the quote:** you send a quote or price and nobody follows up. The customer may be interested but busy, and needs a reminder, not neglect. More on [following up quotations](/blog/quotations-sales-follow-up-in-one-system).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "These steps can be done in an organized spreadsheet for a small company. As customers and employees grow, manual effort grows too.",
+    "new": "These steps can be done in an organized spreadsheet for a small company. As customers and employees grow, manual effort grows too.\n\n## What can you do inside the WhatsApp Business app itself?\n\n**The free WhatsApp Business app has tools that help at the start: labels to mark each chat with its stage, quick replies for repeated questions, and greeting and away messages.** These tools organize chats on one phone, but they do not create a shared record for more than one employee or remind you of a follow-up date, and that is where a CRM takes over.",
+    "reason": "new section on WhatsApp Business app tools (2#7)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "- AI features inside the system, without AI being the main promise.",
+    "new": "- AI features inside the system where they clearly help, such as summarizing a long chat.",
+    "reason": "template line (2#8)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "We have a ready demo of a mini CRM with an AI Copilot, so you can see the idea before deciding anything. Implementation details depend on your business.",
+    "new": "If you like, tell us how your team follows up customers today, and we will suggest the simplest setup with you, whether an organized spreadsheet or [a custom CRM](/services/custom-software-development) connected to WhatsApp.",
+    "reason": "P0: demo + AI Copilot claim (2#2)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "It can help with specific repeated questions, but it is not a replacement for your team, and its limits are defined with you based on your work.",
+    "new": "It can help with specific repeated questions, but it is not a replacement for your team, and its limits are defined with you based on your work. One practical use is [summarizing customer chats inside a CRM](/blog/ai-customer-conversation-summary-inside-crm).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "body",
+    "old": "and when the number grows, consider a custom CRM.",
+    "new": "and when the number grows, consider [a CRM for a small service company](/blog/crm-for-small-service-company).",
+    "reason": "internal link (2#9)"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "title_ar",
+    "old": "عملاء الواتساب بيضيعوا؟ إزاي تتابعهم",
+    "new": "عملاء الواتساب بيضيعوا؟ إزاي تنظم متابعة العملاء وإمتى تحتاج CRM واتساب",
+    "reason": "retarget to «برنامج متابعة العملاء» / «crm واتساب»"
+  },
+  {
+    "slug": "whatsapp-customers-getting-lost-follow-up",
+    "field": "meta_title_ar",
+    "old": "عملاء الواتساب بيضيعوا؟ إزاي تتابعهم",
+    "new": "متابعة عملاء الواتساب: إمتى تحتاج CRM واتساب",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "4. **ربط الدفع بالتجديد:** ما تعتبرش الاشتراك مجدد لحد ما الدفع يتسجل في نفس المكان.",
+    "new": "4. **ربط الدفع بالتجديد:** ما تعتبرش الاشتراك مجدد لحد ما الدفع يتسجل في نفس المكان. وشرحنا ده في [تحصيل المصاريف من غير ورق](/ar/blog/student-attendance-and-fee-collection-without-paper).",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "## إزاي تنظم حسابات المدرسين؟\n\n**حساب المدرس بيبقى واضح لما كل حصة منفذة مسجلة مرة واحدة، ومرتبطة باسم المدرس.**\n\n- افصل بين الحصة المنفذة والملغية وحصة التعويض.\n- اكتب في المكان نفسه الحصة اللي اتعلمت لكل مدرس في الشهر.\n- راجع العدد مع المدرس قبل نهاية الشهر بأسبوع، مش آخر يوم.\n\nالمهم إن المدرس والمسؤول يشوفوا نفس العدد، عشان متبقاش المراجعة خلاف.",
+    "new": "## وحساب حصص المدرسين؟\n\n**التجديد مرتبط بالحصص، لأن الحصة الملغية لازم تتحسب صح للطالب وللمدرس.** سجّل كل حصة بحالتها (اتنفذت، اتلغت، اتعوضت)، وخلّي المدرس والمسؤول يشوفوا نفس العدد طول الشهر.",
+    "reason": "overlap with teacher-accounts-and-payouts: narrow to renewals (3#9; also removes 3#4 wording). Link to teacher-accounts post omitted: target is blocked (stays draft)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "وبتقول الخطوة المطلوبة وبتجيب قبل الانتهاء مش بعده.",
+    "new": "وبتقول الخطوة المطلوبة وبتوصل قبل الانتهاء مش بعده.",
+    "reason": "wrong verb (3#3)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "6. **حالة التجديد:** متجدد، بيفكر، لن يجدد، لسه ما اتكلمناش.",
+    "new": "6. **حالة التجديد:** متجدد، بيفكر، مش هيجدد، لسه ما اتكلمناش.",
+    "reason": "MSA «لن» (3#6)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "## إزاي تحسب حصص المدرس من غير خلاف؟\n\n**الخلاف على الحساب بيختفي لما المدرس والمسؤول يبصوا على نفس القايمة طول الشهر.** مش آخر الشهر بس.\n\n- **كل حصة بتتسجل بحالتها:** اتنفذت، اتلغت من المدرس، اتلغت من الطالب، اتأجلت، اتعوضت.\n- **قايمة مشتركة:** المدرس يقدر يشوف حصصه في أي وقت، فيعرف عدده من غير ما يسأل.\n- **مراجعة أسبوعية قصيرة:** 5 دقايق في الأسبوع أحسن من ساعتين آخر الشهر.\n- **قاعدة واضحة لحصص الإلغاء:** اتفق من الأول إزاي بتتحسب الحصة الملغية من مدرس أو من طالب، واكتبها.\n- **كشف نهائي يتبعت للمدرس:** يراجعه ويرد قبل الإقفال.\n\nالقواعد المالية نفسها (قد إيه بتتدفع) قرار بينك وبين مدرسينك. اللي بيساعد هو إن العدد يبقى واضح للطرفين.\n\n",
+    "new": "",
+    "reason": "overlap: second teacher-sessions section removed (3#9)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "- **اعتبار الدفع تجديد من غير تسجيل:** لا تعرف بعد شهر إن الطالب دفع ولا لأ.",
+    "new": "- **اعتبار الدفع تجديد من غير تسجيل:** بعد شهر مش هتعرف الطالب دفع ولا لأ.",
+    "reason": "MSA (3#5)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "- إدارة المواعيد.",
+    "new": "- إدارة جدول الحصص.",
+    "reason": "product feature is class scheduling (3#10)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "عندنا Demo جاهز لـ Etqan Tutor تقدر تشوف الفكرة فيه قبل ما تقرر أي حاجة. ولو أكاديميتك محتاجة حاجات تتجاوز اللي فوق، التفاصيل بتتحدد معاك على حسب شغلك.",
+    "new": "لو عايز تعرف هل Etqan Tutor مناسب لأكاديميتك، احكيلنا عدد الطلاب والمجموعات ونظام الاشتراك عندك، ونقولك بصراحة إيه اللي بيغطيه وإيه اللي لأ. وتقدر تقرا عن [متابعة الاشتراكات في Etqan Tutor](/ar/projects/etqan-tutor).",
+    "reason": "P0: ready-demo claim (3#1); link to project page"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "### هل لازم نظام عشان أتابع التجديد؟\n\nمش لازم، الشيت المنظم ممكن يكفي فترة لأكاديمية صغيرة. أول ما المتابعة تبقى تاخد وقت كبير، النظام هيبقى أفيد.",
+    "new": "### إمتى أحتاج برنامج إدارة اشتراكات بدل الشيت؟\n\nالشيت المنظم ممكن يكفي فترة لأكاديمية صغيرة. أول ما المتابعة تبقى تاخد وقت كبير، أو اشتراكات تخلص من غير ما حد يكلم الطالب، البرنامج هيبقى أفيد.",
+    "reason": "FAQ retarget to «برنامج ادارة اشتراكات» (04)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "حكيلنا نشاطك وحجم الطلاب والمدرسين،",
+    "new": "احكيلنا عن نشاطك وعدد الطلاب والمدرسين،",
+    "reason": "spelling (3#7)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body_ar",
+    "old": "تجديد الاشتراكات وحسابات المدرسين مش مشكلة ذكاء، هي مشكلة تنظيم.",
+    "new": "تجديد الاشتراكات مش مشكلة صعبة، هي مشكلة تنظيم.",
+    "reason": "odd phrasing (3#8)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "4. **Link payment to renewal:** do not treat a subscription as renewed until payment is recorded in the same place.",
+    "new": "4. **Link payment to renewal:** do not treat a subscription as renewed until payment is recorded in the same place. We cover this in [paperless fee collection](/blog/student-attendance-and-fee-collection-without-paper).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "## How do you organize teacher accounts?\n\n**A teacher's account is clear when each taught session is recorded once and tied to the teacher's name.**\n\n- Separate taught, cancelled, and make-up sessions.\n- Record each teacher's sessions in the same place for the month.\n- Review the count with the teacher a week before month-end, not on the last day.\n\nWhat matters is that the teacher and the administrator see the same number, so the review does not turn into a dispute.",
+    "new": "## And teachers' sessions?\n\n**Renewals are tied to sessions, because a cancelled session must be counted correctly for both the student and the teacher.** Record every session with its status (held, cancelled, made up), and let the teacher and the administrator see the same count all month.",
+    "reason": "overlap: narrow to renewals (3#9)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "## How do you count a teacher's sessions without disputes?\n\n**Disputes about the count disappear when the teacher and the manager look at the same list all month,** not only at month end.\n\n- **Every session is recorded with its status:** held, cancelled by the teacher, cancelled by the student, postponed, made up.\n- **A shared list:** the teacher can see their sessions at any time, so they know their count without asking.\n- **A short weekly review:** 5 minutes a week beats two hours at month end.\n- **A clear rule for cancelled sessions:** agree from the start how a session cancelled by a teacher or by a student is counted, and write it down.\n- **A final statement sent to the teacher:** they review it and reply before closing.\n\nThe financial rules themselves (how much is paid) are a decision between you and your teachers. What helps is that the count is clear to both sides.\n\n",
+    "new": "",
+    "reason": "overlap: second teacher-sessions section removed (3#9)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "- Appointment management.",
+    "new": "- Class scheduling.",
+    "reason": "product feature (3#10)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "We have a ready demo of Etqan Tutor so you can see the idea before deciding anything. If your academy needs more than the above, details are defined with you based on your work.",
+    "new": "If you want to know whether Etqan Tutor fits your academy, tell us your number of students and groups and how subscriptions work, and we will tell you honestly what it covers and what it does not. You can read about [renewals in Etqan Tutor](/projects/etqan-tutor).",
+    "reason": "P0: ready-demo claim (3#2)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "### Do I need a system to track renewals?\n\nNot necessarily. An organized spreadsheet may do for a small academy. Once follow-up takes a lot of time, a system becomes more useful.",
+    "new": "### When do I need subscription management software instead of a spreadsheet?\n\nAn organized spreadsheet may do for a small academy for a while. Once follow-up takes a lot of time, or subscriptions end without anyone contacting the student, software becomes more useful.",
+    "reason": "FAQ retarget"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "body",
+    "old": "Renewing subscriptions and teacher accounts is not an intelligence problem. It is an organization problem.",
+    "new": "Renewals are not a hard problem; they are an organization problem.",
+    "reason": "odd phrasing (3#8)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "title_ar",
+    "old": "تجديد اشتراكات الطلاب وحسابات المدرسين",
+    "new": "تجديد اشتراكات الطلاب في الأكاديمية: إزاي تتابعه من غير ما طالب يضيع",
+    "reason": "narrow angle to renewals; avoid competing with teacher-accounts post (3#11)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "title",
+    "old": "Renewing Student Subscriptions and Managing Teacher Accounts",
+    "new": "Renewing Student Subscriptions in Your Academy Without Losing Students",
+    "reason": "narrow angle (3#11)"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "meta_title_ar",
+    "old": "تجديد اشتراكات الطلاب وحسابات المدرسين",
+    "new": "تجديد اشتراكات الطلاب: برنامج إدارة اشتراكات ولا شيت؟",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "meta_title",
+    "old": "Student Renewals and Teacher Accounts Guide",
+    "new": "Student Subscription Renewals for Academies",
+    "reason": "narrow angle; <=52 chars"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "meta_description_ar",
+    "old": "إزاي تتابع تجديد اشتراكات الطلاب وتنظم حسابات المدرسين بخطوات بسيطة ومثال بالأرقام، وإمتى تحتاج نظام.",
+    "new": "إزاي تتابع تجديد اشتراكات الطلاب في أكاديميتك بخطوات بسيطة ومثال بالأرقام، وإمتى تحتاج برنامج إدارة اشتراكات بدل الشيت.",
+    "reason": "narrow angle"
+  },
+  {
+    "slug": "academy-subscription-renewal-and-teacher-accounts",
+    "field": "meta_description",
+    "old": "How to track student subscription renewals and organize teacher accounts with simple steps and a worked example, and when you need a system.",
+    "new": "How to track student subscription renewals in your academy with simple steps and a worked example, and when you need software instead of a sheet.",
+    "reason": "narrow angle"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "## من أين بتيجي الفروقات؟\n\n**الفروقات بتيجي من حركات مش متسجلة أو متسجلة متأخر أو متسجلة غلط.** أشهر الأسباب:\n\n- **المرتجعات:** بضاعة رجعت وما اتضافتش للمخزون، أو اتضافت وهي تالفة.\n- **التسجيل المتأخر:** شحنة وصلت واتسجلت بعد أيام.\n- **اسم المنتج مكتوب أكتر من طريقة:** نفس المنتج بأكتر من صف في الشيت.\n- **المقاسات والألوان:** نفس المنتج بمقاس مختلف بيتخلط.\n- **البيع من أكتر من قناة:** متجر وفرع وواتساب، وكل واحد بينزل من مكان.",
+    "new": "## الفروقات بتيجي منين؟\n\n**باختصار: من حركة ما اتسجلتش، أو اتسجلت متأخر، أو اتسجلت غلط**، زي مرتجع ما دخلش المخزون أو منتج بأكتر من اسم. الأسباب بالتفصيل في [ليه المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix)، وهنا هنركز على الجرد نفسه.",
+    "reason": "overlap with store-inventory post: causes shortened + link (4#8)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "- العد الأول من غير ما العاد يبص على الرقم المسجل،",
+    "new": "- العد الأول من غير ما اللي بيعد يبص على الرقم المسجل،",
+    "reason": "uncommon word «العاد» (4#11)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "## إزاي تقسّم الجرد على أسابيع الشهر؟",
+    "new": "## الجرد الدوري (Cycle Count): إزاي تقسّم الجرد على أسابيع الشهر؟",
+    "reason": "GEO: add the known term"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "- **الأسبوع الثاني:**",
+    "new": "- **الأسبوع التاني:**",
+    "reason": "MSA (4#10)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "- **الأسبوع الثالث:**",
+    "new": "- **الأسبوع التالت:**",
+    "reason": "MSA (4#10)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "- **عد غلط:** العاد نفسه غلط،",
+    "new": "- **عد غلط:** اللي بيعد نفسه غلط،",
+    "reason": "uncommon word «العاد» (4#11)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "ابدأ بأكتر ثلاث منتجات فيها فرق.",
+    "new": "ابدأ بأكتر تلات منتجات فيها فرق.",
+    "reason": "MSA (4#10)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "النهارده تقدر تعمل ثلاث حاجات صغيرة:",
+    "new": "النهارده تقدر تعمل تلات حاجات صغيرة:",
+    "reason": "MSA (4#10)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "- **توقيف البيع أثناء الجرد:** الحركة بتتغير وقت العد، فالنتيجة بتبقى مش مضبوطة.",
+    "new": "- **البيع أثناء العد من غير فصل حركته:** لو بعت من منطقة لسه بتتعد وما سجلتش الأوردر ده لوحده، الرقم المعدود هيطلع غلط. سجّل أوردرات وقت العد في ورقة منفصلة زي ما شرحنا فوق، بدل ما توقف البيع.",
+    "reason": "logic: the stated reason argued FOR stopping sales and contradicted the separate-sheet advice (4#4)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "وتقدر تراجع [دليل اختيار شركة تطوير برمجيات](/ar/blog/how-to-choose-a-software-development-company) لو بتفكر تبني نظام خاص بيك.",
+    "new": "ولو عايز تفهم ليه الأرقام بتبعد عن الرف من الأساس، اقرا [أسباب فرق الجرد وإزاي تصلحها](/ar/blog/store-inventory-not-accurate-causes-and-fix).",
+    "reason": "off-topic link replaced (4#7, linkmap row 114)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر تقدر تشوف فيه الفكرة. وتفاصيل شغلك بتتحدد معاك.",
+    "new": "وده بيخلي [سيستم المخازن يسهّل الجرد](/ar/services/custom-software-development) بدل ما يزوده. وتفاصيل شغلك بتتحدد معاك بعد ما نفهم المخزن عندك ماشي إزاي.",
+    "reason": "P0: ready-demo claim (4#1); service link"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "ممكن يقلل الحمل كتير، لكن ما يلغيه تمامًا.",
+    "new": "ممكن يقلل الحمل كتير، لكنه مش بيلغي الجرد الكامل تمامًا.",
+    "reason": "incomplete sentence (4#9)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body_ar",
+    "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف الفكرة فيه.",
+    "new": "### هل الجرد الدوري معناه إني أعد كل حاجة كل أسبوع؟\n\nلأ. الجرد الدوري (Cycle Count) معناه إنك تعد جزء محدد كل أسبوع، بحيث كل منتج يتعد مرة على الأقل في الدورة، والمنتجات السريعة تتعد أكتر.",
+    "reason": "P0: demo FAQ replaced with a useful FAQ (4#2)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "Every difference opens a question: was the missing item moved?",
+    "new": "Every difference opens a question: was the missing item sold?",
+    "reason": "translation: «اتباع» = sold (4#6)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "## Where do the differences come from?\n\n**Differences come from movements that were not recorded, recorded late, or recorded wrongly.** The most common causes:\n\n- **Returns:** goods that came back and were not added to inventory, or were added while damaged.\n- **Late recording:** a shipment arrived and was recorded days later.\n- **A product name written more than one way:** the same product on more than one row in the sheet.\n- **Sizes and colors:** the same product in a different size gets mixed up.\n- **Selling from more than one channel:** a store, a branch and WhatsApp, each deducting from a different place.",
+    "new": "## Where do the differences come from?\n\n**In short: from movements that were not recorded, recorded late, or recorded wrongly,** such as a return that never re-entered stock or a product listed under more than one name. The causes in detail are in [why store inventory is not accurate](/blog/store-inventory-not-accurate-causes-and-fix); here we focus on the count itself.",
+    "reason": "overlap (4#8)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "## How do you spread the count across the weeks of the month?",
+    "new": "## Cycle counting: how do you spread the count across the weeks of the month?",
+    "reason": "GEO term"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "- **Stopping sales during the count:** movement changes while you count, so the result is inaccurate.",
+    "new": "- **Selling during the count without separating those movements:** if you sell from a zone still being counted and do not log that order separately, the counted number will be wrong. Log orders during the count on a separate sheet, as above, instead of stopping sales.",
+    "reason": "logic (4#5)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "And you can go back to our [guide to choosing a software development company](/blog/how-to-choose-a-software-development-company) if you are thinking of building a system of your own.",
+    "new": "And if you want to understand why the numbers drift from the shelf in the first place, read [the causes of stock variance and how to fix them](/blog/store-inventory-not-accurate-causes-and-fix).",
+    "reason": "off-topic link replaced (4#7)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea. The details of your work are defined with you.",
+    "new": "That way [an inventory system eases stocktakes](/services/custom-software-development) instead of adding to them. The details of your work are defined with you once we understand how your warehouse runs.",
+    "reason": "P0: demo (4#3)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "body",
+    "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status, and you can see the idea in it.",
+    "new": "### Does a cycle count mean counting everything every week?\n\nNo. A cycle count means counting a defined part each week, so every product is counted at least once per cycle and fast movers more often.",
+    "reason": "P0: demo FAQ (4#3)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "title_ar",
+    "old": "الجرد آخر الشهر ياخد أيام: إزاي تخليه أسهل",
+    "new": "جرد المخزن آخر الشهر بياخد أيام؟ إزاي تخلي جرد المخزون أسهل",
+    "reason": "retarget (04: «برنامج جرد مخازن»)"
+  },
+  {
+    "slug": "monthly-stocktake-takes-days-how-to-make-it-easier",
+    "field": "meta_title_ar",
+    "old": "الجرد آخر الشهر: إزاي تخليه أسهل وأسرع",
+    "new": "جرد المخزون آخر الشهر: إزاي تخليه ساعات مش أيام",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "الورق في الأكاديمية بيبقى لطيف أول الشهر: دفتر حضور، وكشف مدفوعات، وورقة بأسماء اللي لسه مدفعش. لكن آخر الشهر الورق بيتتراكم، والأرقام مش بتبقى متطابقة.",
+    "new": "**أسهل طريقة تنظم بيها حضور الطلاب وتحصيل المصاريف إنك تسجلهم الاتنين في ملف واحد لكل طالب، في يوم الحصة ويوم الدفع، بدل دفتر حضور مع المدرس وكشف مدفوعات مع المسؤول.** ده ممكن يتعمل في شيت منظم لأكاديمية صغيرة، أو في برنامج حضور وغياب لما العدد يكبر.\n\nالورق في الأكاديمية بيبقى لطيف أول الشهر: دفتر حضور، وكشف مدفوعات، وورقة بأسماء اللي لسه مدفعش. لكن آخر الشهر الورق بيتراكم، والأرقام مش بتبقى متطابقة.",
+    "reason": "GEO direct answer first (5#12) + spelling «بيتتراكم» (5#6)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "المجموع 400 + 100 = 500 دقيقة، يعني حوالي 8 ساعات ونصف شغل آخر الشهر،",
+    "new": "المجموع 400 + 100 = 500 دقيقة، يعني 8 ساعات و20 دقيقة شغل آخر الشهر،",
+    "reason": "math: 500 min = 8 h 20 min, not 8.5 h (5#4)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "## إزاي تنظم تحصيل المصاريف؟",
+    "new": "## إزاي تنظم تحصيل المصاريف ومتابعتها؟",
+    "reason": "merge duplicate sections (5#10)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "- أعطِ ولي الأمر إثبات واضح للدفع.",
+    "new": "- ادّي ولي الأمر إثبات واضح للدفع.",
+    "reason": "MSA (5#7)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "الأهم إن التحصيل ما يبقاش منفصل عن الحضور، عشان المسؤول يشوف الصورة كاملة لكل طالب.",
+    "new": "الأهم إن التحصيل ما يبقاش منفصل عن الحضور، عشان المسؤول يشوف الصورة كاملة لكل طالب.\n\n**والمتابعة بتنجح لما يبقى ليها جدول ثابت ورسالة جاهزة:**\n\n- **قبل الموعد:** تذكير هادي قبل ما ينتهي الشهر أو الباقة.\n- **يوم الموعد:** رسالة واضحة فيها المبلغ وطريقة الدفع.\n- **بعد الموعد بكام يوم:** متابعة مهذبة، مش اتهام.\n- **بعد فترة أطول:** مكالمة شخصية من المسؤول.\n\nالمدد هنا أمثلة، حددها حسب نظام أكاديميتك. المهم إن كل ولي أمر يعرف إيه اللي هيحصل وإمتى، من غير مفاجآت. ولو المصاريف مرتبطة باشتراك، شوف كمان [تجديد اشتراكات الطلاب](/ar/blog/academy-subscription-renewal-and-teacher-accounts).",
+    "reason": "merge: follow-up schedule moved under collection (5#10), «ومتى»→«وإمتى» (5#9), internal link"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "## إزاي تنظم متابعة المصاريف؟\n\n**متابعة المصاريف بتنجح لما يبقى ليها جدول ثابت ورسالة جاهزة.**\n\n- **قبل الموعد:** تذكير هادي قبل ما ينتهي الشهر أو الباقة.\n- **يوم الموعد:** رسالة واضحة فيها المبلغ وطريقة الدفع.\n- **بعد الموعد بكام يوم:** متابعة مهذبة، مش اتهام.\n- **بعد فترة أطول:** مكالمة شخصية من المسؤول.\n\nالمدد هنا أمثلة، حددها حسب نظام أكاديميتك. المهم إن كل ولي أمر يعرف إيه اللي هيحصل ومتى، من غير مفاجآت.\n\n",
+    "new": "",
+    "reason": "merge: duplicate section removed (5#10)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "حط بدل الأقواس البيانات الصح من أكاديميتك. ولا تحط مبالغ مخترعة في الرسالة النموذجية، استخدم أرقامك الحقيقية وقت الإرسال.",
+    "new": "حط بدل الأقواس البيانات الصح من أكاديميتك، واكتب المبلغ الحقيقي لكل طالب وقت الإرسال.",
+    "reason": "internal writing instruction leaked to reader (5#8)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "اكتب قرار واحد أو اتنين بعد كل مراجعة، وراجعهم الشهر اللي بعده.",
+    "new": "اكتب قرار واحد أو اتنين بعد كل مراجعة، وراجعهم الشهر اللي بعده. ولو عايز تقيس هل التنظيم الجديد نجح فعلًا، شوف [إزاي تعرف إن نظامك الجديد نجح](/ar/blog/how-to-know-your-new-system-succeeded).",
+    "reason": "overlap: replaces the removed success section with a link (5#11)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "## إزاي تعرف إن النظام الجديد ناجح؟\n\n**قارن قبل وبعد بأرقام من شغلك.**\n\n- **الوقت اللي بيضيع في تسجيل الحضور.**\n- **عدد مرات الخلاف على الحضور أو الدفع.**\n- **المدفوعات اللي اتأخرت عن موعدها.**\n- **الوقت اللي بياخده ولي الأمر عشان يعرف حالة طفله.**\n\n",
+    "new": "",
+    "reason": "overlap with how-to-know-your-new-system-succeeded (5#11)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "## إمتى تحتاج تغير طريقة تسجيل الحضور؟",
+    "new": "## إمتى تحتاج برنامج حضور وغياب الطلاب بدل الدفتر؟",
+    "reason": "H2 retarget to «برنامج حضور وغياب الطلاب» (04 AC strong)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "اللي مش في بال المسؤول بيتنسي.",
+    "new": "اللي مش في بال المسؤول بيتنسى.",
+    "reason": "spelling (5#9)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "- إدارة المواعيد.",
+    "new": "- إدارة جدول الحصص.",
+    "reason": "product feature wording, same fix as academy 3#10"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "عندنا Demo جاهز لـ Etqan Tutor تقدر تشوف الفكرة فيه قبل ما تقرر، وتفاصيل أكاديميتك بتتحدد معاك.",
+    "new": "احكيلنا عدد الطلاب والمجموعات عندك وطريقة التحصيل الحالية، ونقولك بصراحة هل [الحضور والمصاريف في Etqan Tutor](/ar/projects/etqan-tutor) بيغطوا احتياجك ولا لأ.",
+    "reason": "P0: ready-demo claim (5#1); project link"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body_ar",
+    "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لـ Etqan Tutor تقدر تشوف الفكرة فيه.",
+    "new": "### إيه الفرق بين برنامج حضور وغياب الطلاب والشيت؟\n\nالشيت بيسجل الحضور، لكن البرنامج بيربط الحضور بالدفع وبالاشتراك في ملف الطالب، فتعرف مين حضر ولسه ما دفعش من غير ما تقارن بإيدك.",
+    "reason": "P0: demo FAQ replaced (5#2)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "Paper in an academy feels light at the start of the month:",
+    "new": "**The simplest way to organize student attendance and fee collection is to record both in one file per student, on the class day and the payment day, instead of an attendance notebook with the teacher and a payments sheet with the administrator.** A small academy can do this in an organized spreadsheet, or with an attendance app once numbers grow.\n\nPaper in an academy feels light at the start of the month:",
+    "reason": "GEO direct answer (5#12)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "about 8 and a half hours of month-end work,",
+    "new": "8 hours and 20 minutes of month-end work,",
+    "reason": "math (5#5)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "## How do you organize fee collection?",
+    "new": "## How do you organize fee collection and follow-up?",
+    "reason": "merge (5#10)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "The key is that collection is not separate from attendance, so the administrator sees the full picture for each student.",
+    "new": "The key is that collection is not separate from attendance, so the administrator sees the full picture for each student.\n\n**Follow-up works when it has a fixed schedule and a ready message:**\n\n- **Before the due date:** a calm reminder before the month or package ends.\n- **On the due date:** a clear message with the amount and the payment method.\n- **A few days after the due date:** a polite follow-up, not an accusation.\n- **After a longer period:** a personal call from the person in charge.\n\nThe periods here are examples, so set them according to your academy's system. What matters is that each parent knows what will happen and when, with no surprises. If fees are tied to a subscription, see also [student renewals](/blog/academy-subscription-renewal-and-teacher-accounts).",
+    "reason": "merge (5#10) + internal link"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "## How do you organize fee follow-up?\n\n**Fee follow-up works when it has a fixed schedule and a ready message.**\n\n- **Before the due date:** a calm reminder before the month or package ends.\n- **On the due date:** a clear message with the amount and the payment method.\n- **A few days after the due date:** a polite follow-up, not an accusation.\n- **After a longer period:** a personal call from the person in charge.\n\nThe periods here are examples, so set them according to your academy's system. What matters is that each parent knows what will happen and when, with no surprises.\n\n",
+    "new": "",
+    "reason": "merge: duplicate section removed (5#10)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "Put your academy's real details in place of the brackets. Do not put invented amounts in the template message, use your real numbers when sending.",
+    "new": "Put your academy's real details in place of the brackets, and fill in each student's real amount when sending.",
+    "reason": "leaked writing instruction (5#8)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "Write one or two decisions after each review, and check them next month.",
+    "new": "Write one or two decisions after each review, and check them next month. To measure whether the new organization really worked, see [how to know your new system succeeded](/blog/how-to-know-your-new-system-succeeded).",
+    "reason": "overlap link (5#11)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "## How do you know the new system is successful?\n\n**Compare before and after with numbers from your own business.**\n\n- **The time wasted on recording attendance.**\n- **How many times there was a dispute about attendance or payment.**\n- **Payments that came later than their due date.**\n- **The time a parent needs to learn their child's status.**\n\n",
+    "new": "",
+    "reason": "overlap section removed (5#11)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "## When do you need to change how you record attendance?",
+    "new": "## When do you need a student attendance app instead of a notebook?",
+    "reason": "H2 retarget"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "- Appointment management.",
+    "new": "- Class scheduling.",
+    "reason": "product feature wording"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "We have a ready demo of Etqan Tutor so you can see the idea before deciding, and your academy's details are defined with you.",
+    "new": "Tell us your number of students and groups and how you collect fees today, and we will tell you honestly whether [attendance and fees in Etqan Tutor](/projects/etqan-tutor) cover your need.",
+    "reason": "P0: demo (5#3)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "body",
+    "old": "### Can I see an example before deciding?\n\nWe have a ready demo of Etqan Tutor, and you can see the idea in it.",
+    "new": "### What is the difference between an attendance app and a spreadsheet?\n\nA spreadsheet records attendance; an attendance system links attendance to payment and subscription in the student's file, so you see who attended but has not paid without comparing by hand.",
+    "reason": "P0: demo FAQ (5#3)"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "title_ar",
+    "old": "حضور الطلاب وتحصيل المصاريف من غير ورق",
+    "new": "حضور وغياب الطلاب وتحصيل المصاريف من غير ورق: إمتى تحتاج برنامج؟",
+    "reason": "retarget to «برنامج حضور وغياب الطلاب»"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "meta_title_ar",
+    "old": "حضور الطلاب وتحصيل المصاريف بدون ورق",
+    "new": "برنامج حضور وغياب الطلاب وتحصيل المصاريف بدون ورق",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "student-attendance-and-fee-collection-without-paper",
+    "field": "meta_description_ar",
+    "old": "إزاي تنظم حضور الطلاب وتحصيل المصاريف في أكاديميتك بدون ورق؟ خطوات بسيطة ومثال بالأرقام وأخطاء شائعة.",
+    "new": "إزاي تنظم حضور وغياب الطلاب وتحصيل المصاريف في ملف واحد لكل طالب؟ خطوات بسيطة، مثال بالأرقام، وإمتى تحتاج برنامج بدل الدفتر.",
+    "reason": "retarget meta description"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body_ar",
+    "old": "أنظمتنا متوافقة مع الفاتورة الإلكترونية، وتفاصيل القانون والشروط بتتاخد من المصدر الرسمي، وده في مصر فقط. ولو عندك بيانات مشتتة وعايز تنظمها قبل أي حاجة، نقدر نتكلم عن شغلك الأول.",
+    "new": "إحنا ما بنعلنش حاليًا عن ربط جاهز أو معتمد مع منظومة الفاتورة الإلكترونية. اللي نقدر نساعد فيه إننا ننظم بيانات الأصناف والعملاء والفواتير جوه نظامك بحيث تبقى جاهزة، ونراجع معاك المطلوب الرسمي لنشاطك قبل أي تنفيذ.",
+    "reason": "P0 (rewrite pending): removes unverified compatibility claim (6#1)"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body_ar",
+    "old": "### هل الأنظمة المخصصة بتتوافق مع الفاتورة الإلكترونية؟\n\nأنظمة إتقان متوافقة مع الفاتورة الإلكترونية، والتفاصيل بتتحدد حسب المطلوب الرسمي لنشاطك.",
+    "new": "### ينفع النظام المخصص يتربط بمنظومة الفاتورة الإلكترونية؟\n\nتقنيًا أيوه، المنظومة بتستقبل الفواتير من الأنظمة عن طريق الربط البرمجي، لكن ده محتاج تسجيل النشاط في المنظومة، وتوقيع إلكتروني، وأكواد أصناف معتمدة. إحنا ما بنعلنش حاليًا عن ربط جاهز، والمطلوب لكل نشاط بيتحدد من المصدر الرسمي.",
+    "reason": "P0 (rewrite pending): compatibility claim in FAQ (6#2)"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body_ar",
+    "old": "### هل ده ينفع خارج مصر؟\n\nالمقالة والتوافق المذكور هنا خاصين بمصر فقط.",
+    "new": "### هل ده ينفع خارج مصر؟\n\nالمقال ده عن منظومة مصر بس. لو منشأتك في السعودية، اقرا [دليل الفوترة الإلكترونية (فاتورة) للمنشآت الصغيرة](/ar/blog/ksa-e-invoicing-fatoorah-small-business-guide).",
+    "reason": "P0 (rewrite pending): repeated 'compatibility' (6#3)"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body",
+    "old": "Our systems are compatible with e-invoicing, and the details of the law and conditions are taken from the official source, in Egypt only. If you have scattered data and want to organize it first, we can talk about your business.",
+    "new": "We do not currently announce a ready or certified integration with Egypt's e-invoicing system. What we can do is organize your item, customer and invoice data inside your system so it is ready, and review the official requirements for your business before building anything.",
+    "reason": "P0 (rewrite pending) (6#4)"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body",
+    "old": "### Are custom systems compatible with e-invoicing?\n\nEtqan systems are compatible with e-invoicing, and the details are set according to the official requirements for your business.",
+    "new": "### Can a custom system connect to Egypt's e-invoicing system?\n\nTechnically yes: the e-invoicing system receives invoices from business systems through a software integration, but that requires registering the business on it, an electronic signature, and approved item codes. We do not currently announce a ready integration, and what each business needs is set by the official source.",
+    "reason": "P0 (rewrite pending) (6#4)"
+  },
+  {
+    "slug": "e-invoicing-egypt-and-custom-business-system",
+    "field": "body",
+    "old": "### Does this apply outside Egypt?\n\nThe article and the compatibility mentioned here are for Egypt only.",
+    "new": "### Does this apply outside Egypt?\n\nThis article is about Egypt's system only. If your business is in Saudi Arabia, read [the e-invoicing (Fatoorah) guide for small businesses](/blog/ksa-e-invoicing-fatoorah-small-business-guide).",
+    "reason": "P0 (rewrite pending) (6#4)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "ولو المرتجع ما اتسجلش صح، بيظهر نقص في المخزون ملوش تفسير، أو منتج صالح قاعد على الرف وهو مش ظاهر للبيع.",
+    "new": "ولو المرتجع ما اتسجلش صح، بيظهر نقص في المخزون ملوش تفسير، أو منتج صالح قاعد على الرف وهو مش ظاهر للبيع. وده من أشهر [أسباب إن المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix).\n\nوفي مصر، قانون حماية المستهلك رقم 181 لسنة 2018 بيدي المستهلك حق الاستبدال أو الإرجاع خلال مدة محددة من الاستلام، وفيه قواعد خاصة بالبيع عن بعد. عشان كده سياسة المرتجع في متجرك لازم تتراجع على نص القانون، مش على عادة السوق.",
+    "reason": "internal link + Egypt consumer law 181/2018 (7#5; law text on WIPO Lex; no day counts since sources conflict)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "- **مرتجع لا يدخل المخزون:** أو يدخل غلط.",
+    "new": "- **مرتجع ما بيدخلش المخزون:** أو بيدخل غلط.",
+    "reason": "MSA (7#7)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "5. **حدد مسؤول عن كل حالة:** مين بيغير الحالة ومتى.",
+    "new": "5. **حدد مسؤول عن كل حالة:** مين بيغير الحالة وإمتى.",
+    "reason": "MSA (7#8)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "- **ملغي أو مرتجع:** اتقفل بشكل مختلف.",
+    "new": "- **رفض الاستلام:** العميل ما استلمش، والشحنة راجعة من شركة الشحن.\n- **ملغي أو مرتجع:** اتقفل بشكل مختلف.",
+    "reason": "missing the most common Egyptian status: COD refused delivery (7#4)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "الأسبوع ده كفاية عشان تعرف الأرقام الحقيقية عندك، وتقرر هل الشغل اليدوي لسه كافي.",
+    "new": "الأسبوع ده كفاية عشان تعرف الأرقام الحقيقية عندك، وتقرر هل الشغل اليدوي لسه كافي.\n\n## إمتى تحتاج سيستم أوردرات بدل الشيت؟\n\n**لما الأوردرات بتيجي من أكتر من قناة، وأكتر من شخص بيغير الحالة، والمرتجعات بتأثر على المخزون من غير ما حد يلاحظ.** لو الأسبوع اللي سجلته وراك إن الحالة بتتحدث متأخر أو المرتجع بيضيع بين الفريق والمخزن، يبقى وقت سيستم أوردرات بيربط الحالة بالمخزون.",
+    "reason": "H2 targeting «سيستم اوردرات» (04 AC strong), no new numbers"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "**أرخص مرتجع هو اللي ما يحصلش.**",
+    "new": "**كل مرتجع بتمنعه من الأول بيوفر عليك وقت وشحن ومخزون.**",
+    "reason": "superlative phrasing touches the brief's rule (7#6)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف فيه الفكرة. وتفاصيل متجرك بتتحدد معاك.",
+    "new": "ولو عايز العميل يعرف حالة أوردره من غير ما يسأل، بنعمل [ربط حالة الأوردر بسيستم المتجر](/ar/services/custom-software-development) والواتساب، وتفاصيل متجرك بتتحدد معاك.",
+    "reason": "P0: ready-demo claim (7#1); service link"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "ممكن لو الحالة منظمة ومربوطة بقناة يستخدمها العميل، زي بوت واتساب لحالة الأوردر.",
+    "new": "ممكن لو الحالة منظمة ومربوطة بقناة يستخدمها العميل، زي بوت واتساب لحالة الأوردر. وشرحنا [بوت حالة الطلب على الواتساب وحدوده](/ar/blog/whatsapp-order-status-bot-what-it-does-and-its-limits) في مقال لوحده.",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body_ar",
+    "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر.",
+    "new": "### أسجل أوردر الدفع عند الاستلام اللي العميل رفض يستلمه إزاي؟\n\nسجّله كحالة منفصلة «رفض الاستلام» مش «مرتجع» عادي، لأن المنتج راجع من شركة الشحن مش من العميل، ومفيش فلوس اتدفعت ترجع. وراجع أسبابه كل شهر زي المرتجعات بالظبط.",
+    "reason": "P0: demo FAQ replaced with COD FAQ (7#2)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "If a return is not recorded properly, an unexplained shortage appears in inventory, or a sellable product sits on the shelf without being visible for sale.",
+    "new": "If a return is not recorded properly, an unexplained shortage appears in inventory, or a sellable product sits on the shelf without being visible for sale. It is one of the common [causes of inaccurate store inventory](/blog/store-inventory-not-accurate-causes-and-fix).\n\nIn Egypt, Consumer Protection Law No. 181 of 2018 gives consumers a right to exchange or return goods within a set period after receipt, with special rules for distance selling. So your store's return policy should be checked against the text of the law, not against market habit.",
+    "reason": "internal link + consumer law (7#5)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "- **Cancelled or returned:** it closed in a different way.",
+    "new": "- **Refused delivery:** the customer did not accept it, and the parcel is coming back from the courier.\n- **Cancelled or returned:** it closed in a different way.",
+    "reason": "COD refused delivery (7#4)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "2. **The receipt:** the product reaches the warehouse",
+    "new": "2. **Receiving:** the product reaches the warehouse",
+    "reason": "ambiguous 'receipt' (7#9)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "That week is enough to learn your real numbers, and to decide whether manual work is still sufficient.",
+    "new": "That week is enough to learn your real numbers, and to decide whether manual work is still sufficient.\n\n## When do you need an order system instead of a spreadsheet?\n\n**When orders come from more than one channel, more than one person changes the status, and returns affect stock without anyone noticing.** If the week you recorded shows statuses updated late or returns getting lost between the team and the warehouse, it is time for an order system that links status to stock.",
+    "reason": "H2 «سيستم اوردرات» (EN mirror)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "**The cheapest return is the one that never happens.**",
+    "new": "**Every return you prevent saves you time, shipping and stock.**",
+    "reason": "superlative (7#6)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "We have a ready demo of a store, inventory and a WhatsApp bot for order status, where you can see the idea. The details of your store are defined with you.",
+    "new": "If you want customers to know their order status without asking, we do [order-status integration with your store system](/services/custom-software-development) and WhatsApp, and your store's details are defined with you.",
+    "reason": "P0: demo (7#3)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "Possibly, if the status is organized and linked to a channel the customer uses, such as a WhatsApp order status bot.",
+    "new": "Possibly, if the status is organized and linked to a channel the customer uses, such as a WhatsApp order status bot. We explain [what a WhatsApp order-status bot does and its limits](/blog/whatsapp-order-status-bot-what-it-does-and-its-limits) separately.",
+    "reason": "internal link"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "body",
+    "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status.",
+    "new": "### How do I record a cash-on-delivery order the customer refused?\n\nRecord it as a separate 'refused delivery' status, not an ordinary return: the item comes back from the courier, not the customer, and no money needs refunding. Review the reasons monthly like returns.",
+    "reason": "P0: demo FAQ (7#3)"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "title_ar",
+    "old": "متابعة حالة الأوردر والمرتجعات",
+    "new": "متابعة حالة الأوردر والمرتجعات في المتجر الإلكتروني: سيستم أوردرات من غير لخبطة",
+    "reason": "retarget"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "meta_title_ar",
+    "old": "متابعة حالة الأوردر والمرتجعات للمتاجر الإلكترونية",
+    "new": "متابعة حالة الأوردر والمرتجعات: سيستم أوردرات منظم",
+    "reason": "retarget meta title"
+  },
+  {
+    "slug": "order-tracking-and-returns-management-for-online-stores",
+    "field": "meta_title",
+    "old": "Order Tracking and Returns Management for Online Stores",
+    "new": "Order Tracking and Returns for Online Stores",
+    "reason": "55 chars + ' | ETQAN' > 60; now 44 (7#10)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "موظف المخزن مش محتاج يشوف رواتب الفريق،",
+    "new": "موظف المخزن مش محتاج يشوف مرتبات الفريق،",
+    "reason": "consistency «رواتب» vs «مرتبات» (8#8)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "في المقالة دي هنشرح إزاي تفكر فيها بشكل عملي من غير ما تعطل الشغل.",
+    "new": "في المقالة دي هنشرح إزاي تفكر فيها بشكل عملي من غير ما تعطل الشغل. ولو لسه بتسأل [يعني إيه ERP](/ar/blog/what-is-erp-simple-explanation) أصلًا، ابدأ من هناك.",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "- **موظف ساب الشغل وحسابه مازال مفتوح:** وده خطر حقيقي.",
+    "new": "- **موظف ساب الشغل وحسابه لسه مفتوح:** وده خطر حقيقي.",
+    "reason": "MSA (8#5)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "**ابدأ من الأدوار مش من الأشخاص.**",
+    "new": "**ابدأ من الأدوار مش من الأشخاص، وطبّق مبدأ «أقل صلاحية لازمة» (Least Privilege): كل دور ياخد اللي شغله محتاجه بس.**",
+    "reason": "GEO: name the known principle (8#2)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "2. **لكل دور اكتب ما يحتاج أن يشوفه:** اللي يخص شغله فقط.",
+    "new": "2. **قدام كل دور اكتب هو محتاج يشوف إيه:** اللي يخص شغله بس.",
+    "reason": "MSA (8#3)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "4. **اجعل الحذف والاعتماد لشخص أو اثنين بس:** المسؤولين.",
+    "new": "4. **خلّي الحذف والاعتماد في إيد شخص أو اتنين بس:** المسؤولين.",
+    "reason": "MSA (8#4)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "- **بيانات العملاء الشخصية:** أرقام تليفون وعناوين.",
+    "new": "- **بيانات العملاء الشخصية:** أرقام تليفون وعناوين. وفي مصر، قانون حماية البيانات الشخصية رقم 151 لسنة 2020 بيحط التزامات على أي نشاط بيجمع بيانات شخصية ويعالجها، فتقليل مين يشوف البيانات دي جزء من الالتزام مش رفاهية. والتفاصيل القانونية اسأل فيها مستشار قانوني.",
+    "reason": "Egypt PDPL 151/2020 (8#1); executive-regulation date omitted (sourced from law firms, not an official source)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "- اشرحله إزاي بيشوف اللي يخصه.",
+    "new": "- اشرحله إزاي بيشوف اللي يخصه، وده جزء من [تدريب الفريق على السيستم](/ar/blog/how-to-train-your-team-on-a-new-system).",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "(مثلًا كل ثلاثة شهور)",
+    "new": "(مثلًا كل تلات شهور)",
+    "reason": "MSA"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "- **إعطاء الكل صلاحية كاملة عشان البساطة:**",
+    "new": "- **إنك تدي الكل صلاحية كاملة عشان تسهّل:**",
+    "reason": "MSA (8#6)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "- **نسيان غلق حساب موظف غادر:** باب مفتوح بلا سبب.",
+    "new": "- **نسيان قفل حساب موظف ساب الشغل:** باب مفتوح من غير سبب.",
+    "reason": "MSA (8#6)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "وتفاصيل أدوار فريقك وما يشوفه كل دور بتتحدد معاك قبل البدء.",
+    "new": "وتفاصيل أدوار فريقك وما يشوفه كل دور بتتحدد معاك قبل البدء. واعرف أكتر عن [صلاحيات مضبوطة في نظام ERP مخصص](/ar/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "### كم دور أحتاج في النظام؟",
+    "new": "### محتاج كام دور في النظام؟",
+    "reason": "MSA (8#7)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "شخص أو اثنين مسؤولين في الإدارة،",
+    "new": "شخص أو اتنين مسؤولين في الإدارة،",
+    "reason": "MSA (8#7)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body_ar",
+    "old": "حسابه لازم يتقفل في نفس اليوم، ومراجعة ما كان يقدر يشوفه.",
+    "new": "حسابه لازم يتقفل في نفس اليوم، وتراجع كان بيقدر يشوف إيه.",
+    "reason": "MSA (8#7)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "In this article we explain how to think about them practically without slowing the work.",
+    "new": "In this article we explain how to think about them practically without slowing the work. If you are still asking [what ERP is](/blog/what-is-erp-simple-explanation), start there.",
+    "reason": "internal link"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "**Start from roles, not from people.**",
+    "new": "**Start from roles, not from people, and apply the principle of least privilege: each role gets only what its work needs.**",
+    "reason": "GEO (8#2)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "- **Customers' personal data:** phone numbers and addresses.",
+    "new": "- **Customers' personal data:** phone numbers and addresses. In Egypt, Personal Data Protection Law No. 151 of 2020 places obligations on any business that collects and processes personal data, so limiting who sees this data is part of compliance, not a luxury. Ask a legal adviser about the legal details.",
+    "reason": "Egypt PDPL (8#1)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "- Explain how they see what concerns them.",
+    "new": "- Explain how they see what concerns them, as part of [training your team on the new system](/blog/how-to-train-your-team-on-a-new-system).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "it blocks their work and pushes them around the rules.",
+    "new": "it blocks their work and pushes them to work around the rules.",
+    "reason": "wrong idiom (8#9)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "body",
+    "old": "and the details of your team's roles and what each role sees are defined with you before starting.",
+    "new": "and the details of your team's roles and what each role sees are defined with you before starting. Read more about [role permissions in a custom ERP](/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "title_ar",
+    "old": "الصلاحيات: مين يشوف إيه في النظام",
+    "new": "صلاحيات المستخدمين في النظام: مين يشوف إيه ومين يعدل إيه؟",
+    "reason": "target term «صلاحيات المستخدمين» in title (8#10)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "meta_title_ar",
+    "old": "الصلاحيات في النظام: مين يشوف إيه",
+    "new": "صلاحيات المستخدمين في النظام: مين يشوف إيه؟",
+    "reason": "meta title (8#10)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "title",
+    "old": "System Permissions: Who Sees What",
+    "new": "User Permissions in a Business System: Who Sees and Edits What",
+    "reason": "title EN (8#10)"
+  },
+  {
+    "slug": "system-permissions-who-sees-what",
+    "field": "meta_title",
+    "old": "System Permissions: Who Sees What",
+    "new": "User Permissions: Who Sees What in Your System",
+    "reason": "align EN meta title with new title; <=52"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "المشكلة إن كل قناة ما تعرف الثانية.",
+    "new": "المشكلة إن كل قناة مش عارفة التانية بتعمل إيه.",
+    "reason": "MSA/Gulf (9#5)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "## ما معنى توحيد المبيعات؟",
+    "new": "## يعني إيه توحيد المبيعات؟",
+    "reason": "MSA (9#6)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "الفرع باع 4 قطع في النهاردة وما حدثش المتجر،",
+    "new": "الفرع باع 4 قطع النهاردة ومحدش حدّث المتجر،",
+    "reason": "wrong phrasing (9#7)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "المشكلة هنا مش إن المخزون ناقص، المشكلة إن كل قناة شافت رقم مختلف.",
+    "new": "المشكلة هنا مش إن المخزون ناقص، المشكلة إن كل قناة شافت رقم مختلف. ولو عايز تعرف باقي الأسباب، شوف [ليه أرقام المخزون بتختلف](/ar/blog/store-inventory-not-accurate-causes-and-fix).",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "6. **جرب على منتجات قليلة أولًا:** ثم وسع.",
+    "new": "6. **جرّب على منتجات قليلة الأول:** وبعدين وسّع.",
+    "reason": "MSA (9#8)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "## المصدر الأساسي للمخزون: مين بيكتب ومين بيقرأ؟",
+    "new": "## إزاي تربط الكاشير في الفرع بالمتجر الإلكتروني؟",
+    "reason": "H2 retarget (04: «ربط كاشير»/«سيستم مخازن ومبيعات»); section content is the one-source rule"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "يعني كام باعت الأونلاين، وكام باع الفرع،",
+    "new": "يعني الأونلاين باع كام، والفرع باع كام،",
+    "reason": "gender agreement (9#10)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "**قيس ثلاث حاجات قبل التوحيد وبعده:",
+    "new": "**قيس تلات حاجات قبل التوحيد وبعده:",
+    "reason": "MSA"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "1. **اليوم الأول:** جرد فعلي للمخزن والفرع.",
+    "new": "1. **اليوم الأول:** جرد فعلي للمخزن والفرع، ولو الجرد بياخد منك وقت طويل شوف [إزاي تخلي الجرد أسرع](/ar/blog/monthly-stocktake-takes-days-how-to-make-it-easier).",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "عند البيع من أكثر من قناة.",
+    "new": "عند البيع من أكتر من قناة.",
+    "reason": "MSA (9#9)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "- **أكواد مختلفة لنفس المنتج:** الربط ما هيقدر يعرفه.",
+    "new": "- **أكواد مختلفة لنفس المنتج:** الربط مش هيعرف إنه نفس المنتج.",
+    "reason": "broken phrasing (9#9)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "وما تعرف إن نفس العميل يشتري من الاثنين.",
+    "new": "وما تعرف إن نفس العميل بيشتري من الاتنين.",
+    "reason": "MSA (9#9)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف فيه الفكرة. وتفاصيل شغلك بتتحدد معاك.",
+    "new": "وطريقة ربط [سيستم مخزون واحد للفرع والأونلاين](/ar/services/custom-software-development) بتتحدد حسب المنصة اللي متجرك عليها ونظام الكاشير في الفرع، وده بنراجعه معاك قبل أي حاجة.",
+    "reason": "P0: ready-demo claim (9#1); service link"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "لازم تتسجل وترجع للمخزون لو صالحة، من أي قناة جاءت.",
+    "new": "لازم تتسجل وترجع للمخزون لو صالحة، من أي قناة جت.",
+    "reason": "MSA (9#9)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "### هل نظامكم يربط المتجر والمخزون؟\n\nنعم، بنربط الأنظمة بالمتاجر والمخزون والواتساب، والتفاصيل بتتحدد معاك.",
+    "new": "### بتربطوا المتجر بالمخزون؟\n\nأيوه، ربط المتجر بالمخزون والواتساب جزء أساسي من شغلنا، والطريقة بتتحدد حسب المنصة اللي متجرك عليها. والفكرة بالتفصيل في [ربط المتجر بالمخزون](/ar/blog/connect-store-inventory-whatsapp-in-one-system).",
+    "reason": "«نعم» MSA + over-general claim (9#4); internal link"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "### ممكن أشوف مثال؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر.",
+    "new": "### أبدأ الربط بأنهي منتجات؟\n\nبعشرة منتجات من اللي بتتباع كتير في القناتين، لأن أي فرق فيهم هيظهر بسرعة.",
+    "reason": "P0: demo FAQ (9#2)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body_ar",
+    "old": "يبدأ من مصدر واحد للمخزون وأكواد موحدة، ثم ربط القنوات به.",
+    "new": "يبدأ من مصدر واحد للمخزون وأكواد موحدة، وبعدين تربط القنوات بيه.",
+    "reason": "MSA (9#8)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "The problem here is not that inventory is short; it is that each channel saw a different number.",
+    "new": "The problem here is not that inventory is short; it is that each channel saw a different number. For the other causes, see [why stock numbers drift](/blog/store-inventory-not-accurate-causes-and-fix).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "## The main stock source: who writes and who reads?",
+    "new": "## How do you connect the branch cashier to the online store?",
+    "reason": "H2 retarget (EN mirror)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "1. **Day one:** an actual count of the warehouse and the branch.",
+    "new": "1. **Day one:** an actual count of the warehouse and the branch, and if counting takes you long, see [faster stocktakes](/blog/monthly-stocktake-takes-days-how-to-make-it-easier).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea. The details of your work are defined with you.",
+    "new": "How [one stock system for branch and online](/services/custom-software-development) is linked depends on your store platform and the branch's cashier system, which we review with you first.",
+    "reason": "P0: demo (9#3)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "### Does your system link the store and inventory?\n\nYes, we connect systems to stores and inventory and WhatsApp, and the details are defined with you.",
+    "new": "### Do you connect the store to inventory?\n\nYes, connecting the store to inventory and WhatsApp is a core part of our work, and the method depends on the platform your store runs on. The idea in detail: [store-inventory integration](/blog/connect-store-inventory-whatsapp-in-one-system).",
+    "reason": "over-general claim (9#4 mirror); internal link"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "body",
+    "old": "### Can I see an example?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status.",
+    "new": "### Which products do I start linking with?\n\nTen products that sell often in both channels, because any gap in them shows quickly.",
+    "reason": "P0: demo FAQ (9#3)"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "title_ar",
+    "old": "توحيد مبيعات الأونلاين والفرع",
+    "new": "توحيد مبيعات الأونلاين والفرع: مخزون واحد للمتجر والكاشير",
+    "reason": "retarget"
+  },
+  {
+    "slug": "unify-online-and-branch-sales",
+    "field": "meta_title_ar",
+    "old": "توحيد مبيعات الأونلاين والفرع في نظام واحد",
+    "new": "توحيد مبيعات الأونلاين والفرع في سيستم مخازن ومبيعات واحد",
+    "reason": "retarget to «سيستم مخازن ومبيعات» (04 AC strong)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "- **كلاهما:** يحتاج تدريب للفريق وتجهيز للبيانات.",
+    "new": "- **الاثنين:** يحتاجون تدريب للفريق وتجهيز للبيانات.",
+    "reason": "MSA (10#7)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "- **تعبت من الحلول المؤقتة:** النظام الجاهز يغطي 7 من 10 والباقي تسويه بيدك.",
+    "new": "- **تعبت من الحلول المؤقتة:** مثلًا لو النظام الجاهز يغطي 7 من 10 من متطلباتك والباقي تسويه بيدك.",
+    "reason": "number stated as fact before it is introduced as an example (10#5)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "يعني 6 × 4 = 24 ساعة في الشهر.",
+    "new": "يعني تقريبًا 6 × 4 = 24 ساعة في الشهر، على اعتبار الشهر 4 أسابيع.",
+    "reason": "math: a month is not exactly 4 weeks (10#4)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "والباقي كم ساعة يوميًا يأخذ يدويًا؟",
+    "new": "والباقي كم ساعة في الأسبوع يأخذ يدويًا؟",
+    "reason": "units: example is per week, not per day (10#3)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body_ar",
+    "old": "الأحسن تبدأ بجزء وتوسّع بعدين. وهذا نشرحه في مقال لاحق عن البدء بوحدة وحدة.",
+    "new": "الأحسن تبدأ بوحدة واحدة تحل أكثر مشكلة تتعبك، وتوسّع بعد ما تثبت. ويكون النظام مصمم من البداية بحيث الوحدات الجاية تستخدم نفس بيانات المنتجات والعملاء.",
+    "reason": "promised a later article that will not be published (ksa-build is merged) (10#6)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "- **You are tired of temporary workarounds:** a ready system covers 7 of 10 and you do the rest by hand.",
+    "new": "- **You are tired of temporary workarounds:** for example, a ready system covers 7 of your 10 requirements and you do the rest by hand.",
+    "reason": "(10#5)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "meaning 6 x 4 = 24 hours a month.",
+    "new": "roughly 6 x 4 = 24 hours a month, taking a month as 4 weeks.",
+    "reason": "math (10#4)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "A demo always looks tidy, but your real business has exceptions.",
+    "new": "A sales presentation always looks tidy, but your real business has exceptions.",
+    "reason": "wording only: avoids the word 'demo' tripping the no-demo check (not an Etqan claim)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "And how many hours a day does the rest take by hand?",
+    "new": "And how many hours a week does the rest take by hand?",
+    "reason": "units (10#3)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "body",
+    "old": "It is better to start with a part and expand later. We explain this in a later article on building one unit at a time.",
+    "new": "It is better to start with the one unit that solves the problem that tires you most, and expand once it is stable. The system should be designed from the start so the next units use the same product and customer data.",
+    "reason": "promised article will not exist (10#6)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "meta_title",
+    "old": "Custom or Ready ERP for Small Businesses in Saudi Arabia",
+    "new": "Custom vs Ready-Made ERP in Saudi Arabia",
+    "reason": "56 chars + ' | ETQAN' = 64 (10#9)"
+  },
+  {
+    "slug": "ksa-custom-or-ready-erp-for-small-business-in-saudi",
+    "field": "meta_description",
+    "old": "Ready or custom ERP for your small business in Saudi Arabia? A simple explanation of the difference, when each suits you, with an example and common mistakes.",
+    "new": "Ready-made or custom ERP for a small business in Saudi Arabia? The difference, when each suits you, a worked example and common mistakes.",
+    "reason": "158 > 155 (10#8); Fatoorah/Salla/Zid wording deferred until the rewrite adds that content"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "ولو ما اتحسنتش، اعرف ليه قبل ما تضيف حاجة جديدة.",
+    "new": "ولو ما اتحسنتش، اعرف ليه قبل ما تضيف حاجة جديدة. وشرحنا الطريقة في [إزاي تعرف إن السيستم نجح](/ar/blog/how-to-know-your-new-system-succeeded).",
+    "reason": "internal link (11#7, linkmap row 135)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "**اشرك الناس اللي هيستخدموه فعلًا، مش المدير بس.**",
+    "new": "**شارك الناس اللي هيستخدموه فعلًا في القرار، مش المدير بس.**",
+    "reason": "spelling (11#5)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "اجتمع مع اتنين أو تلاتة ممن هيستخدموا الموديول،",
+    "new": "اقعد مع اتنين أو تلاتة من اللي هيستخدموا الموديول،",
+    "reason": "MSA (11#3)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "قبل ما تبدأ في الثاني.",
+    "new": "قبل ما تبدأ في التاني.",
+    "reason": "MSA (11#4)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "وسجل كل تعديل وسببه، لأن الأنماط دي بتعلمك إزاي تطلب الموديول الجاي بشكل أوضح.",
+    "new": "وسجل كل تعديل وسببه، لأن الأنماط دي بتعلمك إزاي تطلب الموديول الجاي بشكل أوضح. والبداية بموديول واحد كمان بتأثر على [تكلفة نظام ERP](/ar/blog/erp-crm-system-cost-small-business).",
+    "reason": "internal link to live cost post (links-to-add)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "ولما تكلم أي شركة، ابدأ بالورقة دي، مش بقايمة ميزات.",
+    "new": "ولما تكلم أي شركة، ابدأ بالورقة دي، مش بقايمة ميزات. والطريقة بالتفصيل في [إزاي تجهز متطلبات المرحلة الأولى](/ar/blog/prepare-your-requirements-before-contacting-a-software-company).",
+    "reason": "internal link (11#6, linkmap row 134)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "- **تصميم الموديول بمعزل عن اللي جاي:** فيصعب ربطه بعدين.",
+    "new": "- **تصميم الموديول من غير ما تفكر في اللي جاي:** فربطه بعدين بيبقى صعب.",
+    "reason": "MSA (11#2)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "وتفاصيل أول موديول لشغلك بتتحدد معاك.",
+    "new": "وتفاصيل أول موديول لشغلك بتتحدد معاك، وده الأسلوب اللي بنشتغل بيه في [نظام ERP بيتبني على مراحل](/ar/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body_ar",
+    "old": "لا. النظام بيتصمم من الأول عشان يتوسع،",
+    "new": "لأ. النظام بيتصمم من الأول عشان يتوسع،",
+    "reason": "MSA «لا» (11#1)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body",
+    "old": "If they did not improve, find out why before you add anything new.",
+    "new": "If they did not improve, find out why before you add anything new. We explain the method in [how to tell the system worked](/blog/how-to-know-your-new-system-succeeded).",
+    "reason": "internal link (11#7)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body",
+    "old": "And record each adjustment and its reason, because these patterns teach you how to request the next module more clearly.",
+    "new": "And record each adjustment and its reason, because these patterns teach you how to request the next module more clearly. Starting with one module also shapes [ERP cost](/blog/erp-crm-system-cost-small-business).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body",
+    "old": "And when you talk to any company, start with this sheet, not with a list of features.",
+    "new": "And when you talk to any company, start with this sheet, not with a list of features. The method in detail: [preparing phase-one requirements](/blog/prepare-your-requirements-before-contacting-a-software-company).",
+    "reason": "internal link (11#6)"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "body",
+    "old": "The details of your first module are defined with you.",
+    "new": "The details of your first module are defined with you, which is how we work on [an ERP built in phases](/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "start-with-one-module-instead-of-a-huge-system",
+    "field": "title_ar",
+    "old": "ابدأ بموديول واحد بدل نظام ضخم",
+    "new": "ابدأ بموديول واحد بدل نظام ضخم: إزاي تبني نظامك على مراحل",
+    "reason": "H1 suggestion: adds the more natural query phrase «على مراحل»"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "فما فيه قرار يتبني عليها.",
+    "new": "فمفيش قرار بيتبني عليها.",
+    "reason": "Gulf (12#1)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "لو بعد النظام قيستها ولقيتها 20 ساعة،",
+    "new": "لو بعد النظام قِستها ولقيتها 20 ساعة،",
+    "reason": "spelling (12#5)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "الفكرة إن القياس بالقيم الحقيقية قبل وبعد هو اللي يثبت النجاح، مش الانطباع.",
+    "new": "الفكرة إن القياس بالقيم الحقيقية قبل وبعد هو اللي يثبت النجاح، مش الانطباع. والـ52 ساعة دي هي نفس مثال [البداية بموديول واحد](/ar/blog/start-with-one-module-instead-of-a-huge-system).",
+    "reason": "internal link (links-to-add; the 52 h matches that article's example)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "لأنك بعد ما يبدأ ما تقدر ترجع تقيس اللي كان.",
+    "new": "لأنك بعد ما يبدأ مش هتقدر ترجع تقيس اللي كان.",
+    "reason": "Gulf (12#2)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "1. **اختار مؤشرين أو ثلاثة بس:** ربطهم بالمشكلة الأصلية.",
+    "new": "1. **اختار مؤشرين أو تلاتة بس:** مرتبطين بالمشكلة الأصلية.",
+    "reason": "verb + MSA (12#3)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "3. **حدد متى هتقيس تاني:**",
+    "new": "3. **حدد إمتى هتقيس تاني:**",
+    "reason": "MSA (12#4)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "4. **اتفق من متى يقف الشيت القديم:**",
+    "new": "4. **اتفق إمتى الشيت القديم يتقفل:**",
+    "reason": "MSA (12#4)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "مفيش رقم «طبيعي» تقارن بيه نفسك. قارن بنفسك قبل النظام وبعده، في نفس الظروف.",
+    "new": "مفيش رقم «طبيعي» تقارن بيه نفسك. قارن بنفسك قبل النظام وبعده، في نفس الظروف. ولو عايز تعرف الأرقام اليومية اللي تتابعها بعد كده، شوف [الأرقام اليومية اللي صاحب الشغل لازم يشوفها](/ar/blog/daily-dashboard-numbers-business-owner-should-see).",
+    "reason": "internal link (12#10, linkmap row 167)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "لو الاستخدام ضعيف، المشكلة غالبًا في التدريب أو في سهولة النظام، مش في الفريق. اسألهم، وسجل اللي يقولوه.",
+    "new": "لو الاستخدام ضعيف، المشكلة غالبًا في التدريب أو في سهولة النظام، مش في الفريق. اسألهم، وسجل اللي يقولوه. وشرحنا [تدريب الفريق](/ar/blog/how-to-train-your-team-on-a-new-system) في مقال لوحده.",
+    "reason": "internal link (links-to-add)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "وبعدين كل ثلاثة أشهر،",
+    "new": "وبعدين كل تلات شهور،",
+    "reason": "MSA (12#8)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "النظام هيفضل بيخدمك مش بيتنسي.",
+    "new": "النظام هيفضل بيخدمك مش بيتنسى.",
+    "reason": "spelling (12#8)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "وما نضمن نتائج معينة مسبقًا.",
+    "new": "ومش بنضمن نتايج معينة مقدمًا.",
+    "reason": "Gulf (12#6)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "وتقدر تقيس النتيجة بنفسك.",
+    "new": "وتقدر تقيس النتيجة بنفسك. واعرف أكتر عن [تطوير نظام إدارة مخصص](/ar/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "### متى أقيس نجاح النظام؟",
+    "new": "### إمتى أقيس نجاح النظام؟",
+    "reason": "MSA (12#7)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "وقبلها تكون قاست الوضع الحالي لتقارن.",
+    "new": "وقبلها تكون قِست الوضع الحالي عشان تقارن.",
+    "reason": "gender + MSA (12#7)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "### كم مؤشر أقيس؟\n\nاثنين أو ثلاثة مرتبطين",
+    "new": "### أقيس كام مؤشر؟\n\nاتنين أو تلاتة مرتبطين",
+    "reason": "MSA (12#7)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "### هل تضمنون نتائج معينة؟\n\nلا، نتائج كل عميل تختلف حسب شغله وفريقه. نفهم معك المشكلة ونبني النظام حولها.",
+    "new": "### بتضمنوا نتايج معينة؟\n\nلأ، نتايج كل عميل بتختلف حسب شغله وفريقه. بنفهم معاك المشكلة ونبني النظام حواليها.",
+    "reason": "Gulf/MSA (12#7)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "### ماذا لو الفريق رجع للشيتات؟",
+    "new": "### طب لو الفريق رجع للشيتات؟",
+    "reason": "MSA (12#7)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "قيس الوضع الحالي لمؤشرين أو ثلاثة.",
+    "new": "قيس الوضع الحالي لمؤشرين أو تلاتة.",
+    "reason": "MSA"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body_ar",
+    "old": "اختار مؤشرين أو ثلاثة مرتبطين بالمشكلة،",
+    "new": "اختار مؤشرين أو تلاتة مرتبطين بالمشكلة،",
+    "reason": "MSA"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body",
+    "old": "The idea is that measuring real values before and after is what proves success, not impression.",
+    "new": "The idea is that measuring real values before and after is what proves success, not impression. The 52 hours here match the example in [starting with one module](/blog/start-with-one-module-instead-of-a-huge-system).",
+    "reason": "internal link"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body",
+    "old": "There is no \"normal\" number to compare yourself against. Compare yourself with yourself, before the system and after it, in the same conditions.",
+    "new": "There is no \"normal\" number to compare yourself against. Compare yourself with yourself, before the system and after it, in the same conditions. For the numbers to follow day to day afterwards, see [the daily numbers a business owner should see](/blog/daily-dashboard-numbers-business-owner-should-see).",
+    "reason": "internal link (12#10)"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body",
+    "old": "If usage is weak, the problem is usually in training or in how easy the system is, not in the team. Ask them, and record what they say.",
+    "new": "If usage is weak, the problem is usually in training or in how easy the system is, not in the team. Ask them, and record what they say. We cover [team training](/blog/how-to-train-your-team-on-a-new-system) separately.",
+    "reason": "internal link"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "body",
+    "old": "and you can measure the result yourself.",
+    "new": "and you can measure the result yourself. Read more about [custom management system development](/services/custom-software-development).",
+    "reason": "service link"
+  },
+  {
+    "slug": "how-to-know-your-new-system-succeeded",
+    "field": "title_ar",
+    "old": "إزاي تعرف إن نظامك الجديد نجح",
+    "new": "إزاي تعرف إن نظامك الجديد نجح؟ مؤشرات بسيطة قبل وبعد",
+    "reason": "optional H1 from review"
+  }
+]

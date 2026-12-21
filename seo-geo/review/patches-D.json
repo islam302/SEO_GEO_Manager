@@ -1,0 +1,1990 @@
+[
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "title_ar",
+  "old": "7 علامات إن متجرك كبر على الشيتات",
+  "new": "7 علامات إن متجرك كبر على الإكسل (وإمتى الشيت لسه كفاية)",
+  "reason": "SEO: title/H1 recommended by review (keyword «بديل اكسل»)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "title",
+  "old": "7 Signs Your Store Has Outgrown Spreadsheets",
+  "new": "7 Signs Your Store Has Outgrown Spreadsheets (and When a Sheet Is Still Enough)",
+  "reason": "SEO: title recommended by review"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "meta_title_ar",
+  "old": "7 علامات إن متجرك كبر على الشيتات",
+  "new": "7 علامات إن متجرك كبر على الإكسل والشيتات",
+  "reason": "SEO: metaTitle recommended by review"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "meta_description_ar",
+  "old": "متجرك بقى أكبر من الشيت؟ شوف 7 علامات واضحة، مع مثال بالأرقام عن الوقت اللي بيضيع، وإزاي تقيّم موقفك بهدوء.",
+  "new": "بتسجل الأوردر مرتين وبتبيع منتجات خلصت؟ 7 علامات إن متجرك محتاج بديل للإكسل، وإزاي تقيس الوقت الضايع قبل ما تقرر.",
+  "reason": "SEO: metaDesc recommended by review"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "الشيت كان حل ممتاز لما المتجر بدأ:",
+  "new": "لو عندك أكتر من قناة بيع (موقع وواتساب أو فرع) وأكتر من شخص بيعدل في المخزون، فالإكسل غالبًا بقى عبء: بتسجل الأوردر مرتين، وبتبيع منتج خلص، ومش عارف رقمك الحقيقي دلوقتي. دي 7 علامات تتأكد بيها، وإمتى الشيت لسه كفاية.\n\nالشيت كان حل ممتاز لما المتجر بدأ:",
+  "reason": "SEO/GEO #4: direct-answer opening paragraph with «إكسل»"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "كل نسخة فرصة للغلط، وكل نسخة وقت بيضيع.",
+  "new": "كل نسخة فرصة للغلط، وكل نسخة وقت بيضيع. ولو دي مشكلتك، ابدأ بـ[تجميع الأوردرات من الواتساب والموقع](/ar/blog/organize-whatsapp-website-sheet-orders) في مكان واحد.",
+  "reason": "link: organize-whatsapp (sign 1)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "الخطوة دي بتعتمد عليك أنت،",
+  "new": "الخطوة دي معتمدة عليك إنت،",
+  "reason": "language #7: «إنت» voice"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "والعميل ده ممكن ما يرجعش.",
+  "new": "والعميل ده ممكن ما يرجعش. ولو بتتكرر، شوف [أسباب إن المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix) وإزاي تصلحها.",
+  "reason": "link: store-inventory (sign 3)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "4. **اكتب ثلاث مشاكل بتكلفك أكتر:**",
+  "new": "4. **اكتب أكتر تلات مشاكل بتكلفك:**",
+  "reason": "language #6: فصحى «ثلاث»"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "أو نظام مخصص يعالج المشاكل التلاتة.",
+  "new": "أو نظام مخصص يعالج المشاكل التلاتة.\n\nالخيارات التلاتة باختصار:\n\n- **شيت مشترك بصلاحيات (زي Google Sheets):** لو المشكلة في النسخ المتعددة.\n- **برنامج مخزون جاهز:** لو شغلك قريب من المعتاد.\n- **نظام مخصص:** لو عندك قنوات كتير وخطوات خاصة.",
+  "reason": "content #9: explain the middle options"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "والمخزون يتحدث من نفس المصدر.**",
+  "new": "والمخزون يتحدث من نفس المصدر.** وشرحنا الفكرة بالتفصيل في [ربط المتجر والمخزون والواتساب](/ar/blog/connect-store-inventory-whatsapp-in-one-system).",
+  "reason": "link: connect-store-inventory-whatsapp (solution section)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "- ميزة ذكاء اصطناعي جوه النظام (زي بوت واتساب بيرد على العميل بحالة الأوردر)، من غير ما الـ AI يبقى هو الوعد الرئيسي.",
+  "new": "- رد تلقائي على واتساب بحالة الأوردر من بيانات النظام نفسه، ولما السؤال يخرج عن حدوده بيتحول لحد من فريقك.",
+  "reason": "language/fact #3: internal writer note published as copy; status bot is rules-based"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "عندنا Demo جاهز لمتجر مع مخزون وبوت واتساب لحالة الأوردر، تقدر تشوف الفكرة فيه قبل ما تقرر أي حاجة. تفاصيل التنفيذ بتتحدد على حسب شغلك.",
+  "new": "لو حابب تشوف الفكرة على متجرك إنت، ابعتلنا نتيجة أسبوع المراقبة ونشرحلك في مكالمة قصيرة الحل يبدأ منين، من غير أي التزام. تفاصيل التنفيذ بتتحدد على حسب شغلك، وتقدر تعرف أكتر عن [سيستم لإدارة المتجر بدل الإكسل](/ar/services/custom-software-development) في صفحة الخدمة.",
+  "reason": "rule #1 (P0): remove ready-demo claim; link #5: service page"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "### هل النظام محتاج موظف تقني عندي؟\n\nده بيتحدد معاك أثناء تحديد المتطلبات. مش هنأكد تفاصيل تشغيلية قبل ما نفهم شغلك، فاحكيلنا ونشوف معاك.",
+  "new": "### إمتى أسيب الإكسل وأعمل سيستم لمتجري؟\n\nلما تلاقي 3 علامات أو أكتر بتتكرر كل أسبوع، أو علامة واحدة بتضيعلك عملاء. قبلها، تنظيم الشيت غالبًا كفاية.",
+  "reason": "SEO #8: replace filler FAQ with search-phrased question"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body_ar",
+  "old": "أو حل أكبر منه.",
+  "new": "أو حل أكبر منه. ولو قررت تنقل، اعمل خطة واضحة لـ[نقل بياناتك من الإكسل للسيستم](/ar/blog/move-data-from-spreadsheets-to-new-system).",
+  "reason": "link: move-data (conclusion)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "The spreadsheet was an excellent solution when your store started:",
+  "new": "If you have more than one sales channel (a website and WhatsApp, or a branch) and more than one person editing stock, Excel has probably become a burden: you record orders twice, sell products that ran out, and do not know your real numbers right now. Here are 7 signs to check, and when a sheet is still enough.\n\nThe spreadsheet was an excellent solution when your store started:",
+  "reason": "SEO/GEO #4: direct-answer opening paragraph"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "Every copy is a chance for error and costs time.",
+  "new": "Every copy is a chance for error and costs time. If this is your problem, start with [collecting orders from WhatsApp and the site](/blog/organize-whatsapp-website-sheet-orders) in one place.",
+  "reason": "link: organize-whatsapp (sign 1)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "The result is an apology, and that customer may not return.",
+  "new": "The result is an apology, and that customer may not return. If it keeps happening, read [why your stock numbers are off](/blog/store-inventory-not-accurate-causes-and-fix) and how to fix it.",
+  "reason": "link: store-inventory (sign 3)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "or a custom system that addresses the three problems.",
+  "new": "or a custom system that addresses the three problems.\n\nThe three options in brief:\n\n- **A shared sheet with permissions (such as Google Sheets):** if the problem is multiple copies.\n- **A ready-made inventory program:** if your work is close to the usual.\n- **A custom system:** if you have many channels and your own steps.",
+  "reason": "content #9: explain the middle options"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "so an order is recorded once and stock updates from the same source.**",
+  "new": "so an order is recorded once and stock updates from the same source.** We explain the idea in detail in [connect store, inventory and WhatsApp](/blog/connect-store-inventory-whatsapp-in-one-system).",
+  "reason": "link: connect-store-inventory-whatsapp (solution section)"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "- An AI feature inside the system (such as a WhatsApp bot that tells the customer their order status), without AI being the main promise.",
+  "new": "- An automatic WhatsApp reply with the order status, taken from the system's own data, that hands the customer to someone on your team when the question goes beyond it.",
+  "reason": "language/fact #3: internal writer note published as copy"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "We have a ready demo of a store with inventory and a WhatsApp order-status bot, so you can see the idea before deciding anything. Implementation details depend on your business.",
+  "new": "If you want to see how this would work for your store, send us your week of observation and we will walk you through where to start on a short call, with no commitment. Implementation details depend on your business, and you can read more about [a store management system instead of Excel](/services/custom-software-development) on our service page.",
+  "reason": "rule #2 (P0): remove ready-demo claim; link #5: service page"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "### Does a system need a technical employee on my side?\n\nThat is defined with you when requirements are set. We will not confirm operational details before understanding your work, so tell us about it and we will see.",
+  "new": "### When should I leave Excel and get a system for my store?\n\nWhen you find 3 or more signs repeating every week, or a single sign that loses you customers. Before that, organizing the sheet is usually enough.",
+  "reason": "SEO #8: replace filler FAQ with search-phrased question"
+ },
+ {
+  "slug": "7-signs-your-store-outgrew-spreadsheets",
+  "field": "body",
+  "old": "or a larger solution.",
+  "new": "or a larger solution. If you decide to move, plan [moving your data from Excel](/blog/move-data-from-spreadsheets-to-new-system) first.",
+  "reason": "link: move-data (conclusion)"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "meta_title_ar",
+  "old": "الفرق بين ERP وCRM: شرح بسيط",
+  "new": "الفرق بين ERP وCRM بمثال من الشغل اليومي",
+  "reason": "SEO: stronger metaTitle suggested by review (40 chars)"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "## الفرق باختصار",
+  "new": "## إيه الفرق بين ERP وCRM باختصار؟",
+  "reason": "SEO #8: H2 in search phrasing"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "- **ERP:** نظام واحد بيجمع شغل الشركة من مخزون ومبيعات وحسابات في مكان واحد.",
+  "new": "- **ERP:** نظام واحد بيجمع شغل الشركة الداخلي (مخزون ومبيعات ومشتريات وحسابات، وأحيانًا الموارد البشرية) في مكان واحد.",
+  "reason": "fact #6: fuller ERP definition"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "- **CRM:** نظام بيجمع معلومات العملاء ومتابعتك معاهم من أول استفسار لحد البيع.",
+  "new": "- **CRM:** نظام بيجمع معلومات العملاء ومتابعتك معاهم من أول استفسار لحد البيع.\n\nولو عايز تفهم الـ ERP لوحده الأول، اقرا [شرح مبسط لنظام ERP](/ar/blog/what-is-erp-simple-explanation).",
+  "reason": "link: what-is-erp"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "| أكتر من يستخدمه |",
+  "new": "| مين بيستخدمه أكتر |",
+  "reason": "language #5"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "وكل ما الربط بينهم أنضف، قلّ التسجيل المكرر.",
+  "new": "وكل ما الربط بينهم أنضف، قلّ التسجيل المكرر. ولو شركتك خدمات وعايز تبدأ بالـ CRM، اقرا [CRM لشركة خدمات صغيرة](/ar/blog/crm-for-small-service-company).",
+  "reason": "link: crm-for-small-service-company"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "المشكلة اللي بتوجعني متعلقة",
+  "new": "المشكلة اللي واجعاك متعلقة",
+  "reason": "language #7"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "## جاهز ولا مخصص؟\n\n**الـ ERP والـ CRM ممكن يبقوا جاهزين أو مبنيين مخصوص على شغلك.** الجاهز بتتأقلم معاه، والمخصص بيتبني حوالين طريقتك. لو عايز تقارن بينهم بتفصيل أكتر، اقرا [مقال اختيار شركة تطوير البرمجيات](/ar/blog/how-to-choose-a-software-development-company).\n\n",
+  "new": "",
+  "reason": "content #9 + link #3: drop duplicated ready-vs-custom section (cannibalization) and its misleading link text"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "**في إتقان بنبني أنظمة مخصصة (ERP وCRM) على طريقة شغلك، مع تكامل وأتمتة ذكية، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني الـ ERP والـ CRM كنظام واحد مربوط ببعضه، عشان العميل لما يوافق يتحول لأوردر وفاتورة من غير ما حد ينقل حاجة بإيده.**",
+  "reason": "language #11: replace boilerplate"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "عندنا Demo لمتجر مع مخزون وبوت واتساب لحالة الأوردر، وDemo لـ CRM مصغر مع AI Copilot، تقدر تشوف الفكرة فيهم قبل أي قرار.",
+  "new": "لو مش متأكد مشكلتك عند العميل ولا جوه الشركة، احكيلنا رحلة عميلك ونقولك بصراحة تبدأ بأنهي جزء. وتقدر تعرف أكتر عن [نظام ERP وCRM مخصص](/ar/services/custom-software-development) في صفحة الخدمة.",
+  "reason": "rule #1 (P0): remove double demo claim; link: service page"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "مراجعة الحسابات والقرارات المالية بتضل مسؤولية المختصين.",
+  "new": "مراجعة الحسابات والقرارات المالية بتفضل مسؤولية المحاسب والمختصين.",
+  "reason": "language #4: «بتضل» Levantine"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "ولو لك خطوات خاصة فالمخصص أنسب.",
+  "new": "ولو لك خطوات خاصة فالمخصص أنسب. ولو عايز تعرف التكلفة بتتحدد إزاي في الحالتين، اقرا [إيه اللي بيحدد تكلفة نظام ERP أو CRM](/ar/blog/erp-crm-system-cost-small-business).",
+  "reason": "link #3/#9: short FAQ answer + honest link to cost article"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "## The difference in brief",
+  "new": "## What is the difference between ERP and CRM in brief?",
+  "reason": "SEO #8: H2 in search phrasing"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "- **ERP:** one system that brings a company's work (inventory, sales, accounting) into one place.",
+  "new": "- **ERP:** one system that brings a company's internal work (inventory, sales, purchasing, accounting, and sometimes HR) into one place.",
+  "reason": "fact #6: fuller ERP definition"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "- **CRM:** a system that gathers customer information and your follow-up with them, from the first inquiry to the sale.",
+  "new": "- **CRM:** a system that gathers customer information and your follow-up with them, from the first inquiry to the sale.\n\nIf you want to understand the ERP on its own first, read [ERP explained simply](/blog/what-is-erp-simple-explanation).",
+  "reason": "link: what-is-erp"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "So the stronger approach is often an integrated system that links both when you need it.",
+  "new": "So it often makes more sense to have one integrated system that links both when you need it.",
+  "reason": "language #10: avoid superlative-like phrasing"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "The cleaner the link between them, the less duplicate recording.",
+  "new": "The cleaner the link between them, the less duplicate recording. If you run a service company and want to start with the CRM, read [CRM for a small service company](/blog/crm-for-small-service-company).",
+  "reason": "link: crm-for-small-service-company"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "## Ready-made or custom?\n\n**ERP and CRM can be ready-made or built around your way of working.** With ready-made you adapt to it, and with custom it is built around your method. For a closer comparison, read [this article on choosing a software company](/blog/how-to-choose-a-software-development-company).\n\n",
+  "new": "",
+  "reason": "content #9 + link #3: drop duplicated ready-vs-custom section and its misleading link text"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "**At Etqan we build custom systems (ERP and CRM) around your way of working, with integration, smart automation, and AI features inside the system.**",
+  "new": "**At Etqan we build the ERP and the CRM as one connected system, so when a customer agrees it turns into an order and an invoice without anyone moving anything by hand.**",
+  "reason": "language #11: replace boilerplate"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "We have a ready demo of a store with inventory and a WhatsApp order-status bot, and a demo of a mini CRM with an AI Copilot, so you can see the idea in both before deciding.",
+  "new": "If you are not sure whether your problem sits with customers or inside the company, walk us through your customer journey and we will tell you honestly which part to start with. You can read more about [custom ERP and CRM](/services/custom-software-development) on our service page.",
+  "reason": "rule #2 (P0): remove double demo claim; link: service page"
+ },
+ {
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "If you have your own steps, custom may fit better.",
+  "new": "If you have your own steps, custom may fit better. To see how cost is decided in both cases, read [what drives ERP and CRM cost](/blog/erp-crm-system-cost-small-business).",
+  "reason": "link #3/#9: short FAQ answer + honest link to cost article"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "title_ar",
+  "old": "CRM لشركة خدمات صغيرة",
+  "new": "برنامج إدارة العملاء (CRM) لشركة خدمات صغيرة: تبدأ منين؟",
+  "reason": "SEO: title/H1 recommended by review"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "title",
+  "old": "A CRM for a Small Service Company: What It Is and Where to Start",
+  "new": "CRM for a Small Service Company: What It Is and Where to Start",
+  "reason": "SEO: title recommended by review"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "meta_title_ar",
+  "old": "CRM لشركة خدمات صغيرة: إيه هو ومنين تبدأ",
+  "new": "برنامج إدارة العملاء CRM لشركة خدمات صغيرة",
+  "reason": "SEO: metaTitle recommended by review"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "meta_description_ar",
+  "old": "إزاي يساعد نظام CRM مخصص شركة خدمات صغيرة تجمع عملاءها ومتابعاتها في مكان واحد، مع مثال بالأرقام وخطوات بداية بسيطة.",
+  "new": "عملاءك موزعين على واتساب وشيتات؟ إزاي CRM بسيط يجمع العملاء والمتابعات والعروض في مكان واحد، وتبدأ بست حاجات بس.",
+  "reason": "SEO: metaDesc recommended by review"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "لو إنت صاحب شركة خدمات صغيرة",
+  "new": "الـ CRM لشركة خدمات صغيرة هو مكان واحد فيه كل عميل ومرحلته وموعد متابعته ومين مسؤول عنه، بدل ما البيانات تفضل على واتساب الموبايلات والشيتات. تبدأ بست حاجات بس، وممكن تجربها على شيت قبل أي نظام.\n\nلو إنت صاحب شركة خدمات صغيرة",
+  "reason": "SEO/GEO #8: direct-answer opening paragraph"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "ومعناها إدارة العلاقة مع العملاء.",
+  "new": "ومعناها إدارة العلاقة مع العملاء. ولو بتخلط بينه وبين الـ ERP، اقرا [الفرق بين CRM وERP](/ar/blog/difference-between-erp-and-crm).",
+  "reason": "link: difference-between-erp-and-crm"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "**شركات الخدمات بتعتمد على العلاقة مع العميل أكتر من أي نشاط تاني، فأي متابعة بتتنسى بتكلفها عميل.**",
+  "new": "**شركات الخدمات معتمدة جدًا على العلاقة مع العميل، فأي متابعة بتتنسى ممكن تكلفها عميل.**",
+  "reason": "fact #6: unverifiable absolute generalization"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "وشيت فيه نص الأسماء.",
+  "new": "وشيت فيه نص الأسماء. ولو أغلب عملاءك بييجوا من الواتساب، شوف إزاي تعمل [متابعة عملاء الواتساب](/ar/blog/whatsapp-customers-getting-lost-follow-up) من غير ما حد يضيع.",
+  "reason": "link: whatsapp-customers-getting-lost-follow-up (recurring problems)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "- لو متوسط قيمة العقد الواحد من العملاء دول كان 5000 جنيه فرضًا، ونصهم بس كان هيقفل.",
+  "new": "- ولو افترضنا إن نصهم بس كان هيقفل لو اتتابع.",
+  "reason": "rule #1 (P0): currency amount removed"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "القيمة المفقودة: 5 × 5000 = 25000 جنيه في الشهر. الأرقام دي للتوضيح بس، مش من شركة حقيقية، والمهم الفكرة: متابعة واحدة منسية ممكن تكلفك أكتر من نظام كامل.",
+  "new": "اضرب الـ 5 دول في متوسط قيمة العقد عندك، وهتعرف المتابعة المنسية بتكلفك قد إيه في الشهر. الأرقام دي للتوضيح بس، مش من شركة حقيقية.",
+  "reason": "rule #2 (P0): currency amount + implied comparison with system price removed"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "5. **ابدأ بمكان واحد للمتابعة:** شيت منظم أو نظام، مش اثنين.",
+  "new": "5. **ابدأ بمكان واحد للمتابعة:** شيت منظم أو نظام، مش اتنين.",
+  "reason": "language: فصحى «اثنين»"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "## إزاي يبان الـ CRM في ثلاث شركات خدمات مختلفة؟",
+  "new": "## إزاي يبان الـ CRM في تلات شركات خدمات مختلفة؟",
+  "reason": "language #9"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "ثلاث أمثلة بسيطة:",
+  "new": "تلات أمثلة بسيطة:",
+  "reason": "language #9"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "المتابعة المهمة هنا هي موعد المعاينة والرد على العرض.",
+  "new": "المتابعة المهمة هنا هي موعد المعاينة والرد على العرض. وده محتاج [جدولة زيارات الفنيين](/ar/blog/scheduling-visits-and-appointments-for-service-company) بشكل واضح.",
+  "reason": "link: scheduling-visits (maintenance company)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "المتابعة المهمة هي تذكير بموعد الدورة ومتابعة اللي حجز ولسه ما دفعش.",
+  "new": "المتابعة المهمة هي تذكير بموعد الدورة ومتابعة اللي حجز ولسه ما دفعش. ولو نشاطك أكاديمية أو سنتر، عندنا [Etqan Tutor](/ar/projects/etqan-tutor) كمنتج جاهز.",
+  "reason": "content #10: link to Etqan Tutor"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "الأرقام هنا أمثلة. جرّب على شغلك وعدّل حسب اللي بينجح.",
+  "new": "الأرقام هنا أمثلة. جرّب على شغلك وعدّل حسب اللي بينجح. ولو عايز تفاصيل أكتر عن [متابعة عروض الأسعار](/ar/blog/quotations-sales-follow-up-in-one-system)، اقرا المقال ده.",
+  "reason": "link: quotations-sales-follow-up (quotes section)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "النظام الجاهز ممكن يجبرك تغير شغلك عشان يناسبه، والمخصص بيمشي معاك.",
+  "new": "النظام الجاهز ممكن يجبرك تغير شغلك عشان يناسبه، والمخصص بيمشي معاك. ولو مراحلك قريبة من المعتاد، CRM جاهز ممكن يكفيك في البداية.",
+  "reason": "content #11: admit ready-made may be enough"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني CRM على مراحل شغلك إنت: معاينة، عرض، عقد، تجديد. وممكن نضيف جواه مساعد ذكي يلخصلك المحادثة، والقرار بيفضل عندك.**",
+  "reason": "language #7: «إحنا» voice, replace boilerplate"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "عندنا Demo لـ mini CRM مع AI Copilot تقدر تشوف فيه فكرة النظام قبل ما تقرر.",
+  "new": "احكيلنا مراحل عميلك من أول رسالة لحد العقد، ونشرحلك في مكالمة قصيرة شكل الـ CRM اللي يمشي عليها.",
+  "reason": "rule #4 (P0): remove demo claim (section)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "وتفاصيل شغلك بتتحدد معاك الأول.",
+  "new": "وتفاصيل شغلك بتتحدد معاك الأول. وتقدر تعرف أكتر عن [تطوير CRM مخصص لشركتك](/ar/services/custom-software-development) في صفحة الخدمة.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "والقرار بيفضل عندك أنت وفريقك.",
+  "new": "والقرار بيفضل عندك إنت وفريقك. واتكلمنا عن مثال منها في [تلخيص المحادثات بالذكاء الاصطناعي](/ar/blog/ai-customer-conversation-summary-inside-crm).",
+  "reason": "link: ai-customer-conversation-summary (AI FAQ)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo لـ mini CRM مع AI Copilot تقدر تشوف فيه الفكرة.\n\n",
+  "new": "",
+  "reason": "rule #4 (P0): remove demo FAQ"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "If you own a small service company",
+  "new": "A CRM for a small service company is one place holding every client, their stage, their follow-up date and who owns them, instead of data staying in phone WhatsApp chats and sheets. You start with six things only, and you can try them on a sheet before any system.\n\nIf you own a small service company",
+  "reason": "SEO/GEO #8: direct-answer opening paragraph"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "The name is short for Customer Relationship Management.",
+  "new": "The name is short for Customer Relationship Management. If you mix it up with ERP, read [CRM vs ERP](/blog/difference-between-erp-and-crm).",
+  "reason": "link: difference-between-erp-and-crm"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "**Service companies depend on the client relationship more than any other business, so any forgotten follow-up costs a client.**",
+  "new": "**Service companies depend heavily on the client relationship, so any forgotten follow-up can cost them a client.**",
+  "reason": "fact #6: unverifiable absolute generalization"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "and a sheet holding half the names.",
+  "new": "and a sheet holding half the names. If most of your clients come through WhatsApp, see [WhatsApp customer follow-up](/blog/whatsapp-customers-getting-lost-follow-up).",
+  "reason": "link: whatsapp-customers-getting-lost-follow-up"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "- If the average contract value of those clients was 5,000 EGP (an assumption), and half of them would have closed...",
+  "new": "- Assume half of them would have closed with follow-up.",
+  "reason": "rule #3 (P0): currency amount removed"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "The lost value: 5 x 5,000 = 25,000 EGP a month. These numbers are for illustration only, not from a real company. The idea is that a single forgotten follow-up can cost more than a whole system.",
+  "new": "Multiply those 5 by your own average contract value to see what forgotten follow-ups cost you each month. These numbers are for illustration only, not from a real company.",
+  "reason": "rule #3 (P0): currency amount + implied comparison with system price removed"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "The key follow-ups here are the inspection date and the answer to the quote.",
+  "new": "The key follow-ups here are the inspection date and the answer to the quote. That calls for a clear way of [scheduling technician visits](/blog/scheduling-visits-and-appointments-for-service-company).",
+  "reason": "link: scheduling-visits"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "following up with whoever reserved but has not paid.",
+  "new": "following up with whoever reserved but has not paid. If you run an academy or a tutoring center, we have [Etqan Tutor](/projects/etqan-tutor) as a ready product.",
+  "reason": "content #10: link to Etqan Tutor"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "Try them on your business and adjust to what works.",
+  "new": "Try them on your business and adjust to what works. For more detail, read about [quotation follow-up](/blog/quotations-sales-follow-up-in-one-system).",
+  "reason": "link: quotations-sales-follow-up"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "while a custom one follows you.",
+  "new": "while a custom one follows you. And if your stages are close to the usual, a ready-made CRM may be enough at the start.",
+  "reason": "content #11: admit ready-made may be enough"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan we build a CRM around your own stages: inspection, quote, contract, renewal. We can add an assistant inside it that summarizes the conversation for you, and the decision stays with you.**",
+  "reason": "language #7: «we» voice, replace boilerplate"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "We have a ready demo of a mini CRM with an AI Copilot so you can see the idea before deciding.",
+  "new": "Tell us your customer stages from the first message to the contract, and we will walk you through on a short call what a CRM built around them would look like.",
+  "reason": "rule #4 (P0): remove demo claim (section)"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "The details of your work are defined with you first.",
+  "new": "The details of your work are defined with you first. You can read more about [custom CRM development](/services/custom-software-development) on our service page.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "### Who starts the automatic follow-up?\n\nThat is defined with the system itself. What matters is deciding when follow-up happens and who owns it.",
+  "new": "### How do I set follow-up dates?\n\nWrite a follow-up date on every quote at the moment you send it. The interval depends on your service and how fast your customers decide, and each follow-up needs a named owner.",
+  "reason": "language #5 (EN): FAQ must match the Arabic question"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "and decisions stay with you and your team.",
+  "new": "and decisions stay with you and your team. We cover one example in [AI conversation summaries](/blog/ai-customer-conversation-summary-inside-crm).",
+  "reason": "link: ai-customer-conversation-summary"
+ },
+ {
+  "slug": "crm-for-small-service-company",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a mini CRM with an AI Copilot, and you can see the idea in it.\n\n",
+  "new": "",
+  "reason": "rule #4 (P0): remove demo FAQ"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "title_ar",
+  "old": "الأتمتة للشركات الصغيرة: إزاي تبدأ",
+  "new": "أتمتة الأعمال للشركات الصغيرة: تبدأ منين؟",
+  "reason": "SEO: title on real keyword «أتمتة الأعمال» (04)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "title",
+  "old": "Automation for Small Businesses: How to Start",
+  "new": "Business Automation for Small Companies: Where to Start",
+  "reason": "SEO: title aligned with AR keyword"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "meta_title_ar",
+  "old": "الأتمتة للشركات الصغيرة: إزاي تبدأ",
+  "new": "أتمتة الأعمال للشركات الصغيرة: تبدأ منين؟",
+  "reason": "SEO: recommended metaTitle (40 chars)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "لكن الحقيقة إن الشركات الصغيرة هي اللي محتاجاها أكتر، لأن الوقت عندها أغلى والفريق أصغر.",
+  "new": "لكن الشركات الصغيرة ممكن تستفيد منها جدًا، لأن الفريق صغير وكل ساعة فارقة.",
+  "reason": "fact #3: unverified generalisation stated as «الحقيقة»"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "## منين تختار أول مهمة تأتمتها؟\n\n**اختار مهمة بتتكرر كتير، قواعدها واضحة، وغلطتها بتكلف.** اسأل نفسك الأسئلة دي:\n\n- المهمة دي بتتكرر كام مرة في اليوم أو الأسبوع؟\n- هل في قاعدة واضحة بتتبعها دايمًا؟\n- لو اتغلطت، إيه التكلفة؟\n- هل اللي بيعملها بيضيع وقت كبير عليها؟\n\nأكتر المهام اللي بتنفع للأتمتة هي: تنزيل المخزون بعد البيع، ردود العملاء المتكررة، التذكير بالمواعيد، ونقل البيانات بين الأدوات.\n\n",
+  "new": "## إزاي تختار أول مهمة تأتمتها؟\n\n**اختار مهمة بتتكرر كتير، وليها قاعدة ثابتة، وغلطها بيكلف.** اسأل نفسك عن كل مهمة الخمس أسئلة دي:\n\n- **بتتكرر كام مرة في الأسبوع؟** كل ما زادت، زادت قيمة الأتمتة.\n- **ليها قاعدة ثابتة تقدر تشرحها في جملتين؟** مثلًا «لما الأوردر يتشحن، ابعت رسالة». لو كل مرة بتتقرر بشكل مختلف، صعب تتأتمت.\n- **بتاخد وقت قد إيه كل مرة؟** مهمة صغيرة بتتكرر عشرات المرات بتجمع وقت كبير.\n- **لو حد نسيها أو غلط فيها، إيه اللي بيحصل؟** لو ده بيكلفك عميل أو فلوس، يبقى هي أولوية.\n- **البيانات اللي محتاجاها موجودة في مكان واحد؟** لو مبعثرة، ابدأ بتجميعها.\n\nوحط إجاباتك في جدول بسيط زي ده:\n\n| المهمة | بتتكرر كام مرة؟ | ليها قاعدة؟ | غلطها بيكلف إيه؟ |\n|---|---|---|---|\n| تنزيل المخزون بعد البيع | مع كل أوردر | أيوه | تبيع منتج خلص |\n| رسالة تأكيد للعميل | مع كل أوردر | أيوه | عميل قلقان بيسأل |\n| تذكير بموعد متابعة | مع كل عرض سعر | أيوه | عرض بيتنسي |\n\nالمهمة اللي إجاباتها «كتير، قاعدة ثابتة، غلطها مكلف» هي أول مرشح. وأكتر المهام اللي بتنفع للأتمتة عادةً: تنزيل المخزون بعد البيع، ردود العملاء المتكررة، التذكير بالمواعيد، ونقل البيانات بين الأدوات.\n\n",
+  "reason": "structure #4/#8: three overlapping sections merged into one with the five questions + table"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "## إزاي تعرف المهمة اللي تستاهل الأتمتة؟\n\n**المهمة اللي تستاهل الأتمتة هي اللي بتتكرر كتير، وقواعدها واضحة، وغلطها مكلف.** اسأل نفسك عن كل مهمة خمس أسئلة بسيطة:\n\n- **بتتكرر كام مرة في الأسبوع؟** كل ما زادت، زادت قيمة الأتمتة.\n- **ليها قاعدة ثابتة؟** مثلًا «لما الأوردر يتشحن، ابعت رسالة». لو كل مرة بتتقرر بشكل مختلف، صعب تتأتمت.\n- **بتاخد وقت قد إيه كل مرة؟** مهمة صغيرة بتتكرر عشرات المرات بتجمع وقت كبير.\n- **لو حد نسيها، إيه اللي بيحصل؟** لو النسيان بيكلفك عميل أو فلوس، فهي أولوية.\n- **البيانات اللي محتاجاها موجودة في مكان واحد؟** لو مبعثرة، ابدأ بتجميعها.\n\nاكتب قايمة بالمهام اللي في شغلك وحط قدام كل واحدة إجابة الأسئلة دي. المهمة اللي إجاباتها «كتير، قاعدة ثابتة، غلطها مكلف» هي أول مرشح.\n\n",
+  "new": "",
+  "reason": "structure #4: duplicate section removed (merged above)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "## إيه أسئلة تسألها لنفسك قبل ما تبدأ أول أتمتة؟\n\n**خمس أسئلة سريعة تحميك من البداية الغلط:**\n\n- هل المهمة دي بتتكرر فعلًا ولا بتحصل نادرًا؟\n- هل أقدر أشرح قاعدتها في جملتين؟\n- مين اللي هيراجعها لو حصل خطأ؟\n- إيه الرقم اللي هقارن بيه قبل وبعد؟\n- لو الأتمتة وقفت، إيه الخطة البديلة؟\n\nلو جاوبت على الخمس أسئلة بوضوح، تقدر تبدأ بثقة.\n\n",
+  "new": "",
+  "reason": "structure #4/#8: duplicate section removed (merged above)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "متضيفش خمس أتمتات مرة واحدة، لأن لو حصل خطأ مش هتعرف مصدره.",
+  "new": "متضيفش خمس أتمتات مرة واحدة، لأن لو حصل خطأ مش هتعرف مصدره. ونفس الفكرة بتنفع على النظام كله: [ابدأ بخطوة واحدة](/ar/blog/start-with-one-module-instead-of-a-huge-system) بدل نظام ضخم من أول يوم.",
+  "reason": "link: start-with-one-module (ابدأ صغير)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "## إمتى تحتاج نظام مخصص للأتمتة؟",
+  "new": "## تبدأ بأداة جاهزة ولا جوه نظام؟\n\n**لو المهمة بين أداتين مشهورتين (فورم وشيت، أو إيميل وتقويم)، أدوات الربط الجاهزة ممكن تكفي.** ولو المهمة بتلف على المتجر والمخزون والعميل مع بعض، الأنسب تبقى جوه نظام واحد، عشان البيانات ما تتنقلش بين أدوات كتير.\n\n## إمتى تحتاج نظام مخصص للأتمتة؟",
+  "reason": "content #5: ready tools vs inside a system (no product names or prices)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "الحل المبني حوالين شغلك بيبقى أسهل في الصيانة من مجموعة حلول ملصوقة مع بعض.",
+  "new": "الحل المبني حوالين شغلك بيبقى أسهل في الصيانة من مجموعة حلول ملصوقة مع بعض. ولو عايز تفهم الفكرة دي أكتر، اقرا [يعني إيه ربط الأنظمة](/ar/blog/what-is-api-and-system-integration-simple-explanation).",
+  "reason": "link: what-is-api (البيانات في مكان واحد)"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان الأتمتة عندنا جزء من النظام نفسه: الأوردر يتشحن فالعميل يوصله إشعار، والكمية تقل فييجيلك تنبيه، من غير ما حد يفتكر.**",
+  "reason": "language #9: third-person boilerplate replaced with «إحنا» voice tied to the topic"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "الأتمتة عندنا جزء من النظام نفسه مش شيء منفصل، زي إن العميل يسأل على واتساب عن حالة أوردره ويلاقي الرد من النظام. وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف فيه الفكرة. والـ AI هنا ميزة جوه النظام، مش الوعد الرئيسي.",
+  "new": "ومن الأمثلة إن العميل يسأل على واتساب عن حالة أوردره ويلاقي الرد من النظام (وده بيشتغل على واتساب للأعمال الرسمي WhatsApp Business Platform، مش التطبيق العادي). شوف [مثال: بوت حالة الطلب](/ar/blog/whatsapp-order-status-bot-what-it-does-and-its-limits) بيعمل إيه وحدوده فين. والـ AI هنا ميزة جوه النظام، مش الوعد الرئيسي.\n\nاحكيلنا أكتر مهمة بتتكرر عندك، ونقولك هل تتأتمت بأداة بسيطة ولا محتاجة ربط جوه نظام. وتقدر تعرف أكتر عن [ربط وأتمتة الأنظمة](/ar/services/custom-software-development) عندنا.",
+  "reason": "rule #1 (demo claim removed), fact #6 (needs WhatsApp Business Platform), links: whatsapp bot + service page"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "### متى أحتاج نظام مخصص؟",
+  "new": "### إمتى أحتاج نظام مخصص؟",
+  "reason": "language #7: «متى» → «إمتى»"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف الفكرة فيه.\n\n",
+  "new": "",
+  "reason": "rule #1: FAQ with demo claim removed"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "But the truth is small companies need it more, because their time is more expensive and their team is smaller.",
+  "new": "But small companies can benefit a lot from it, because the team is small and every hour counts.",
+  "reason": "fact #3: unverified generalisation"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "## How do you choose the first task?\n\n**Choose a task that repeats often, has clear rules, and costs something when it goes wrong.** Ask yourself:\n\n- How many times a day or week does this task repeat?\n- Is there a clear rule it always follows?\n- If it goes wrong, what does it cost?\n- Does the person doing it lose a lot of time on it?\n\nThe tasks that suit automation most are: deducting inventory after a sale, repeated customer replies, scheduled reminders, and moving data between tools.\n\n",
+  "new": "## How do you choose the first task to automate?\n\n**Choose a task that repeats often, has a fixed rule, and costs something when it goes wrong.** Ask yourself these five questions about each task:\n\n- **How many times a week does it repeat?** The more often, the more automation is worth.\n- **Does it have a fixed rule you can explain in two sentences?** For example \"when the order ships, send a message\". If it is decided differently every time, it is hard to automate.\n- **How long does it take each time?** A small task repeated dozens of times adds up to a lot of time.\n- **If someone forgets it or gets it wrong, what happens?** If that costs you a customer or money, it is a priority.\n- **Is the data it needs in one place?** If it is scattered, start by gathering it.\n\nPut your answers in a simple table like this:\n\n| Task | How often? | Fixed rule? | What a mistake costs |\n|---|---|---|---|\n| Deducting stock after a sale | Every order | Yes | Selling an item you no longer have |\n| Confirmation message to the customer | Every order | Yes | A worried customer asking |\n| Follow-up reminder | Every quotation | Yes | A forgotten quote |\n\nA task whose answers are \"often, fixed rule, costly mistake\" is the first candidate. The tasks that usually suit automation most are: deducting inventory after a sale, repeated customer replies, scheduled reminders, and moving data between tools.\n\n",
+  "reason": "structure #4: three overlapping sections merged"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "## How do you know which task deserves automation?\n\n**A task deserves automation when it repeats often, its rules are clear, and its mistakes are costly.** Ask yourself five simple questions about each task:\n\n- **How many times a week does it repeat?** The more often, the more automation is worth.\n- **Does it have a fixed rule?** For example \"when the order ships, send a message\". If it is decided differently every time, it is hard to automate.\n- **How long does it take each time?** A small task repeated dozens of times adds up to a lot of time.\n- **If someone forgets it, what happens?** If forgetting costs you a customer or money, it is a priority.\n- **Is the data it needs in one place?** If it is scattered, start by gathering it.\n\nWrite a list of the tasks in your business and put the answers to these questions next to each. A task whose answers are \"often, fixed rule, costly mistake\" is the first candidate.\n\n",
+  "new": "",
+  "reason": "structure #4: duplicate section removed"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "## What questions should you ask yourself before the first automation?\n\n**Five quick questions protect you from a wrong start:**\n\n- Does this task really repeat, or does it rarely happen?\n- Can I explain its rule in two sentences?\n- Who will review it if an error happens?\n- Which number will I compare before and after?\n- If the automation stops, what is the backup plan?\n\nIf you answer all five clearly, you can start with confidence.\n\n",
+  "new": "",
+  "reason": "structure #4: duplicate section removed"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "Do not add five automations at once, because if an error happens you will not know its source.",
+  "new": "Do not add five automations at once, because if an error happens you will not know its source. The same idea works for the whole system: [start with one step](/blog/start-with-one-module-instead-of-a-huge-system) instead of a huge system on day one.",
+  "reason": "link: start-with-one-module"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "## When do you need a custom system for automation?",
+  "new": "## Start with a ready tool or inside a system?\n\n**If the task sits between two common tools (a form and a sheet, or email and a calendar), ready-made connector tools may be enough.** If the task runs across the store, the inventory and the customer together, it fits better inside one system, so data does not hop between many tools.\n\n## When do you need a custom system for automation?",
+  "reason": "content #5: ready tools vs inside a system"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "a solution built around your work is easier to maintain than a collection of tools glued together.",
+  "new": "a solution built around your work is easier to maintain than a collection of tools glued together. To understand this better, read [what system integration means](/blog/what-is-api-and-system-integration-simple-explanation).",
+  "reason": "link: what-is-api"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan, automation is part of the system itself: an order ships and the customer gets a notification, stock runs low and you get an alert, without anyone having to remember.**",
+  "reason": "voice/boilerplate #9"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "At Etqan, automation is part of the system itself, not a separate piece, such as a customer asking on WhatsApp about their order status and getting the answer from the system. We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea. The AI here is a feature inside the system, not the main promise.",
+  "new": "One example is a customer asking on WhatsApp about their order status and getting the answer from the system (this runs on the official WhatsApp Business Platform, not the regular WhatsApp Business app). See [an example: an order-status bot](/blog/whatsapp-order-status-bot-what-it-does-and-its-limits) and what it can and cannot do. The AI here is a feature inside the system, not the main promise.\n\nTell us the task that repeats most in your business, and we will tell you whether a simple tool can automate it or it needs to live inside a connected system. You can also read more about our [integration and automation](/services/custom-software-development) work.",
+  "reason": "rule #2 (demo claim removed), fact #6, links"
+ },
+ {
+  "slug": "automation-for-small-business-how-to-start",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status, and you can see the idea in it.\n\n",
+  "new": "",
+  "reason": "rule #2: FAQ with demo claim removed"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "title_ar",
+  "old": "بوت واتساب لحالة الطلب: بيعمل إيه وحدوده فين",
+  "new": "بوت واتساب لحالة الأوردر: بيعمل إيه وحدوده فين",
+  "reason": "meta #10: unify «الطلب» → «الأوردر» (recommended H1)"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "title",
+  "old": "A WhatsApp Order Status Bot: What It Does and Where Its Limits Are",
+  "new": "WhatsApp Order Status Bot: What It Does, Its Limits, and What the API Requires",
+  "reason": "SEO: recommended EN title covering the new WhatsApp Platform section"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "meta_title_ar",
+  "old": "بوت واتساب لحالة الأوردر: إيه اللي بيعمله وحدوده",
+  "new": "بوت واتساب للمتجر: حالة الأوردر وحدود البوت",
+  "reason": "SEO: recommended metaTitle on «بوت واتساب» keyword"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "meta_description",
+  "old": "What does a WhatsApp order status bot do and where are its limits? A simple explanation with a worked example, common mistakes, and when it suits your store.",
+  "new": "What a WhatsApp order status bot can and cannot do, what the WhatsApp Business Platform requires, and when a bot suits your store.",
+  "reason": "meta #9: was 157 chars (> 155)"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "excerpt_ar",
+  "old": "بيرد على السؤال الأكثر تكرارًا",
+  "new": "بيرد على أكتر سؤال بيتكرر",
+  "reason": "language #8: «الأكثر» فصحى"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "أكثر سؤال بييجي لأي متجر على الواتساب",
+  "new": "أكتر سؤال بييجي لأي متجر على الواتساب",
+  "reason": "language #8"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "ولما الطلبات تكثر،",
+  "new": "ولما الطلبات تكتر،",
+  "reason": "language #8"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "ولأي تفاصيل تخص سياسات واتساب نفسها وقيودها، ارجع للمصدر الرسمي للخدمة عشان القواعد بتتغير.",
+  "new": "وكمان هنشرح محتاج إيه من واتساب نفسه عشان البوت يشتغل.",
+  "reason": "fact #2: stop deferring the core question; the new section answers it"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "البوت ما يقدر يجاوب على ما مش موجود.",
+  "new": "البوت مش هيعرف يرد بحاجة مش متسجلة.",
+  "reason": "language #6"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "الخطوة الأولى هي تنظيم بيانات الأوردرات، وبعدين البوت يكمل.",
+  "new": "الخطوة الأولى هي تنظيم بيانات الأوردرات، وبعدين البوت يكمل. ابدأ بـ[تنظيم أوردرات الواتساب الأول](/ar/blog/organize-whatsapp-website-sheet-orders)، وبعدين [ربط المتجر والمخزون والواتساب](/ar/blog/connect-store-inventory-whatsapp-in-one-system) في نظام واحد.",
+  "reason": "links: organize-whatsapp (live) + connect-store"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "## إزاي تجهز متجرك لبوت الحالة؟",
+  "new": "## محتاج إيه من واتساب عشان البوت يشتغل؟\n\n**البوت اللي بيقرا من نظامك محتاج WhatsApp Business Platform (اللي بيتسمى واتساب API)، مش تطبيق واتساب بيزنس العادي اللي فيه ردود سريعة ورسالة ترحيب بس.** وفيه 3 قواعد أساسية:\n\n1. **شباك خدمة العملاء 24 ساعة:** لما العميل يبعتلك، بيتفتح شباك خدمة عملاء مدته 24 ساعة تقدر ترد فيه برسايل عادية.\n2. **رسالة قالب برا الشباك:** أي رسالة إنت اللي بتبدأها برا الشباك ده، زي إشعار «أوردرك اتشحن»، لازم تكون رسالة قالب (template) معتمدة من Meta.\n3. **موافقة العميل:** لازم يكون عندك موافقة العميل إنه يستقبل رسايل منك.\n\n| نوع الرسالة | مين بيبدأها | محتاجة قالب؟ |\n|---|---|---|\n| رد على «أوردري فين؟» | العميل | لأ، جوه شباك الـ 24 ساعة |\n| إشعار «اتشحن» أو «اتسلم» | المتجر | أيوه، قالب utility لو برا الشباك |\n\nوفيه تكلفة على الرسايل حسب نوعها وبلد العميل، وتفاصيلها في [صفحة الأسعار الرسمية](https://developers.facebook.com/docs/whatsapp/pricing). واقرا كمان عن [رسايل القوالب](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview) و[موافقة العميل](https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in) في توثيق Meta الرسمي، لأن التفاصيل بتتحدث من وقت للتاني.\n\n## إزاي تجهز متجرك لبوت الحالة؟",
+  "reason": "fact #2 + content #3: WhatsApp Business Platform rules (24h window, templates, opt-in, per-message cost without figures) + message-type table, official Meta sources"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "تم الشحن، تم التسليم.",
+  "new": "تم الشحن، تم التسليم. وشوف كمان إزاي تنظم [تتبع الطلبات والمرتجعات](/ar/blog/order-tracking-and-returns-management-for-online-stores).",
+  "reason": "link: order-tracking (حالات الأوردر)"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "**حدد متى يتحول السؤال لإنسان:**",
+  "new": "**حدد إمتى يتحول السؤال لإنسان:**",
+  "reason": "language #7"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "اللي اتحول لإنسان ممكن يكون حاجة البوت يتعلمها.",
+  "new": "اللي اتحول لإنسان ممكن يكون سؤال تضيف له رد جديد في البوت.",
+  "reason": "fact (AI) #4: bot does not learn by itself"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "بعد الخطوات دي هتعرف هل البوت هيفيدك ولا لازم تنظم بياناتك الأول.",
+  "new": "بعد الخطوات دي هتعرف هل البوت هيفيدك ولا لازم تنظم بياناتك الأول. والبوت نفسه نوع من [أتمتة الشغل للشركات الصغيرة](/ar/blog/automation-for-small-business-how-to-start)، ونفس قاعدة «ابدأ بمهمة واحدة» بتنطبق عليه.",
+  "reason": "link: automation"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني أنظمة مخصصة لإدارة الشغل والعملاء (ERP وCRM)، وبنربطها بالواتساب والمتجر والمخزون.**",
+  "reason": "voice: third-person boilerplate → «إحنا»"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "من ناحية التكامل، بنربط الأنظمة بالواتساب والمتاجر والمخزون. وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف فيه الفكرة قبل ما تقرر. وتفاصيل متجرك بتتحدد معاك.",
+  "new": "ابعتلنا عينة من أسئلة عملائك على الواتساب لأسبوع، ونقولك أنهي جزء ينفع يترد عليه تلقائيًا، وإيه المطلوب من ناحية حساب واتساب للأعمال. وتفاصيل متجرك بتتحدد معاك، وتقدر تعرف أكتر عن [ربط الواتساب بسيستم الأوردرات](/ar/services/custom-software-development).",
+  "reason": "rule #1: demo claim removed; link: service page"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "من المصدر الرسمي لخدمة واتساب للأعمال، لأن القواعد والقيود بتتغير وما ننقلها هنا كأرقام ثابتة.",
+  "new": "القواعد الأساسية: شباك خدمة 24 ساعة بعد رسالة العميل، ورسالة قالب معتمدة لأي رسالة تبدأها إنت برا الشباك، وموافقة العميل قبل ما تراسله. والتفاصيل والتكلفة في [توثيق واتساب للأعمال الرسمي](https://developers.facebook.com/docs/whatsapp/pricing)، لأنها بتتحدث.",
+  "reason": "fact #2: FAQ now answers with the core rules + official source"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف الفكرة فيه.\n\n",
+  "new": "",
+  "reason": "rule #1: FAQ with demo claim removed"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body_ar",
+  "old": "وحدد متى يتحول السؤال لإنسان",
+  "new": "وحدد إمتى يتحول السؤال لإنسان",
+  "reason": "language #7 (conclusion)"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "The most common question any WhatsApp store gets is:",
+  "new": "The question every store hears most on WhatsApp is:",
+  "reason": "language (EN) #11"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "For details about WhatsApp's own policies and restrictions, refer to the official source for the service, because the rules change.",
+  "new": "It also covers what you need from WhatsApp itself for the bot to work.",
+  "reason": "fact #2"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "The first step is organizing order data, and then the bot comes next.",
+  "new": "The first step is organizing order data, and then the bot comes next. Start by [organizing your WhatsApp orders first](/blog/organize-whatsapp-website-sheet-orders), then [connect store, inventory and WhatsApp](/blog/connect-store-inventory-whatsapp-in-one-system) in one system.",
+  "reason": "links: organize-whatsapp + connect-store"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "## How do you prepare your store for a status bot?",
+  "new": "## What do you need from WhatsApp for the bot to work?\n\n**A bot that reads from your system needs the WhatsApp Business Platform (often called the WhatsApp API), not the regular WhatsApp Business app, which only offers quick replies and a greeting message.** There are 3 basic rules:\n\n1. **The 24-hour customer service window:** when a customer messages you, a 24-hour window opens in which you can reply with regular messages.\n2. **Template messages outside the window:** any message you start outside that window, such as an \"your order has shipped\" notification, must be a template message approved by Meta.\n3. **Customer opt-in:** you must have the customer's agreement to receive messages from you.\n\n| Message type | Who starts it | Needs a template? |\n|---|---|---|\n| Reply to \"where is my order?\" | The customer | No, inside the 24-hour window |\n| \"Shipped\" or \"delivered\" notification | The store | Yes, a utility template if outside the window |\n\nMessages have a cost that depends on their type and the customer's country; the details are on the [official pricing page](https://developers.facebook.com/docs/whatsapp/pricing). See also [template messages](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview) and [getting opt-in](https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in) in Meta's official documentation, because the details are updated from time to time.\n\n## How do you prepare your store for a status bot?",
+  "reason": "fact #2 + content #3: WhatsApp Business Platform rules + table, official sources"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "for example received, being prepared, shipped, delivered.",
+  "new": "for example received, being prepared, shipped, delivered. See also how to handle [order tracking and returns](/blog/order-tracking-and-returns-management-for-online-stores).",
+  "reason": "link: order-tracking"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "may be something the bot can learn.",
+  "new": "may be a question worth adding a new reply for.",
+  "reason": "fact (AI) #4"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "After these steps you will know whether the bot will help you or whether you must organize your data first.",
+  "new": "After these steps you will know whether the bot will help you or whether you must organize your data first. The bot itself is a form of [small-business automation](/blog/automation-for-small-business-how-to-start), and the same \"start with one task\" rule applies.",
+  "reason": "link: automation"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan we build custom systems for running the business and its customers (ERP and CRM), and connect them to WhatsApp, the store and inventory.**",
+  "reason": "voice/boilerplate"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "On integration, we connect systems to WhatsApp, stores and inventory. We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea before deciding. The details of your store are defined with you.",
+  "new": "Send us a sample of your customers' WhatsApp questions from one week, and we will tell you which part can be answered automatically and what you need on the WhatsApp Business account side. The details of your store are defined with you; read more about [connecting WhatsApp to your order system](/services/custom-software-development).",
+  "reason": "rule: demo claim removed; link: service page"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "From the official source for WhatsApp's business service, because rules and restrictions change and we do not quote them here as fixed numbers.",
+  "new": "The basics: a 24-hour service window after the customer's message, an approved template for any message you start outside that window, and the customer's opt-in before you message them. The details and costs are in [WhatsApp's official business documentation](https://developers.facebook.com/docs/whatsapp/pricing), because they are updated.",
+  "reason": "fact #2: FAQ answers with the core rules"
+ },
+ {
+  "slug": "whatsapp-order-status-bot-what-it-does-and-its-limits",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status, and you can see the idea in it.\n\n",
+  "new": "",
+  "reason": "rule: FAQ with demo claim removed"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "title_ar",
+  "old": "عروض الأسعار والمبيعات والمتابعة",
+  "new": "عروض الأسعار ومتابعتها في نظام واحد: إزاي ما يضيعش منك عرض",
+  "reason": "SEO: recommended title on «برنامج عروض أسعار» intent"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "title",
+  "old": "Quotations, Sales and Follow-Up in One System",
+  "new": "Quotations and Follow-Up in One System: Stop Losing Quotes",
+  "reason": "SEO: recommended EN title"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "meta_title_ar",
+  "old": "عروض الأسعار والمبيعات والمتابعة في نظام واحد",
+  "new": "برنامج عروض أسعار ومتابعتها في نظام واحد",
+  "reason": "SEO: recommended metaTitle (41 chars)"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "meta_description_ar",
+  "old": "إزاي تلم عروض الأسعار والمبيعات والمتابعة في نظام واحد؟ شرح مبسط بمثال بالأرقام وخطوات عملية وأخطاء شائعة لأي شركة خدمات أو متجر.",
+  "new": "عروض الأسعار بتتبعت والعميل يسكت؟ إزاي تسجل كل عرض بحالته وصلاحيته وموعد متابعته، وتتابع العميل الساكت من غير إزعاج.",
+  "reason": "SEO: recommended metaDesc (118 chars)"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language #8"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "والـ CRM ببساطة هو نظام بيسجل عملاءك وتعاملك معاهم وبيفكرك بالمتابعة.",
+  "new": "والـ CRM ببساطة هو نظام بيسجل عملاءك وتعاملك معاهم وبيفكرك بالمتابعة. ولو عايز الصورة الكاملة، اقرا عن [CRM لشركة خدمات صغيرة](/ar/blog/crm-for-small-service-company).",
+  "reason": "link: crm-for-small-service-company"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "اتبعت، اتفتح، محتاج متابعة، اتقفل، أو اترفض.",
+  "new": "اتبعت، محتاج متابعة، اتقفل، أو اترفض.",
+  "reason": "fact #4: «اتفتح» needs open-tracking that WhatsApp/PDF do not give; reads as a feature promise"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "وأهم حاجة في كده إن المعلومة ما تبقاش في دماغ شخص واحد. لو الموظف إجازة، أي حد يقدر يكمل من نفس النقطة.",
+  "new": "وأهم حاجة في كده إن المعلومة ما تبقاش في دماغ شخص واحد. لو الموظف إجازة، أي حد يقدر يكمل من نفس النقطة.\n\nوالسجل ده مش لازم يكون معقد، المهم يمشي على طريقة شغلك إنت. بيتكون من:\n\n1. **سجل العميل:** بياناته وتاريخ التعامل معاه.\n2. **العرض:** بنوده وتاريخه ولحد إمتى ساري، مرتبط بالعميل.\n3. **حالة العرض:** من أول ما اتبعت لحد ما اتقفل أو اترفض.\n4. **موعد المتابعة:** تاريخ محدد ومسؤول محدد، والنظام بيفكر الفريق بيه.\n5. **ملخص الفريق:** كام عرض مفتوح، وكام محتاج متابعة النهارده.",
+  "reason": "structure #10: merged the duplicate «إزاي النظام المخصص بيحل ده؟» list here"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "## إزاي النظام المخصص بيحل ده؟\n\n**النظام المخصص بيربط العميل بالعرض بالمتابعة في سجل واحد، وبيفكر الفريق بالموعد.** ومش لازم يكون معقد، المهم يمشي على طريقة شغلك أنت.\n\nالتنظيم الأساسي بيتكون من:\n\n1. **سجل العميل:** بياناته وتاريخ التعامل معاه.\n2. **العرض:** بنوده وسعره وتاريخه، مرتبط بالعميل.\n3. **حالة العرض:** من أول ما اتبعت لحد ما اتقفل أو اترفض.\n4. **موعد المتابعة:** تاريخ محدد ومسؤول محدد.\n5. **ملخص الفريق:** كام عرض مفتوح، وكام محتاج متابعة النهاردة.\n\n",
+  "new": "",
+  "reason": "structure #10: duplicate section removed (merged above)"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "العميل اللي سكت بعد العرض مش بالضرورة رفض، ممكن ينتظر حد يسأله.",
+  "new": "العميل اللي سكت بعد العرض مش بالضرورة رفض، ممكن يكون مستني حد يسأله. ونفس المشكلة بتحصل مع [عملاء الواتساب اللي بيضيعوا](/ar/blog/whatsapp-customers-getting-lost-follow-up) قبل ما يوصلوا لمرحلة العرض أصلًا.",
+  "reason": "language («ينتظر» فصحى) + link: whatsapp-customers"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "لو متوسط قيمة العرض الواحد 5000 جنيه، وافتراضًا إن عرض واحد من كل 4 عروض متروكة كان ممكن يتقفل لو اتتابع: 12 ÷ 4 = 3 عروض. يعني 3 × 5000 = 15000 جنيه ضايعين في الشهر بس عشان متابعة ما حصلتش. الأرقام دي للتوضيح بس، مش من شركة حقيقية، وأرقامك ممكن تكون مختلفة تمامًا.",
+  "new": "ولو افترضنا إن عرض واحد من كل 4 عروض متروكة كان ممكن يتقفل لو اتتابع: 12 ÷ 4 = 3 عروض ضايعة كل شهر بس عشان متابعة ما حصلتش. اضرب الـ 3 دول في متوسط قيمة العرض عندك، وهتعرف الرقم الحقيقي. الأرقام دي للتوضيح بس، مش من شركة حقيقية، وأرقامك ممكن تكون مختلفة تمامًا.",
+  "reason": "rule #1: currency amounts removed; reader multiplies by own average"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "- **اتقفل:** العميل وافق وبدأ التنفيذ.",
+  "new": "- **اتقفل:** العميل وافق وبدأ التنفيذ. وهنا بتيجي [جدولة الزيارة بعد قبول العرض](/ar/blog/scheduling-visits-and-appointments-for-service-company).",
+  "reason": "link: scheduling-visits (after «اتقفل»)"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "## إيه شكل رسالة المتابعة الكويسة؟",
+  "new": "## حط تاريخ صلاحية لكل عرض\n\n**اكتب في كل عرض لحد إمتى الأسعار سارية.** ده بيديك سبب طبيعي للمتابعة قبل ما الصلاحية تخلص، وبيحميك لو الأسعار اتغيرت.\n\n## إيه شكل رسالة المتابعة الكويسة؟",
+  "reason": "content #5: quote validity (03b quotation angle)"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "مين هيتابع إيه ومتى.",
+  "new": "مين هيتابع إيه وإمتى.",
+  "reason": "language #7"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "**المتابعة الثالثة:**",
+  "new": "**المتابعة التالتة:**",
+  "reason": "language #9"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "إيه اللي اتغير ولماذا.",
+  "new": "إيه اللي اتغير وليه.",
+  "reason": "language #6"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني CRM يربط العرض بالعميل وبموعد المتابعة، ويطلعلك كل صباح قايمة بالعروض اللي محتاجة رد النهارده.**",
+  "reason": "language #11: boilerplate/voice"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "عندنا Demo جاهز لـ mini CRM مع AI Copilot، تقدر تشوف فيه الفكرة قبل ما تقرر.",
+  "new": "ابعتلنا آخر 10 عروض اتبعتت ونقولك فين المتابعة بتقع عندك، وإزاي [نظام CRM يتابع عروض الأسعار](/ar/services/custom-software-development) يمسكها.",
+  "reason": "rule #3: demo claim removed; link: service page"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لـ mini CRM مع AI Copilot تقدر تشوف الفكرة فيه.\n\n",
+  "new": "",
+  "reason": "rule #3: FAQ with demo claim removed"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "A CRM is simply a system that records your customers and your dealings with them and reminds you to follow up.",
+  "new": "A CRM is simply a system that records your customers and your dealings with them and reminds you to follow up. For the full picture, read about [CRM for a small service company](/blog/crm-for-small-service-company).",
+  "reason": "link: crm-for-small-service-company"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "sent, opened, needs follow-up, closed, or rejected.",
+  "new": "sent, needs follow-up, closed, or rejected.",
+  "reason": "fact #4: «opened» status removed"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "What matters most is that the information is not in one person's head. If the employee is on leave, anyone can continue from the same point.",
+  "new": "What matters most is that the information is not in one person's head. If the employee is on leave, anyone can continue from the same point.\n\nThis record does not have to be complicated; what matters is that it follows your own way of working. It consists of:\n\n1. **The customer record:** their data and history of dealings.\n2. **The quotation:** items, date and how long it stays valid, linked to the customer.\n3. **Quote status:** from sent to closed or rejected.\n4. **Follow-up date:** a specific date and a specific owner, and the system reminds the team.\n5. **Team overview:** how many quotes are open and how many need follow-up today.",
+  "reason": "structure #10: merged duplicate section"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "## How does a custom system solve this?\n\n**A custom system links the customer to the quote to the follow-up in one record, and reminds the team of the date.** It does not have to be complicated; what matters is that it follows your own way of working.\n\nThe basic organization consists of:\n\n1. **The customer record:** their data and history of dealings.\n2. **The quotation:** items, price and date, linked to the customer.\n3. **Quote status:** from sent to closed or rejected.\n4. **Follow-up date:** a specific date and a specific owner.\n5. **Team overview:** how many quotes are open and how many need follow-up today.\n\n",
+  "new": "",
+  "reason": "structure #10: duplicate section removed"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "A customer who went quiet after a quote has not necessarily refused; they may be waiting for someone to ask.",
+  "new": "A customer who went quiet after a quote has not necessarily refused; they may be waiting for someone to ask. The same problem hits [WhatsApp leads that get lost](/blog/whatsapp-customers-getting-lost-follow-up) before they even reach the quote stage.",
+  "reason": "link: whatsapp-customers"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "If the average quote is worth 5,000 pounds, and we assume one of every 4 neglected quotes could have closed if followed up: 12 / 4 = 3 quotes. That is 3 x 5,000 = 15,000 pounds lost in a month just because follow-up did not happen. These numbers are for illustration only, not from a real company, and yours may differ completely.",
+  "new": "Assume one in four neglected quotes could have closed with follow-up: 12 ÷ 4 = 3 quotes lost every month just because nobody followed up. Multiply those 3 by your own average quote value to see the real figure. These numbers are for illustration only, not from a real company, and yours may differ completely.",
+  "reason": "rule #2: currency amounts removed"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "- **Closed:** the customer agreed and implementation started.",
+  "new": "- **Closed:** the customer agreed and implementation started. This is where [scheduling the visit after acceptance](/blog/scheduling-visits-and-appointments-for-service-company) comes in.",
+  "reason": "link: scheduling-visits"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "## What does a good follow-up message look like?",
+  "new": "## Put a validity date on every quote\n\n**Write on every quote until when the prices are valid.** It gives you a natural reason to follow up before the validity ends, and protects you if prices change.\n\n## What does a good follow-up message look like?",
+  "reason": "content #5: quote validity"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan we build a CRM that links each quote to the customer and the follow-up date, and gives you a list every morning of the quotes that need a reply today.**",
+  "reason": "voice/boilerplate #11"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "We have a ready demo of a mini CRM with an AI Copilot where you can see the idea before deciding.",
+  "new": "Send us your last 10 quotations and we will show you where follow-up drops off, and how [a CRM that tracks quotations](/services/custom-software-development) can catch it.",
+  "reason": "rule #3: demo claim removed; link: service page"
+ },
+ {
+  "slug": "quotations-sales-follow-up-in-one-system",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a mini CRM with an AI Copilot where you can see the idea.\n\n",
+  "new": "",
+  "reason": "rule #3: FAQ with demo claim removed"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "title_ar",
+  "old": "تلخيص محادثات العملاء بالـ AI جوه الـ CRM",
+  "new": "CRM بيلخصلك محادثات العملاء: الفايدة والحدود",
+  "reason": "SEO #7: CRM first, AI as a feature not the headline"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "meta_title_ar",
+  "old": "تلخيص محادثات العملاء بالـ AI جوه الـ CRM",
+  "new": "CRM بيلخصلك محادثات العملاء: الفايدة والحدود",
+  "reason": "SEO #7: match new title"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "title",
+  "old": "Summarizing Customer Conversations with AI Inside the CRM",
+  "new": "A CRM That Summarizes Customer Conversations: Benefits and Limits",
+  "reason": "SEO #7: match AR title"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify «المقال ده»"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "ويعطيك ملخصًا قصيرًا بالنقاط المهمة",
+  "new": "ويديك ملخص قصير بالنقط المهمة",
+  "reason": "language #4: Egyptian dialect"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "## متى يفيد؟",
+  "new": "## بيفيد إمتى؟",
+  "reason": "language #4: «متى» -> «إمتى»"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "فلا تعتمد عليه وحده في القرارات الكبيرة",
+  "new": "فما تعتمدش عليه لوحده في القرارات الكبيرة",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "مثل عميل زعلان أو متردد",
+  "new": "زي عميل زعلان أو متردد",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "لو المحادثة دارت خارج النظام ما هيعرفها.",
+  "new": "لو المحادثة دارت برا النظام مش هيعرفها.",
+  "reason": "language #5"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "**درب الفريق على متى يثقون بالملخص ومتى لا.**",
+  "new": "**علّم الفريق إمتى يثق في الملخص وإمتى يرجع للمحادثة.**",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "وما فيش مراجعة للمحادثة الأصلية",
+  "new": "ومفيش مراجعة للمحادثة الأصلية",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "### هل التلخيص دقيق دايمًا؟\n\nلا. ممكن يخطئ",
+  "new": "### هل التلخيص دقيق دايمًا؟\n\nلأ. ممكن يغلط",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "### هل يستبدل موظف خدمة العملاء؟\n\nلا. هو يساعده",
+  "new": "### هل بيستبدل موظف خدمة العملاء؟\n\nلأ. هو بيساعده",
+  "reason": "language #4"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "ولو مش مسجلة مش هيلقاها.",
+  "new": "ولو مش مسجلة مش هيلاقيها.",
+  "reason": "language #5"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "وما نقدر نعطي وعد عام هنا.",
+  "new": "وما نقدرش ندي وعد عام هنا. وفي مصر ارجع لقانون حماية البيانات الشخصية اللي شرحناه فوق.",
+  "reason": "language #4 + tie FAQ to PDPL paragraph"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "and we cannot give a general promise here.",
+  "new": "and we cannot give a general promise here. In Egypt, also check the Personal Data Protection Law covered above.",
+  "reason": "tie FAQ to PDPL paragraph (match AR)"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "شركة فيها موظف بيتابع 20 عميل في نفس الوقت.",
+  "new": "موظف بيكلم 20 عميل في اليوم، وقبل كل مكالمة بيقرا محادثات العميل.",
+  "reason": "math #3: state the 20 calls a day"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "لو قراءة محادثات كل عميل قبل المكالمة بتاخد حوالي 6 دقائق: 20 × 6 = 120 دقيقة، أي ساعتين. لو قراءة ملخص بتاخد دقيقتين بس:",
+  "new": "لو قراية محادثات كل عميل بتاخد حوالي 6 دقايق: 20 × 6 = 120 دقيقة، يعني ساعتين. ولو قراية الملخص بتاخد دقيقتين بس:",
+  "reason": "language #4 + math #3"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "A company has an employee following up with 20 customers at once.",
+  "new": "An employee calls 20 customers a day and reads each customer's conversations before every call.",
+  "reason": "math #3"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "If reading each customer's conversations before calling takes about 6 minutes",
+  "new": "If that reading takes about 6 minutes per customer",
+  "reason": "math #3"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "وإزاي تستخدمه من غير ما تعتمد عليه لوحده.",
+  "new": "وإزاي تستخدمه من غير ما تعتمد عليه لوحده. ولو لسه بتتعرف على الفكرة نفسها، ابدأ بـ[أساسيات CRM لشركة خدمات](/ar/blog/crm-for-small-service-company).",
+  "reason": "link: CRM pillar"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "and how to use it without relying on it alone.",
+  "new": "and how to use it without relying on it alone. If you are new to the idea itself, start with [CRM basics for service firms](/blog/crm-for-small-service-company).",
+  "reason": "link: CRM pillar"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "النظام مش هيشوف غير جزء بسيط من الحكاية.",
+  "new": "النظام مش هيشوف غير جزء بسيط من الحكاية. وعشان تلم المحادثات دي في مكان واحد الأول، اقرا [متابعة محادثات الواتساب](/ar/blog/whatsapp-customers-getting-lost-follow-up).",
+  "reason": "link: before summarization"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "the system will see only a small part of the story.",
+  "new": "the system will see only a small part of the story. To bring those chats into one place first, read about [following up WhatsApp chats](/blog/whatsapp-customers-getting-lost-follow-up).",
+  "reason": "link: before summarization"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "لو الصلاحيات مش مضبوطة.",
+  "new": "لو الصلاحيات مش مضبوطة. وعشان تظبطها، اقرا [مين يشوف إيه في النظام](/ar/blog/system-permissions-who-sees-what).",
+  "reason": "link: permissions"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "if permissions are not set properly.",
+  "new": "if permissions are not set properly. To set them up, read [who sees what](/blog/system-permissions-who-sees-what).",
+  "reason": "link: permissions"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "وما تخليش الملخص يحتوي بيانات مالية أو شخصية مش ضرورية للمتابعة.",
+  "new": "وما تخليش الملخص يحتوي بيانات مالية أو شخصية مش ضرورية للمتابعة.\n\nوفي مصر فيه قانون حماية البيانات الشخصية رقم 151 لسنة 2020، ولائحته التنفيذية صدرت في نوفمبر 2025 ([ملخص اللائحة من CMS](https://cms.law/en/are/legal-updates/egypt-s-pdpl-executive-regulations-issued-one-year-compliance-countdown-begins))، وفيه قيود على نقل البيانات الشخصية برا مصر. فاسأل: الملخص بيتعمل فين؟ ولو على خدمة برا مصر، إيه وضعها القانوني؟ وارجع لمستشارك القانوني في التفاصيل.",
+  "reason": "fact #2: Egyptian PDPL 151/2020 and cross-border transfer limits"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "And keep financial or personal data out of the summary unless it is necessary for the follow-up.",
+  "new": "And keep financial or personal data out of the summary unless it is necessary for the follow-up.\n\nIn Egypt, the Personal Data Protection Law No. 151 of 2020 applies, and its executive regulations were issued in November 2025 ([CMS summary of the regulations](https://cms.law/en/are/legal-updates/egypt-s-pdpl-executive-regulations-issued-one-year-compliance-countdown-begins)). The law restricts transferring personal data outside Egypt. So ask: where is the summary produced? If it runs on a service outside Egypt, what is its legal position? Check the details with your legal adviser.",
+  "reason": "fact #2: Egyptian PDPL 151/2020"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان التلخيص بيتبني جوه الـ CRM نفسه، جنب المحادثة الأصلية دايمًا، والموظف هو اللي بيراجع ويقرر.** ده جزء من [CRM مخصص فيه ميزات ذكاء اصطناعي](/ar/services/custom-software-development) بنبنيه على طريقة شغلك.",
+  "reason": "language #8: «إحنا» voice, topic-specific instead of boilerplate + service link"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "عندنا Demo جاهز لـ mini CRM مع AI Copilot، بيوضح فكرة تلخيص محادثة العميل واقتراح الخطوة الجاية. والـ AI هنا ميزة جوه النظام تساعد الفريق، مش بديل عنه. وتفاصيل نظامك بتتحدد معاك.",
+  "new": "لو عندك محادثات طويلة بتتسلم بين موظفين، ابعتلنا مثال (من غير بيانات العميل) ونقولك التلخيص هيفيدك فيه ولا لأ. والـ AI هنا ميزة جوه النظام بتساعد الفريق، مش بديل عنه، وتفاصيل نظامك بتتحدد معاك.",
+  "reason": "rule #1 (P0): remove unavailable demo claim"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال؟\n\nعندنا Demo جاهز لـ mini CRM مع AI Copilot.\n\n",
+  "new": "",
+  "reason": "rule #1 (P0): remove demo FAQ"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan, summarization is built inside the CRM itself, always next to the original conversation, and the employee reviews and decides.** It is part of [a custom CRM with AI features](/services/custom-software-development) that we build around how you work.",
+  "reason": "#8: topic-specific CTA + service link"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "We have a ready demo of a mini CRM with an AI Copilot that shows the idea of summarizing a customer conversation and suggesting the next step. AI here is a feature inside the system that helps the team, not a replacement for it. The details of your system are defined with you.",
+  "new": "If you have long conversations that get handed between employees, send us an example (without customer data) and we will tell you whether summarization would help. AI here is a feature inside the system that helps the team, not a replacement for it, and the details of your system are defined with you.",
+  "reason": "rule #1 (P0): remove unavailable demo claim"
+ },
+ {
+  "slug": "ai-customer-conversation-summary-inside-crm",
+  "field": "body",
+  "old": "### Can I see an example?\n\nWe have a ready demo of a mini CRM with an AI Copilot.\n\n",
+  "new": "",
+  "reason": "rule #1 (P0): remove demo FAQ"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "title_ar",
+  "old": "المحاسبة والمصاريف: إزاي تربطها بالمبيعات",
+  "new": "إزاي تعرف ربحك الحقيقي: اربط مصاريفك بمبيعاتك",
+  "reason": "SEO: recommended title (real-profit intent)"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "title",
+  "old": "Linking Expenses and Accounting to Your Sales",
+  "new": "How to Know Your Real Profit: Link Expenses to Sales",
+  "reason": "SEO: recommended title"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "meta_title_ar",
+  "old": "ربط المصاريف والمحاسبة بالمبيعات",
+  "new": "اعرف ربحك الحقيقي: اربط المصاريف بالمبيعات",
+  "reason": "SEO: recommended metaTitle"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "meta_title",
+  "old": "Link Expenses and Accounting to Sales",
+  "new": "Know Your Real Profit: Link Expenses to Sales",
+  "reason": "SEO: match AR metaTitle"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "meta_description_ar",
+  "old": "شرح مبسط مع مثال بالأرقام وخطوات عملية وأخطاء شائعة.",
+  "new": "شرح مبسط بمثال بالنسب، وخطوات عملية، وأخطاء شائعة.",
+  "reason": "example is now in percentages"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify «المقال ده»"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "بدون ما تمشي مصاريفك",
+  "new": "من غير ما تخصم مصاريفك",
+  "reason": "language #6"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**ما فيه ربط بين المصروف والمبيعة:**",
+  "new": "**مفيش ربط بين المصروف والمبيعة:**",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "فما تعرف موقفك الحقيقي.",
+  "new": "فمش عارف موقفك الحقيقي.",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**مثال توضيحي:** متجر باع منتجًا بـ 100 جنيه للقطعة.\n\nالتكلفة المباشرة للقطعة 60 جنيه، وتكلفة الشحن والتغليف 15 جنيه، ونصيبها من المصاريف الثابتة 5 جنيه. إجمالي التكلفة = 60 + 15 + 5 = 80 جنيه، والباقي = 100 − 80 = 20 جنيه لكل قطعة، أي 20%. لو فكرت في التكلفة المباشرة بس، هتشوف الباقي 40 جنيه، أي 40%، وهذا رقم مضلل.",
+  "new": "**مثال توضيحي:** متجر بيبيع منتج، وخلّينا نعتبر سعر البيع 100%.\n\nالتكلفة المباشرة 60% من السعر، والشحن والتغليف 15%، ونصيب القطعة من المصاريف الثابتة 5%. إجمالي التكلفة = 60 + 15 + 5 = 80%، والباقي = 100 − 80 = 20% من سعر البيع. ولو حسبت التكلفة المباشرة بس، هتفتكر الباقي 40%، وده رقم مضلل: ضعف الحقيقي.",
+  "reason": "rule #1 (P0): currency amounts -> percentages; «وهذا» -> «وده»"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "الأرقام دي للتوضيح فقط، مش من متجر حقيقي",
+  "new": "الأرقام دي للتوضيح بس، مش من متجر حقيقي",
+  "reason": "language"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "A store sold a product for 100 pounds a piece.\n\nThe direct cost of the piece is 60 pounds, shipping and packaging costs 15 pounds, and its share of fixed expenses is 5 pounds. Total cost = 60 + 15 + 5 = 80 pounds, and what is left = 100 - 80 = 20 pounds per piece, or 20%. If you had thought only of direct cost, you would have seen 40 left, or 40%, a misleading number.",
+  "new": "A store sells a product; treat its selling price as 100%.\n\nDirect cost is 60% of the price, shipping and packaging 15%, and the unit's share of fixed expenses 5%. Total cost = 60 + 15 + 5 = 80%, so what is left = 100 - 80 = 20% of the selling price. If you counted direct cost only, you would think 40% is left, a misleading number: double the real one.",
+  "reason": "rule #4 (P0): currency amounts -> percentages"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "يعني لو بعت بـ 100 جنيه وفضل معاك 20 جنيه، يبقى هامشك 20%.",
+  "new": "يعني لو من كل 100 بتبيع بيهم فضل معاك 20، يبقى هامشك 20%.",
+  "reason": "rule #2 (P0): no currency"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "So if you sell for 100 pounds and 20 pounds remain, your margin is 20%.",
+  "new": "So if 20 out of every 100 you sell for stays with you, your margin is 20%.",
+  "reason": "rule #4 (P0): no currency"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "مثال توضيحي سريع: لو مصاريفك الثابتة 5,000 جنيه في الشهر، وبعت 1,000 قطعة، يبقى نصيب القطعة 5,000 ÷ 1,000 = 5 جنيه. الأرقام دي توضيحية فقط، مش من شغل حقيقي.",
+  "new": "مثال توضيحي سريع: اقسم مصاريفك الثابتة في الشهر على عدد القطع اللي بعتها. لو بعت 1,000 قطعة، كل قطعة شايلة جزء من الألف من المصاريف الثابتة. ولو بعت 500 بس، كل قطعة شايلة الضعف. الأرقام دي توضيحية بس، مش من شغل حقيقي.",
+  "reason": "rule #3 (P0): no currency"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "A quick illustrative example: if your fixed expenses are 5,000 pounds a month and you sold 1,000 units, each unit's share is 5,000 / 1,000 = 5 pounds.",
+  "new": "A quick illustrative example: divide your monthly fixed expenses by the units you sold. If you sold 1,000 units, each unit carries one thousandth of the fixed expenses; if you sold only 500, each unit carries twice that.",
+  "reason": "rule #4 (P0): no currency"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**اربط التكلفة بكل منتج:** لتعرف هامش كل منتج.",
+  "new": "**اربط التكلفة بكل منتج:** عشان تعرف هامش كل منتج.",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "## القنوات المختلفة وهامش كل منها",
+  "new": "## هامش كل قناة بيع",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**حدد تصنيفات لا تزيد عن عشرة:**",
+  "new": "**حدد تصنيفات متزيدش عن 10:**",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "وأكتر ثلاثة منتجات ربحًا وأقل ثلاثة.",
+  "new": "وأكتر تلات منتجات ربحًا وأقل تلاتة.",
+  "reason": "language: Egyptian numerals"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**تغيير النظام قبل تحديد ما تريد معرفته.**",
+  "new": "**تغيير النظام قبل ما تحدد إنت عايز تعرف إيه.**",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "### هل لازم أكون محاسبًا عشان أربط مصاريفي؟\n\nلا. تصنيف مصاريفك وتسجيلها في وقتها كافي لتبدأ،",
+  "new": "### لازم أكون محاسب عشان أربط مصاريفي؟\n\nلأ. تصنيف مصاريفك وتسجيلها في وقتها كفاية عشان تبدأ،",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "### هل هذا نصيحة محاسبية؟\n\nلا. هذا شرح عام للفكرة",
+  "new": "### ده نصيحة محاسبية؟\n\nلأ. ده شرح عام للفكرة",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "### ما أهم مصروف يتنسى؟",
+  "new": "### إيه أكتر مصروف بيتنسي؟",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "من تصنيف مصاريفك وتسجيلها يوميًا، ثم ربطها بالمنتجات.",
+  "new": "من تصنيف مصاريفك وتسجيلها يوميًا، وبعدين اربطها بالمنتجات.",
+  "reason": "language #5"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "بتتدفع شهريًا وما بتتحسبش على المبيعات.",
+  "new": "بتتدفع شهريًا وكتير بتتنسي في حساب الربح.",
+  "reason": "fact #7: remove generalisation"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "paid monthly and never counted against sales.",
+  "new": "paid monthly and often left out of profit calculations.",
+  "reason": "fact #7: «never» too strong"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "وللتفاصيل المحاسبية الدقيقة ارجع لمحاسبك، لأن ده شرح مبسط للفكرة بس.",
+  "new": "وللتفاصيل المحاسبية الدقيقة ارجع لمحاسبك، لأن ده شرح مبسط للفكرة بس. ولو نشاطك ملزم بالفاتورة أو الإيصال الإلكتروني، ارجع لمحاسبك ولبوابة مصلحة الضرائب في تفاصيل الالتزام، وفيه شرح للفكرة في [الفاتورة الإلكترونية في مصر ونظام شغلك](/ar/blog/e-invoicing-egypt-and-custom-business-system).",
+  "reason": "content #8: neutral e-invoicing pointer, no compliance claim"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "For exact accounting details go back to your accountant, because this is a simplified explanation of the idea only.",
+  "new": "For exact accounting details go back to your accountant, because this is a simplified explanation of the idea only. If your business is required to issue e-invoices or e-receipts, check the obligations with your accountant and the Egyptian Tax Authority portal; there is an overview of the idea in [e-invoicing in Egypt and your business system](/blog/e-invoicing-egypt-and-custom-business-system).",
+  "reason": "content #8: neutral e-invoicing pointer"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "وإن قناة تانية صغيرة لكنها مربحة.",
+  "new": "وإن قناة تانية صغيرة لكنها مربحة. ولو مبيعات الفرع والأونلاين عندك في مكانين، ابدأ بـ[توحيد مبيعات الفرع والأونلاين](/ar/blog/unify-online-and-branch-sales).",
+  "reason": "link: channels"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "and that another small channel is profitable.",
+  "new": "and that another small channel is profitable. If your branch and online sales live in two places, start with [unifying branch and online sales](/blog/unify-online-and-branch-sales).",
+  "reason": "link: channels"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "ساعتها، النظام المخصص يربط المصاريف بالمبيعات تلقائيًا، وتفاصيله بتتحدد حسب شغلك.",
+  "new": "ساعتها، النظام المخصص يربط المصاريف بالمبيعات تلقائيًا، وتفاصيله بتتحدد حسب شغلك. ولو مش متأكد إنك وصلت للنقطة دي، شوف [علامات إن الإكسل مابقاش مكفّي](/ar/blog/7-signs-your-store-outgrew-spreadsheets).",
+  "reason": "link: when you need a system"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "and its details are set according to your business.",
+  "new": "and its details are set according to your business. If you are not sure you have reached that point, see the [signs you outgrew Excel](/blog/7-signs-your-store-outgrew-spreadsheets).",
+  "reason": "link: when you need a system"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "الملاحظة دي بتحول الرقم لقرار.",
+  "new": "الملاحظة دي بتحول الرقم لقرار. ولو عايز تتابع أرقام أقرب من آخر الشهر، شوف [الأرقام اليومية اللي تتابعها](/ar/blog/daily-dashboard-numbers-business-owner-should-see).",
+  "reason": "link: monthly report"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "That note turns the number into a decision.",
+  "new": "That note turns the number into a decision. To watch numbers more often than once a month, see the [daily numbers to watch](/blog/daily-dashboard-numbers-business-owner-should-see).",
+  "reason": "link: monthly report"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني نظام يسجل التكلفة مع كل بيعة وقناتها، فتشوف الباقي من كل منتج وكل قناة من غير ما تجمع شيتات.** ولو ده اللي محتاجه، شوف [نظام يربط المصروفات بالمبيعات](/ar/services/custom-software-development).",
+  "reason": "language #9: «إحنا» voice, topic-specific + service link"
+ },
+ {
+  "slug": "link-expenses-and-accounting-to-sales",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan we build a system that records the cost with every sale and its channel, so you see what is left from each product and each channel without merging spreadsheets.** If that is what you need, see [a system that ties expenses to sales](/services/custom-software-development).",
+  "reason": "#9: topic-specific CTA + service link"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "كتير من مشاريع الأنظمة ما بتفشلش لأن النظام ضعيف، بتفشل لأن الفريق ما اتدربش عليه صح، فرجع للشيتات القديمة بعد أسابيع.",
+  "new": "مشاريع كتير بتتعثر مش عشان النظام ضعيف، لكن عشان الفريق ما اتدربش عليه صح، فرجع للشيتات القديمة بعد أسابيع.",
+  "reason": "fact #3: soften unsourced generalisation"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "Many system projects do not fail because the system is weak; they fail because the team was not trained on it properly, so they went back to the old spreadsheets after a few weeks.",
+  "new": "Many system projects stall not because the system is weak, but because the team was not trained on it properly, so they went back to the old spreadsheets after a few weeks.",
+  "reason": "fact #3"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify «المقال ده»"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "فما فيه ضغط للتحول.",
+  "new": "فمفيش ضغط للتحول.",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**قل لكل موظف الفايدة له هو:**",
+  "new": "**قول لكل موظف الفايدة ليه هو:**",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**جهز دليلًا قصيرًا لكل دور:** صفحة أو اثنتين.",
+  "new": "**جهز دليل قصير لكل دور:** صفحة أو اتنين.",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "عشان ما يرجعوا.",
+  "new": "عشان ما يرجعوش.",
+  "reason": "language #6"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "لو جلسة التدريب الواحدة ساعتان، وهتتكرر ثلاث مرات في الأسبوع الأول: الوقت لكل موظف = 2 × 3 = 6 ساعات، وللفريق كله = 6 × 8 = 48 ساعة عمل. لكن لو كل موظف رجع للشيتات وتكررت المشاكل، ممكن تضطر تعيد التدريب، فتبقى 48 + 48 = 96 ساعة بدل 48 ساعة بس. الأرقام توضيحية فقط، مش من شركة حقيقية، وفريقك ممكن يختلف.\n\nالفكرة إن التدريب المتقن مرة واحدة أرخص من تدريب متكرر بسبب الفشل.",
+  "new": "لو كل موظف أخد 3 جلسات قصيرة، ساعة لكل جلسة، في أول أسبوعين: الوقت لكل موظف = 3 × 1 = 3 ساعات، وللفريق = 3 × 8 = 24 ساعة. ولو الفريق رجع للشيتات واضطريت تعيد التدريب من الأول، الوقت بيتضاعف لـ 48 ساعة، غير البيانات اللي اتلخبطت بين المكانين. الأرقام توضيحية بس، مش من شركة حقيقية، وفريقك ممكن يختلف.\n\nالفكرة إن جلسات قصيرة من الأول أوفر بكتير من إنك تعيد التدريب كله بعد ما الفريق يرجع للشيت.",
+  "reason": "logic #1: example contradicted the article's own short-session advice (3×1=3, 3×8=24, 24×2=48)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "If one training session lasts two hours and repeats three times in the first week: time per employee = 2 x 3 = 6 hours, and for the whole team = 6 x 8 = 48 working hours. But if each employee went back to the spreadsheets and the problems repeated, you may have to repeat the training, making it 48 + 48 = 96 hours instead of just 48. The numbers are illustrative only, not from a real company, and your team may differ.\n\nThe idea is that thorough training once is cheaper than repeated training due to failure.",
+  "new": "If each employee takes 3 short sessions of one hour each in the first two weeks: time per employee = 3 x 1 = 3 hours, and for the team = 3 x 8 = 24 hours. If the team goes back to the spreadsheets and you have to repeat the training from scratch, the time doubles to 48 hours, on top of the data that got mixed up between the two places. The numbers are illustrative only, not from a real company, and your team may differ.\n\nThe idea is that short sessions from the start cost far less than redoing all the training after the team falls back to the sheet.",
+  "reason": "logic #1"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**الأسبوع الثاني:**",
+  "new": "**الأسبوع التاني:**",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**الأسبوع الثالث:**",
+  "new": "**الأسبوع التالت:**",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## متى توقف الشيتات القديمة؟",
+  "new": "## إمتى توقف الشيتات القديمة؟",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "لو ناس بتشتغل وما فيش تسجيل،",
+  "new": "لو ناس بتشتغل ومفيش تسجيل،",
+  "reason": "language"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "وحدد وقت ثابت أسبوعيًا للأسئلة، مثلًا نص ساعة كل يوم في الأسبوع الأول.",
+  "new": "وحدد وقت ثابت للأسئلة، مثلًا نص ساعة كل يوم في الأسبوع الأول، وبعدها مرة في الأسبوع.",
+  "reason": "logic #2: weekly vs daily contradiction"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "Also set a fixed weekly time for questions, for example half an hour every day in the first week.",
+  "new": "Also set a fixed time for questions, for example half an hour every day in the first week, then once a week after that.",
+  "reason": "logic #2"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**ترك الشيتات القديمة مفتوحة إلى ما لا نهاية:** فيمشيوا على الطريقتين.",
+  "new": "**ترك الشيتات القديمة مفتوحة على طول من غير موعد:** فيمشوا على الطريقتين.",
+  "reason": "language #4 #5"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "### كم مرة لازم أدرب الفريق؟\n\nمفيش رقم ثابت. الأحسن تدريب قصير ومتكرر في أول أسابيع، ثم متابعة.",
+  "new": "### كام مرة لازم أدرب الفريق؟\n\nمفيش رقم ثابت. الأحسن تدريب قصير ومتكرر في أول أسابيع، وبعدها متابعة.",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "### متى أوقف الشيتات القديمة؟",
+  "new": "### إمتى أوقف الشيتات القديمة؟",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "### ماذا لو موظف رفض النظام؟\n\nاسمع ملاحظاته أولًا، فقد يكشف",
+  "new": "### لو موظف رفض النظام أعمل إيه؟\n\nاسمع ملاحظاته الأول، لأنه ممكن يكشف",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "أنظمة إتقان بواجهة عربية كاملة، وده ممكن يسهل على الفريق التعامل مع النظام.",
+  "new": "غالبًا أيوه لو فريقك مش متعود على برامج بالإنجليزي: المصطلحات المفهومة بتقلل الأسئلة والغلطات في الأسابيع الأولى.",
+  "reason": "fact #7: answer the question instead of selling"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "Etqan systems have a full Arabic interface, which may make it easier for the team to work with the system.",
+  "new": "Usually yes, if your team is not used to software in English: familiar terms cut down questions and mistakes in the first weeks.",
+  "reason": "fact #7"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "نجاح النظام الجديد مرهون باستخدام الفريق له.",
+  "new": "نجاح النظام الجديد معتمد على إن الفريق يستخدمه.",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "وخلي فيه من يجاوب أسئلتهم،",
+  "new": "وخلّي فيه حد يجاوب أسئلتهم،",
+  "reason": "language #4"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "**إتقان بتبني أنظمة مخصصة (ERP وCRM) مع تكامل وأتمتة ذكية، بواجهة عربية كاملة، وميزات ذكاء اصطناعي جوه النظام.**",
+  "new": "**في إتقان بنبني الأنظمة على طريقة شغل فريقك، عشان اللي بيستخدمها كل يوم يلاقيها أسهل من الشيت.**",
+  "reason": "CTA #8: «إحنا» voice; training-as-delivery claim unverified so kept neutral"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "وتفاصيل خطة تدريب فريقك بتتحدد معاك حسب شغلك وحجم الفريق.",
+  "new": "وتفاصيل خطة تدريب فريقك بتتحدد معاك حسب شغلك وحجم الفريق. ولو بتفكر في [سيستم مخصص لشركتك](/ar/services/custom-software-development)، احكيلنا الأول فريقك بيشتغل إزاي.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "**Etqan builds custom systems (ERP and CRM) with integration and smart automation, a full Arabic interface, and AI features inside the system.**",
+  "new": "**At Etqan we build systems around how your team works, so the people who use them every day find them easier than the spreadsheet.**",
+  "reason": "CTA #8: neutral"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "according to your work and team size.",
+  "new": "according to your work and team size. If you are considering [custom business software](/services/custom-software-development), start by telling us how your team works.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "لو الموظف ما احتاجش يفتحها بعد شهر، يبقى نجحت.",
+  "new": "لو الموظف ما احتاجش يفتحها بعد شهر، يبقى نجحت. وخلّي كل دليل ماشي مع صلاحيات الدور ده، زي ما شرحنا في [مين يشوف إيه في السيستم](/ar/blog/system-permissions-who-sees-what).",
+  "reason": "link: per-role guide"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "If the employee does not need to open it after a month, you succeeded.",
+  "new": "If the employee does not need to open it after a month, you succeeded. Keep each guide in line with that role's permissions, as explained in [who sees what](/blog/system-permissions-who-sees-what).",
+  "reason": "link: per-role guide"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "واستخدم أرقام فريقك أنت، ومتقارنش نفسك بشركات تانية.",
+  "new": "واستخدم أرقام فريقك أنت، ومتقارنش نفسك بشركات تانية. ولو عايز مؤشرات أكتر، شوف [قياس نجاح السيستم](/ar/blog/how-to-know-your-new-system-succeeded).",
+  "reason": "link: measurement"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "and do not compare yourself with other companies.",
+  "new": "and do not compare yourself with other companies. For more indicators, see [measuring success](/blog/how-to-know-your-new-system-succeeded).",
+  "reason": "link: measurement"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "وده بالظبط سر إن الفريق يستخدم النظام فعلًا.",
+  "new": "وده بالظبط سر إن الفريق يستخدم النظام فعلًا. ولو هتنقل بيانات من الشيتات في نفس الوقت، اقرا [نقل البيانات من الإكسل](/ar/blog/move-data-from-spreadsheets-to-new-system).",
+  "reason": "link: data migration"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "And that is exactly the secret of the team actually using the system.",
+  "new": "And that is exactly the secret of the team actually using the system. If you are also moving data out of spreadsheets, read about [migrating from Excel](/blog/move-data-from-spreadsheets-to-new-system).",
+  "reason": "link: data migration"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## أول خطوة تعملها قبل ما النظام يوصل\n\n**اختار سفير النظام، واكتب مهام كل دور، وحدد تاريخ إيقاف الشيتات.** التلات حاجات دول بتتعمل قبل التسليم، وبتوفر عليك أسابيع من الفوضى بعده.\n\nلو عملتهم، هتحس إن التدريب جزء من المشروع مش حاجة بتيجي بعد ما يخلص. وده بالظبط سر إن الفريق يستخدم النظام فعلًا. ولو هتنقل بيانات من الشيتات في نفس الوقت، اقرا [نقل البيانات من الإكسل](/ar/blog/move-data-from-spreadsheets-to-new-system).\n\n",
+  "new": "",
+  "reason": "structure #9: before-delivery steps come right after «why the team goes back» (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## إزاي تدرب الفريق؟\n",
+  "new": "## أول خطوة تعملها قبل ما النظام يوصل\n\n**اختار سفير النظام، واكتب مهام كل دور، وحدد تاريخ إيقاف الشيتات.** التلات حاجات دول بتتعمل قبل التسليم، وبتوفر عليك أسابيع من الفوضى بعده.\n\nلو عملتهم، هتحس إن التدريب جزء من المشروع مش حاجة بتيجي بعد ما يخلص. وده بالظبط سر إن الفريق يستخدم النظام فعلًا. ولو هتنقل بيانات من الشيتات في نفس الوقت، اقرا [نقل البيانات من الإكسل](/ar/blog/move-data-from-spreadsheets-to-new-system).\n\n## إزاي تدرب الفريق؟\n",
+  "reason": "structure #9: before-delivery steps come right after «why the team goes back» (insert at new position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## جلسة التدريب الكويسة شكلها إيه؟\n\n**الجلسة الكويسة قصيرة، وعملية، والموظف فيها بيشتغل على النظام بإيده مش بيتفرج.** لو الجلسة محاضرة، الموظف هينسى نص الكلام قبل ما يرجع لمكتبه.\n\nشكل مقترح لجلسة ساعة:\n\n- **عشر دقايق:** ليه بنغير، وإيه الفايدة لكل واحد.\n- **عشرين دقيقة:** مثال حقيقي من شغلهم بيتعمل قدامهم.\n- **عشرين دقيقة:** كل موظف يجرب بنفسه.\n- **عشر دقايق:** أسئلة ومشاكل.\n\nوخلي الجلسات صغيرة، خمسة أو ستة أشخاص، لأن كل واحد هيحتاج يسأل ويجرب.\n\n",
+  "new": "",
+  "reason": "structure #9: session format right after how to train (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## مثال توضيحي\n",
+  "new": "## جلسة التدريب الكويسة شكلها إيه؟\n\n**الجلسة الكويسة قصيرة، وعملية، والموظف فيها بيشتغل على النظام بإيده مش بيتفرج.** لو الجلسة محاضرة، الموظف هينسى نص الكلام قبل ما يرجع لمكتبه.\n\nشكل مقترح لجلسة ساعة:\n\n- **عشر دقايق:** ليه بنغير، وإيه الفايدة لكل واحد.\n- **عشرين دقيقة:** مثال حقيقي من شغلهم بيتعمل قدامهم.\n- **عشرين دقيقة:** كل موظف يجرب بنفسه.\n- **عشر دقايق:** أسئلة ومشاكل.\n\nوخلي الجلسات صغيرة، خمسة أو ستة أشخاص، لأن كل واحد هيحتاج يسأل ويجرب.\n\n## مثال توضيحي\n",
+  "reason": "structure #9: session format right after how to train (insert at new position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## تدريب الموظف الجديد بعد كده\n\n**بعد ما النظام يشتغل، الموظف الجديد هيتدرب بنفس الدليل مع زميل، مش من الصفر.** وده بيخليك تستفيد من كل اللي عملته في التدريب الأول.\n\nحدّث الدليل كل ما النظام يتغير، وخلي الموظف الجديد يكتب أي حاجة ما فهمهاش. ملاحظاته غالبًا بتكشف جزء من الدليل محتاج توضيح، لأن الناس القدام اتعودوا ومش بيلاحظوا.\n\n",
+  "new": "",
+  "reason": "structure #9: new-employee training after the first month (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body_ar",
+  "old": "## لو الفريق في أكتر من مكان\n",
+  "new": "## تدريب الموظف الجديد بعد كده\n\n**بعد ما النظام يشتغل، الموظف الجديد هيتدرب بنفس الدليل مع زميل، مش من الصفر.** وده بيخليك تستفيد من كل اللي عملته في التدريب الأول.\n\nحدّث الدليل كل ما النظام يتغير، وخلي الموظف الجديد يكتب أي حاجة ما فهمهاش. ملاحظاته غالبًا بتكشف جزء من الدليل محتاج توضيح، لأن الناس القدام اتعودوا ومش بيلاحظوا.\n\n## لو الفريق في أكتر من مكان\n",
+  "reason": "structure #9: new-employee training after the first month (insert at new position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## The first step before the system arrives\n\n**Choose the system champion, write each role's tasks, and set a date to stop the sheets.** These three things are done before delivery, and they save you weeks of chaos afterwards.\n\nIf you do them, you will feel that training is part of the project, not something that comes after it ends. And that is exactly the secret of the team actually using the system. If you are also moving data out of spreadsheets, read about [migrating from Excel](/blog/move-data-from-spreadsheets-to-new-system).\n\n",
+  "new": "",
+  "reason": "structure #9: before-delivery steps come right after «why the team goes back» (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## How do you train the team?\n",
+  "new": "## The first step before the system arrives\n\n**Choose the system champion, write each role's tasks, and set a date to stop the sheets.** These three things are done before delivery, and they save you weeks of chaos afterwards.\n\nIf you do them, you will feel that training is part of the project, not something that comes after it ends. And that is exactly the secret of the team actually using the system. If you are also moving data out of spreadsheets, read about [migrating from Excel](/blog/move-data-from-spreadsheets-to-new-system).\n\n## How do you train the team?\n",
+  "reason": "structure #9: before-delivery steps come right after «why the team goes back» (insert at new position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## What does a good training session look like?\n\n**A good session is short and practical, and the employee works on the system by hand instead of watching.** If the session is a lecture, the employee will forget half of it before returning to their desk.\n\nA suggested shape for a one-hour session:\n\n- **Ten minutes:** why we are changing, and the benefit for each person.\n- **Twenty minutes:** a real example from their work done in front of them.\n- **Twenty minutes:** each employee tries it themselves.\n- **Ten minutes:** questions and problems.\n\nAnd keep the sessions small, five or six people, because each person will need to ask and try.\n\n",
+  "new": "",
+  "reason": "structure #9: session format right after how to train (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## Illustrative example\n",
+  "new": "## What does a good training session look like?\n\n**A good session is short and practical, and the employee works on the system by hand instead of watching.** If the session is a lecture, the employee will forget half of it before returning to their desk.\n\nA suggested shape for a one-hour session:\n\n- **Ten minutes:** why we are changing, and the benefit for each person.\n- **Twenty minutes:** a real example from their work done in front of them.\n- **Twenty minutes:** each employee tries it themselves.\n- **Ten minutes:** questions and problems.\n\nAnd keep the sessions small, five or six people, because each person will need to ask and try.\n\n## Illustrative example\n",
+  "reason": "structure #9: session format right after how to train (insert at new position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## Training a new employee later\n\n**After the system is running, a new employee will train with the same guide alongside a colleague, not from zero.** That lets you benefit from everything you did in the first training.\n\nUpdate the guide whenever the system changes, and ask the new employee to write down anything they did not understand. Their notes usually reveal a part of the guide that needs clarifying, because the old hands got used to it and no longer notice.\n\n",
+  "new": "",
+  "reason": "structure #9: new-employee training after the first month (remove from old position)"
+ },
+ {
+  "slug": "how-to-train-your-team-on-a-new-system",
+  "field": "body",
+  "old": "## If the team is in more than one place\n",
+  "new": "## Training a new employee later\n\n**After the system is running, a new employee will train with the same guide alongside a colleague, not from zero.** That lets you benefit from everything you did in the first training.\n\nUpdate the guide whenever the system changes, and ask the new employee to write down anything they did not understand. Their notes usually reveal a part of the guide that needs clarifying, because the old hands got used to it and no longer notice.\n\n## If the team is in more than one place\n",
+  "reason": "structure #9: new-employee training after the first month (insert at new position)"
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-21",
+  "status": "prepared, NOT applied (needs Islam's approval: touches a teammate's live post)",
+  "problem": "Two live posts on the same topic. Original (scheduled, Etqan): store-inventory-not-accurate-causes-and-fix, id a6d82020-ce3d-41f4-bac4-261cd8464060, published 2026-12-21T08:00Z. Duplicate (author abdullahbasyoni): your-stores-inventory-is-not-accurate-causes-and-how-to-fix-it, id 3692fc68-1376-4aae-bad8-6f881f4c0d3a, published 2026-12-21T16:28Z. Same titles AR/EN, English body ~95% identical, Arabic ~63%. Both 200, both self-canonical, both in sitemap.xml. The duplicate also says 'Demo جاهز' / 'ready demo' (banned).",
+  "risk": "Keyword cannibalisation on the inventory cluster, duplicate content in the sitemap, and a banned 'demo' claim live.",
+  "option_A_recommended": {
+    "action": "Unpublish the duplicate and 301 /blog/your-stores-inventory-is-not-accurate-causes-and-how-to-fix-it and /ar/blog/... to the original slug.",
+    "needs": "Islam approval (counts as deletion) + a redirect entry if the app supports one."
+  },
+  "option_B_no_delete": {
+    "target_id": "3692fc68-1376-4aae-bad8-6f881f4c0d3a",
+    "fields": {
+      "canonical_url": "https://www.etqanpp.com/blog/store-inventory-not-accurate-causes-and-fix",
+      "noindex": true
+    },
+    "plus": "Remove the 'Demo' paragraph from body and body_ar (replace with: 'لو حابب نشوف معاك طريقة شغلك الحالية، كلمنا من صفحة التواصل.' / 'If you want us to look at how you work today, reach us from the contact page.')."
+  },
+  "also": "Any useful extra from the duplicate (its 6 Arabic tags) can be merged into the original's tags."
+}

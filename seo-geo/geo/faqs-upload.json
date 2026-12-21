@@ -1,0 +1,236 @@
+[
+ {
+  "question": "What is Etqan and what does it build?",
+  "answer": "Etqan (ETQAN++) is a software company based in Sixth of October City, Giza, Egypt, that builds custom business systems such as ERP and CRM, plus web platforms and mobile apps. Its focus is connecting the tools a business already uses, like the online store, inventory and WhatsApp, in one system with a full Arabic interface. Etqan also offers Etqan Tutor, a ready system for running online academies.",
+  "question_ar": "ما هي شركة إتقان وماذا تبني؟",
+  "answer_ar": "إتقان (ETQAN++) شركة برمجيات مقرها مدينة السادس من أكتوبر بالجيزة في مصر، تبني أنظمة مخصصة لإدارة الأعمال مثل ERP وCRM، إلى جانب منصات الويب وتطبيقات الجوال. تركيزها الأساسي هو ربط الأدوات التي تستخدمها الشركة بالفعل، مثل المتجر الإلكتروني والمخزون والواتساب، داخل نظام واحد بواجهة عربية كاملة. كما تقدم إتقان منتج Etqan Tutor، وهو نظام جاهز لإدارة الأكاديميات التعليمية أونلاين.",
+  "service": null,
+  "order": 10,
+  "is_active": true
+ },
+ {
+  "question": "How do I choose a software development company in Egypt?",
+  "answer": "Choose a company that studies your daily workflow before proposing features, shows real work it has built, and puts the scope, delivery phases and what applies to your data and code in a clear contract. Ask who will work on your project, how often you will see progress, and what happens after launch. A good sign is a company that tells you plainly when a ready-made tool is enough for you.",
+  "question_ar": "كيف أختار شركة برمجة في مصر؟",
+  "answer_ar": "اختر شركة تدرس طريقة عملك اليومية قبل أن تقترح مزايا، وتعرض لك أعمالاً حقيقية نفذتها، وتكتب نطاق العمل ومراحل التسليم وما يخص البيانات والكود في عقد واضح. اسأل عن الفريق الذي سيعمل على مشروعك، وكم مرة سترى تقدم العمل، وماذا يحدث بعد التسليم. ومن العلامات الجيدة أن تخبرك الشركة بصراحة إذا كان برنامج جاهز يكفي احتياجك.",
+  "service": null,
+  "order": 20,
+  "is_active": true
+ },
+ {
+  "question": "What determines the cost of custom software or an ERP system?",
+  "answer": "The cost of a custom system depends mainly on its scope: the number of modules, how complex the workflows and permissions are, the integrations needed, and whether old data must be migrated. Other factors include the number of user roles, reports and languages, and whether you need a mobile app as well as a web system. Etqan sends a written quote with scope and phases after a short discovery call, and starting with one module keeps the first phase smaller.",
+  "question_ar": "ما الذي يحدد تكلفة برمجة نظام مخصص أو نظام ERP؟",
+  "answer_ar": "تعتمد تكلفة النظام المخصص أساساً على نطاقه: عدد الأقسام (الموديولات)، ودرجة تعقيد خطوات العمل والصلاحيات، والربط المطلوب مع أنظمة أخرى، وهل توجد بيانات قديمة يجب نقلها. ومن العوامل أيضاً عدد أنواع المستخدمين والتقارير واللغات، وهل تحتاج تطبيق جوال بجانب نظام الويب. بعد مكالمة تعارف قصيرة ترسل إتقان عرضاً مكتوباً بالنطاق والمراحل، والبدء بقسم واحد يجعل المرحلة الأولى أصغر.",
+  "service": null,
+  "order": 30,
+  "is_active": true
+ },
+ {
+  "question": "How long does it take to build a custom system?",
+  "answer": "The duration depends on the scope, so Etqan agrees on delivery phases with you before development starts and you know what will be delivered in each phase. Starting with one module, such as inventory or customer follow-up, puts a working part into use sooner, and the rest is added in later phases. Most delays come from unclear requirements or late data, so these points are settled early.",
+  "question_ar": "كم يستغرق بناء نظام مخصص؟",
+  "answer_ar": "تعتمد المدة على نطاق المشروع، لذلك تتفق إتقان معك على مراحل التسليم قبل بدء التطوير، فتعرف ما الذي سيُسلَّم في كل مرحلة. البدء بقسم واحد، مثل المخزون أو متابعة العملاء، يجعل جزءاً عاملاً من النظام قيد الاستخدام أسرع، ثم تُضاف بقية الأقسام في مراحل لاحقة. وأغلب التأخير يأتي من متطلبات غير واضحة أو تأخر البيانات، لذلك تُحسم هذه النقاط مبكراً.",
+  "service": null,
+  "order": 40,
+  "is_active": true
+ },
+ {
+  "question": "What are the steps of a software project with Etqan?",
+  "answer": "A project with Etqan runs in clear phases: understanding your workflow, writing the scope, designing the screens, building in stages with regular reviews, testing, then training your team and launching. You see the work at each stage and give feedback before the next one starts. After launch, support and improvements continue as agreed.",
+  "question_ar": "ما مراحل تنفيذ مشروع برمجي مع إتقان؟",
+  "answer_ar": "يمر المشروع مع إتقان بمراحل واضحة: فهم طريقة عملك، ثم كتابة نطاق العمل، ثم تصميم الشاشات، ثم البناء على مراحل مع مراجعات منتظمة، ثم الاختبار، ثم تدريب فريقك والتشغيل. ترى العمل في كل مرحلة وتعطي ملاحظاتك قبل بدء المرحلة التالية. وبعد التشغيل يستمر الدعم والتطوير حسب ما يتم الاتفاق عليه.",
+  "service": null,
+  "order": 50,
+  "is_active": true
+ },
+ {
+  "question": "Does Etqan provide support after the system is delivered?",
+  "answer": "Yes, Etqan provides maintenance, bug fixes and new features after launch, and the support scope and contact method are agreed in writing with each client. Systems usually need adjustments once a team starts using them daily, so support is planned from the start rather than added after delivery.",
+  "question_ar": "هل تقدم إتقان دعماً بعد تسليم النظام؟",
+  "answer_ar": "نعم، تقدم إتقان الصيانة وإصلاح الأخطاء وإضافة المزايا الجديدة بعد التشغيل، ويُتفق كتابياً مع كل عميل على نطاق الدعم وطريقة التواصل. الأنظمة تحتاج عادةً إلى تعديلات بعد أن يبدأ الفريق في استخدامها يومياً، لذلك يُخطَّط للدعم من البداية لا بعد التسليم.",
+  "service": null,
+  "order": 60,
+  "is_active": true
+ },
+ {
+  "question": "Will my team be trained to use the new system?",
+  "answer": "Yes, before launch Etqan trains the people who will use the system, each according to their role, so daily work moves to the new system smoothly. Training uses your real data where possible, and short written guides can be prepared for the main tasks.",
+  "question_ar": "هل يتم تدريب فريقي على استخدام النظام الجديد؟",
+  "answer_ar": "نعم، قبل التشغيل تدرب إتقان المستخدمين على النظام، كل حسب دوره وصلاحياته، حتى ينتقل العمل اليومي إلى النظام الجديد بسهولة. يتم التدريب على بياناتك الفعلية قدر الإمكان، ويمكن إعداد أدلة مكتوبة مختصرة للمهام الأساسية.",
+  "service": null,
+  "order": 70,
+  "is_active": true
+ },
+ {
+  "question": "Who owns the source code and the data of the system?",
+  "answer": "Your business data always belongs to you, and you can export it at any time. The system's source code is not part of the standard contract; ownership can be transferred to you on request under a separate agreement at a separate cost. Say early what you need for data export and access, so it is all written into the contract before development starts.",
+  "question_ar": "لمن تكون ملكية الكود المصدري وبيانات النظام؟",
+  "answer_ar": "بيانات شركتك ملك لك دائماً، ويمكنك تصديرها في أي وقت. أما الكود المصدري للنظام فلا يدخل ضمن العقد الأساسي، ويمكن نقل ملكيته إليك عند الطلب باتفاق مستقل وتكلفة منفصلة. وضّح من البداية ما تحتاجه من تصدير البيانات وصلاحيات الدخول، حتى يُكتب كل ذلك في العقد قبل بدء التطوير.",
+  "service": null,
+  "order": 80,
+  "is_active": true
+ },
+ {
+  "question": "How does Etqan protect data and control who sees what?",
+  "answer": "Etqan builds permissions by role, so each user sees and edits only what their job needs, and important actions are recorded in an activity log. Systems run over encrypted connections (HTTPS) with regular backups, and sensitive actions such as deleting records or changing prices can be limited to managers.",
+  "question_ar": "كيف تحمي إتقان البيانات وتحدد من يرى ماذا؟",
+  "answer_ar": "تبني إتقان الصلاحيات حسب الدور الوظيفي، فيرى كل مستخدم ويعدّل فقط ما يحتاجه عمله، وتُسجَّل العمليات المهمة في سجل نشاط. تعمل الأنظمة عبر اتصال مشفر (HTTPS) مع نسخ احتياطي منتظم، ويمكن قصر العمليات الحساسة، مثل حذف السجلات أو تعديل الأسعار، على المديرين.",
+  "service": null,
+  "order": 90,
+  "is_active": true
+ },
+ {
+  "question": "Can Etqan work remotely with companies in Saudi Arabia and the Gulf?",
+  "answer": "Yes, Etqan works remotely with companies outside Egypt through online meetings, written progress updates and staged delivery, in Arabic and English. The time difference with the Gulf is small, which makes live meetings easy. Integrations with platforms used in the region, such as Salla or Zid, are studied case by case based on what each platform's API allows.",
+  "question_ar": "هل تعمل إتقان عن بُعد مع شركات في السعودية والخليج؟",
+  "answer_ar": "نعم، تعمل إتقان عن بُعد مع الشركات خارج مصر عبر اجتماعات أونلاين وتحديثات مكتوبة لسير العمل وتسليم على مراحل، بالعربية والإنجليزية. فارق التوقيت مع دول الخليج صغير، مما يسهّل الاجتماعات المباشرة. ويُدرس الربط مع المنصات المستخدمة في المنطقة، مثل سلة أو زد، حالة بحالة حسب ما تتيحه واجهة البرمجة (API) لكل منصة.",
+  "service": null,
+  "order": 100,
+  "is_active": true
+ },
+ {
+  "question": "What is Etqan Tutor?",
+  "answer": "Etqan Tutor is a ready system by Etqan for managing online academies, such as Quran and Arabic academies: student subscriptions, session schedules, teacher accounts, attendance and fees in one place. It works in the browser on computers and phones and can be installed as a web app (PWA). Each academy has its own separate database.",
+  "question_ar": "ما هو Etqan Tutor؟",
+  "answer_ar": "Etqan Tutor نظام جاهز من إتقان لإدارة الأكاديميات التعليمية أونلاين، مثل أكاديميات القرآن واللغة العربية: اشتراكات الطلاب وجدول الحصص وحسابات المعلمين والحضور والرسوم في مكان واحد. يعمل من المتصفح على الكمبيوتر والجوال، ويمكن تثبيته كتطبيق ويب (PWA). ولكل أكاديمية قاعدة بيانات مستقلة.",
+  "service": null,
+  "order": 110,
+  "is_active": true
+ },
+ {
+  "question": "What can an academy manage with Etqan Tutor?",
+  "answer": "With Etqan Tutor, an academy can manage subscriptions and renewals, schedule sessions, record attendance with absence alerts, issue family invoices, and calculate teacher pay from the sessions they taught. It also supports levels, homework and monthly student reports. Etqan can adjust parts of it to fit how an academy already works.",
+  "question_ar": "ماذا تستطيع الأكاديمية أن تدير باستخدام Etqan Tutor؟",
+  "answer_ar": "يدير Etqan Tutor للأكاديمية الاشتراكات وتجديدها، وجدولة الحصص، وتسجيل الحضور مع تنبيهات الغياب، وفواتير الأسر، وحساب مستحقات المعلمين من الحصص التي قدموها. ويدعم أيضاً المستويات والواجبات والتقارير الشهرية للطلاب. ويمكن لإتقان تعديل أجزاء منه لتناسب طريقة عمل الأكاديمية.",
+  "service": null,
+  "order": 120,
+  "is_active": true
+ },
+ {
+  "question": "Do I need a custom system or ready-made software?",
+  "answer": "Choose ready-made software if it covers your workflow with small changes; choose a custom system when your work has steps, approvals or integrations that ready tools force you to work around. Signs you need a custom system include the same data repeated across sheets and WhatsApp, manual reconciliation every day, and reports you cannot get. Etqan will tell you plainly if a ready tool is enough.",
+  "question_ar": "هل أحتاج نظاماً مخصصاً أم برنامجاً جاهزاً؟",
+  "answer_ar": "اختر برنامجاً جاهزاً إذا كان يغطي طريقة عملك بتعديل بسيط، واختر نظاماً مخصصاً عندما تكون لديك خطوات أو موافقات أو عمليات ربط تجبرك البرامج الجاهزة على الالتفاف حولها. من علامات الحاجة إلى نظام مخصص: تكرار نفس البيانات بين الشيتات والواتساب، والمطابقة اليدوية كل يوم، وتقارير لا تستطيع استخراجها. وستخبرك إتقان بصراحة إذا كان البرنامج الجاهز يكفيك.",
+  "service": "custom-software-development",
+  "order": 10,
+  "is_active": true
+ },
+ {
+  "question": "What is an ERP system?",
+  "answer": "An ERP system is software that connects a company's core operations, such as sales, purchasing, inventory, accounting and treasury, in one database so every department works from the same numbers. Instead of a separate sheet for each department, one order updates stock and accounts automatically. Etqan builds custom ERP systems with a full Arabic interface, starting from the modules a business needs first.",
+  "question_ar": "ما هو نظام ERP؟",
+  "answer_ar": "نظام ERP برنامج يربط العمليات الأساسية للشركة، مثل المبيعات والمشتريات والمخزون والحسابات والخزينة، في قاعدة بيانات واحدة، فتعمل كل الأقسام على نفس الأرقام. بدلاً من شيت منفصل لكل قسم، يحدّث الطلب الواحد المخزون والحسابات تلقائياً. وتبني إتقان أنظمة ERP مخصصة بواجهة عربية كاملة، تبدأ بالأقسام التي تحتاجها الشركة أولاً.",
+  "service": "custom-software-development",
+  "order": 20,
+  "is_active": true
+ },
+ {
+  "question": "What is the difference between ERP and CRM?",
+  "answer": "ERP manages a company's internal operations, like inventory, purchasing and accounts, while CRM manages its relationship with customers, like leads, follow-ups, quotes and conversations. Many businesses need both, and they are more useful when connected, so a deal closed in the CRM becomes an order and an invoice in the ERP without re-entry.",
+  "question_ar": "ما الفرق بين ERP وCRM؟",
+  "answer_ar": "نظام ERP يدير العمليات الداخلية للشركة مثل المخزون والمشتريات والحسابات، أما نظام CRM فيدير العلاقة مع العملاء مثل العملاء المحتملين والمتابعات وعروض الأسعار والمحادثات. تحتاج شركات كثيرة إلى الاثنين، ويكونان أكثر فائدة عند ربطهما، فتتحول الصفقة التي تُغلق في CRM إلى طلب وفاتورة في ERP دون إعادة إدخال.",
+  "service": "custom-software-development",
+  "order": 30,
+  "is_active": true
+ },
+ {
+  "question": "Can I start with one module, like inventory, and add the rest later?",
+  "answer": "Yes, Etqan usually recommends starting with the module that causes the most daily pain, such as inventory or customer follow-up, then adding other modules in later phases on the same system. This puts a working part into use sooner, keeps the first phase smaller, and bases the next phases on real use instead of assumptions.",
+  "question_ar": "هل يمكن البدء بقسم واحد مثل المخازن ثم إضافة الباقي لاحقاً؟",
+  "answer_ar": "نعم، تنصح إتقان غالباً بالبدء بالقسم الذي يسبب أكبر مشكلة يومية، مثل المخزون أو متابعة العملاء، ثم إضافة الأقسام الأخرى في مراحل لاحقة على نفس النظام. هذا يجعل جزءاً عاملاً قيد الاستخدام أسرع، ويُصغّر المرحلة الأولى، ويبني المراحل التالية على استخدام فعلي لا على افتراضات.",
+  "service": "custom-software-development",
+  "order": 40,
+  "is_active": true
+ },
+ {
+  "question": "Can Etqan build an inventory and warehouse management system?",
+  "answer": "Yes, Etqan builds custom inventory systems that track stock across one or more warehouses, record purchases, sales and transfers, and alert you when an item is running low. The inventory system can work on its own or as the first module of a larger ERP that later adds accounting and treasury.",
+  "question_ar": "هل تبني إتقان نظام مخازن (سيستم مخازن) لإدارة المخزون؟",
+  "answer_ar": "نعم، تبني إتقان أنظمة مخازن مخصصة تتابع المخزون في مخزن واحد أو عدة مخازن، وتسجل المشتريات والمبيعات والتحويلات، وتنبهك عندما يقترب صنف من النفاد. يمكن أن يعمل نظام المخازن وحده، أو كأول قسم في نظام ERP أكبر تُضاف إليه الحسابات والخزينة لاحقاً.",
+  "service": "custom-software-development",
+  "order": 50,
+  "is_active": true
+ },
+ {
+  "question": "What is a CRM, and does a small company need one?",
+  "answer": "A CRM is a system that keeps each customer's details, conversations, quotes and next follow-up in one place, so leads are not lost in personal phones or WhatsApp chats. A small service company needs one when follow-ups depend on memory or when managers cannot see the sales pipeline clearly. Etqan builds custom CRM systems around your own sales steps.",
+  "question_ar": "ما هو نظام CRM وهل تحتاجه الشركة الصغيرة؟",
+  "answer_ar": "نظام CRM يحفظ بيانات كل عميل ومحادثاته وعروض الأسعار وموعد المتابعة القادمة في مكان واحد، حتى لا يضيع أي عميل محتمل بين الهواتف الشخصية ومحادثات الواتساب. تحتاجه الشركة الصغيرة عندما تعتمد المتابعة على الذاكرة، أو عندما لا يرى المدير مراحل البيع بوضوح. وتبني إتقان أنظمة CRM مخصصة حسب خطوات البيع لديك.",
+  "service": "custom-software-development",
+  "order": 60,
+  "is_active": true
+ },
+ {
+  "question": "Can I move my customer and product data from Excel into the new system?",
+  "answer": "Yes, data in Excel or other systems can usually be imported into the new system after it is cleaned and matched to the new structure, and Etqan plans this migration as part of the project. Cleaning duplicate and incomplete records takes the most effort, so it starts early. You review a sample of the imported data before going live.",
+  "question_ar": "هل يمكن نقل بيانات العملاء والأصناف من Excel إلى النظام الجديد؟",
+  "answer_ar": "نعم، يمكن غالباً نقل البيانات من Excel أو من أنظمة أخرى إلى النظام الجديد بعد تنظيفها ومطابقتها مع هيكله، وتخطط إتقان لعملية النقل كجزء من المشروع. تنظيف السجلات المكررة والناقصة هو أكثر ما يحتاج إلى جهد، لذلك يبدأ مبكراً. وتراجع عينة من البيانات المنقولة قبل التشغيل.",
+  "service": "custom-software-development",
+  "order": 70,
+  "is_active": true
+ },
+ {
+  "question": "Can my online store, inventory and WhatsApp be connected in one system?",
+  "answer": "Yes, Etqan connects the online store, inventory and WhatsApp so each order updates stock automatically and the customer can receive order-status messages on WhatsApp. Integration works with platforms that offer an API, such as Shopify, WooCommerce, Salla and Zid, or with a store Etqan builds. This removes manual copying of orders between the site, sheets and chats.",
+  "question_ar": "هل يمكن ربط المتجر الإلكتروني والمخزون والواتساب في نظام واحد؟",
+  "answer_ar": "نعم، تربط إتقان المتجر الإلكتروني والمخزون والواتساب، فيُحدّث كل طلب المخزون تلقائياً، ويمكن أن تصل للعميل رسائل حالة الطلب على الواتساب. يتم الربط مع المنصات التي توفر واجهة برمجة (API) مثل Shopify وWooCommerce وسلة وزد، أو مع متجر تبنيه إتقان. وهذا يلغي النسخ اليدوي للطلبات بين الموقع والشيتات والمحادثات.",
+  "service": "custom-software-development",
+  "order": 80,
+  "is_active": true
+ },
+ {
+  "question": "What is the WhatsApp Business API, and how is it different from the WhatsApp Business app?",
+  "answer": "The WhatsApp Business API (WhatsApp Business Platform) lets a system send and receive WhatsApp messages automatically, while the WhatsApp Business app is used manually on one phone. Access is through Meta directly or through an approved provider, and messages that the business starts must use templates approved by Meta. Customers should agree to receive these messages.",
+  "question_ar": "ما هو WhatsApp Business API وما الفرق بينه وبين تطبيق واتساب بيزنس؟",
+  "answer_ar": "واجهة WhatsApp Business API (منصة واتساب للأعمال) تسمح للنظام بإرسال واستقبال رسائل الواتساب تلقائياً، أما تطبيق WhatsApp Business فيُستخدم يدوياً على هاتف واحد. يتم الوصول إليها عبر Meta مباشرة أو عبر مزود معتمد، والرسائل التي تبدأها الشركة يجب أن تستخدم قوالب توافق عليها Meta. ويجب أن يوافق العميل على استقبال هذه الرسائل.",
+  "service": "custom-software-development",
+  "order": 90,
+  "is_active": true
+ },
+ {
+  "question": "How do I connect WhatsApp to a CRM?",
+  "answer": "WhatsApp is connected to a CRM through the WhatsApp Business API, so every conversation is saved in the customer's record and assigned to the right team member. Etqan sets up the connection through Meta or an approved provider, then adds rules such as automatic replies to common questions and alerts for unanswered chats.",
+  "question_ar": "كيف أربط الواتساب بنظام إدارة العملاء CRM؟",
+  "answer_ar": "يُربط الواتساب بنظام CRM عبر WhatsApp Business API، فتُحفظ كل محادثة في ملف العميل وتُوزَّع على الموظف المسؤول. تجهز إتقان الربط عبر Meta أو عبر مزود معتمد، ثم تضيف قواعد مثل الردود التلقائية على الأسئلة المتكررة والتنبيه على المحادثات التي لم يُرد عليها.",
+  "service": "custom-software-development",
+  "order": 100,
+  "is_active": true
+ },
+ {
+  "question": "Does the system work online and from mobile phones?",
+  "answer": "Yes, the systems Etqan builds are web-based, so authorized users can open them from a computer or a phone browser, and a mobile app can be added when the work needs it. Working online lets several branches or warehouses use the same data, with each user's access set by their role.",
+  "question_ar": "هل يعمل النظام أونلاين ومن الجوال؟",
+  "answer_ar": "نعم، الأنظمة التي تبنيها إتقان تعمل عبر الويب، فيمكن للمستخدمين المصرح لهم الدخول إليها من الكمبيوتر أو من متصفح الجوال، ويمكن إضافة تطبيق جوال عندما يحتاج العمل إليه. العمل أونلاين يسمح لعدة فروع أو مخازن بالعمل على نفس البيانات، مع تحديد صلاحيات كل مستخدم حسب دوره.",
+  "service": "custom-software-development",
+  "order": 110,
+  "is_active": true
+ },
+ {
+  "question": "How is AI used inside the systems Etqan builds?",
+  "answer": "In Etqan's systems, AI is a feature that assists the team, such as drafting replies, summarizing customer conversations or suggesting next steps, and a person reviews its output before it is used. It is added only where it saves real time, and it is not left to make final decisions about customers, prices or payments on its own.",
+  "question_ar": "كيف يُستخدم الذكاء الاصطناعي داخل الأنظمة التي تبنيها إتقان؟",
+  "answer_ar": "في الأنظمة التي تبنيها إتقان، الذكاء الاصطناعي ميزة تساعد الفريق، مثل اقتراح الردود أو تلخيص محادثات العملاء أو اقتراح الخطوة التالية، ويراجع شخص من الفريق نتائجه قبل استخدامها. يُضاف فقط حيث يوفر وقتاً حقيقياً، ولا يُترك له اتخاذ قرارات نهائية بمفرده بشأن العملاء أو الأسعار أو المدفوعات.",
+  "service": "custom-software-development",
+  "order": 120,
+  "is_active": true
+ },
+ {
+  "question": "How much does it cost to build a website in Egypt?",
+  "answer": "The price of a website in Egypt depends on its type and scope: a company profile site, an online store and a web platform each need very different amounts of design, features and integrations. Other factors are the number of pages and languages, who writes the content, payment and shipping integrations, and a control panel for editing. A written quote with the scope and phases follows a short call.",
+  "question_ar": "كم سعر عمل موقع إلكتروني في مصر؟",
+  "answer_ar": "يعتمد سعر الموقع الإلكتروني في مصر على نوعه ونطاقه، فموقع تعريفي للشركة أو متجر إلكتروني أو منصة ويب يحتاج كل منها إلى قدر مختلف جداً من التصميم والمزايا والربط. ومن العوامل أيضاً عدد الصفحات واللغات، ومن يكتب المحتوى، والربط مع الدفع والشحن، ووجود لوحة تحكم للتعديل. ويصلك عرض مكتوب بنطاق العمل ومراحله بعد مكالمة قصيرة.",
+  "service": "web-development",
+  "order": 10,
+  "is_active": true
+ },
+ {
+  "question": "Do I need a website, a mobile app or a business system?",
+  "answer": "A website presents your business and sells online, a business system runs internal work like orders and inventory, and a mobile app suits daily use on phones by customers or staff. Many businesses start with a website or a system and connect them later. Etqan helps you decide based on who will use it and how often.",
+  "question_ar": "هل أحتاج موقعاً إلكترونياً أم تطبيقاً أم نظاماً لإدارة الأعمال؟",
+  "answer_ar": "الموقع الإلكتروني يعرّف بشركتك ويبيع أونلاين، ونظام إدارة الأعمال يدير العمل الداخلي مثل الطلبات والمخزون، وتطبيق الجوال يناسب الاستخدام اليومي على الهاتف من العملاء أو الموظفين. تبدأ شركات كثيرة بموقع أو بنظام ثم تربطهما لاحقاً. وتساعدك إتقان على الاختيار حسب من سيستخدمه وكم مرة.",
+  "service": "web-development",
+  "order": 20,
+  "is_active": true
+ }
+]

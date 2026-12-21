@@ -1,0 +1,1486 @@
+[
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "عندنا Demo جاهز لـ Etqan Tutor تقدر تشوف الفكرة فيه قبل ما تقرر أي حاجة.",
+  "new": "تقدر تشوف وصف المنتج وطريقة شغله على صفحة [برنامج Etqan Tutor لإدارة السنتر والأكاديمية](/ar/projects/etqan-tutor)، واحكيلنا عن أكاديميتك ونشوف هل بيغطي احتياجك.",
+  "reason": "rule: remove ready-demo claim; link to the live Etqan Tutor project page (academy-management-system is 404)"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "We have a ready demo of Etqan Tutor so you can see the idea before deciding anything.",
+  "new": "You can read how it works on the [Etqan Tutor academy management](/projects/etqan-tutor) page. Tell us about your academy and we will check together whether it covers your needs.",
+  "reason": "rule: remove ready-demo claim; link to the live Etqan Tutor project page"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "- إدارة المواعيد.\n- إدارة الاشتراكات.\n- حسابات للمدرسين.\n- إشعار بالتجديد.",
+  "new": "- اشتراكات بتولّد الحصص المتكررة لوحدها، مع حصص التعويض.\n- حضور الطلاب والمدرسين، وتنبيه ولي الأمر بالغياب.\n- حسابات المدرسين محسوبة من الحصص اللي اتعملت.",
+  "reason": "fact: use the features listed on the live product page; 'renewal notice' is not named there so it is dropped"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "- Appointment management.\n- Subscription management.\n- Teacher accounts.\n- Renewal notices.",
+  "new": "- Subscriptions that generate recurring sessions on their own, with make-ups.\n- Student and teacher attendance, with absence alerts to parents.\n- Teacher pay worked out from the sessions actually taught.",
+  "reason": "fact: match the live product page; renewal notice not verified"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "فكر في نظام مخصص للأكاديميات.",
+  "new": "فكر في نظام جاهز لإدارة الأكاديميات زي Etqan Tutor.",
+  "reason": "fact: contradicted the 'not a custom system' paragraph"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "consider a system built for academies.",
+  "new": "consider a ready academy management system such as Etqan Tutor.",
+  "reason": "fact: Etqan Tutor is a ready product"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "### 2. غرفة أو مدرس متكررين في نفس المعاد",
+  "new": "### 2. نفس المدرس متسجل في حصتين في نفس المعاد",
+  "reason": "fact: room management in Etqan Tutor is unverified; keep the teacher double-booking case only"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "- **The same teacher or room appears twice at once:**",
+  "new": "- **The same teacher booked twice at once:**",
+  "reason": "fact: room management unverified"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "- كل حصة ممكن تتغير مرة واحدة على الأكثر في الشهر.\n",
+  "new": "",
+  "reason": "math: unused assumption that confused the weekly example"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "كل تغيير ممكن يمس مدرس وعدد طلاب، فلو كل تغيير بيحتاج 3 رسايل يدوية، ده حوالي 2 × 3 = 6 رسايل في الأسبوع للتغييرات دي بس، من غير أن تشمل المتابعة والردود.",
+  "new": "ولو كل تغيير لازم يوصل لـ3 أشخاص (المدرس وطالبين)، يبقى 2 × 3 = 6 رسايل يدوية في الأسبوع للتغييرات دي بس، من غير المتابعة والردود.",
+  "reason": "math/clarity: state where the 3 comes from; drop MSA 'من غير أن تشمل'"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "مش هيحضر يوم التلاتاء. المسئول سجل الملاحظة في مكان، لكن جروب الطلاب ما اتحدثش، والنتيجة إن طلاب يجيوا ومفيش مدرس.",
+  "new": "مش هيحضر يوم التلات. المسؤول سجل الملاحظة في مكان، لكن جروب الطلاب ما اتحدثش، والنتيجة إن الطلاب ييجوا ومفيش مدرس.",
+  "reason": "language: spelling (التلات، المسؤول، ييجوا)"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "والمسئول ما يعرفش",
+  "new": "والمسؤول ما يعرفش",
+  "reason": "language: unify spelling المسؤول"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "بتضل عند المسؤول",
+  "new": "بتفضل عند المسؤول",
+  "reason": "language: بتضل is Levantine"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "مش هنستبق الإجابة بالمواصفات. احكيلنا نشاطك ونشوف معاك هل Etqan Tutor بيغطي احتياجك أو لأ.",
+  "new": "الإجابة بتعتمد على شغلك. احكيلنا نوع الأكاديمية (سنتر، أونلاين، قرآن، لغات) وعدد المدرسين، ونقولك بصراحة هل Etqan Tutor مناسب.",
+  "reason": "language: awkward translated sentence"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "We will not answer with specifications up front. Tell us about your activity and we will work out together whether Etqan Tutor covers your need.",
+  "new": "It depends on how you work. Tell us the type of academy and how many teachers you have, and we will tell you honestly whether Etqan Tutor fits.",
+  "reason": "language: awkward sentence"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "في المقال ده هنشوف ليه مواعيد الأكاديمية بتتخبط،",
+  "new": "**باختصار:** مواعيد السنتر بتتخبط لما المدرسين والطلاب والاشتراكات متسجلين في أكتر من مكان. الحل يبدأ بمرجع واحد للجدول، وتفريق واضح بين الحصة الثابتة والتعويض، وتبليغ كل تغيير من نفس المكان.\n\nفي المقال ده هنشوف ليه مواعيد الأكاديمية بتتخبط،",
+  "reason": "GEO: direct answer in the first 60 words"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "فيتحجز مكانه لطالب تاني.",
+  "new": "فيتحجز مكانه لطالب تاني. وده جزء من موضوع أكبر هو [حضور الطلاب وتحصيل المصاريف](/ar/blog/student-attendance-and-fee-collection-without-paper).",
+  "reason": "link: absence/make-up section -> attendance article"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body_ar",
+  "old": "الربط ده هو اللي بيحول الجدول من ورقة بتتعدل لمرجع بتعتمد عليه.",
+  "new": "الربط ده هو اللي بيحول الجدول من ورقة بتتعدل لمرجع بتعتمد عليه. ولو عايز تفاصيل أكتر عن الجزء ده، اقرا عن [متابعة تجديد اشتراكات الطلاب](/ar/blog/academy-subscription-renewal-and-teacher-accounts).",
+  "reason": "link: subscription section -> subscription renewal article"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "a make-up session is agreed but not entered, so the slot is given to another student.",
+  "new": "a make-up session is agreed but not entered, so the slot is given to another student. This is part of a bigger topic: [attendance and fee collection](/blog/student-attendance-and-fee-collection-without-paper).",
+  "reason": "link: attendance article"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "body",
+  "old": "This link is what turns the schedule from a sheet that gets edited into a reference you can rely on.",
+  "new": "This link is what turns the schedule from a sheet that gets edited into a reference you can rely on. For more on this part, read about [subscription renewals](/blog/academy-subscription-renewal-and-teacher-accounts).",
+  "reason": "link: subscription renewal article"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "excerpt_ar",
+  "old": "لما المواعيد بتتكتب في الواتساب والشيتات والدفاتر، التضارب من أول أسبوع. إزاي تنظم مواعيد وصفوف أكاديميتك من غير ما تضيع وقت المدرسين والطلاب.",
+  "new": "لما المواعيد بتتكتب في الواتساب والشيتات والدفاتر، التضارب بيبدأ من أول أسبوع. إزاي تنظم مواعيد الحصص في السنتر أو الأكاديمية من غير ما تضيع وقت المدرسين والطلاب.",
+  "reason": "language: sentence was missing its verb"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "title_ar",
+  "old": "إدارة مواعيد وصفوف الأكاديمية",
+  "new": "تنظيم مواعيد الحصص في السنتر والأكاديمية من غير تضارب",
+  "reason": "SEO: target 'برنامج إدارة سنتر دروس' cluster; add سنتر"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "meta_title_ar",
+  "old": "إدارة مواعيد وصفوف الأكاديمية من غير تضارب",
+  "new": "تنظيم مواعيد الحصص في السنتر من غير تضارب",
+  "reason": "SEO: review metaTitle (≤52)"
+ },
+ {
+  "slug": "academy-schedule-and-classes-management",
+  "field": "meta_description_ar",
+  "old": "مواعيد الأكاديمية بتتخبط؟ شوف أسباب التضارب ومثال بالأرقام وخطوات تنظيم المواعيد والصفوف بحيث تريح المدرس والطالب.",
+  "new": "مواعيد الحصص في السنتر بتتخبط؟ أسباب التضارب، أنواع الحصص، وخطوات تنظيم جدول المدرسين والطلاب، وإمتى تحتاج برنامج إدارة سنتر.",
+  "reason": "SEO: review metaDesc"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "هذا يعني 80 × 4 = 320 دقيقة، أي حوالي 5 ساعات ونصف أسبوعيًا،",
+  "new": "هذا يعني 80 × 4 = 320 دقيقة، يعني 5 ساعات و20 دقيقة أسبوعيًا،",
+  "reason": "math: 320 min = 5 h 20 min, not 5.5 h"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "that is 80 x 4 = 320 minutes, about 5 and a half hours a week,",
+  "new": "that is 80 x 4 = 320 minutes, or 5 hours and 20 minutes a week,",
+  "reason": "math: 320 min = 5 h 20 min"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "- **المرحلة الأولى:** بدأت في 4 ديسمبر 2021.\n- **المرحلة الثانية:** بدأت في 1 يناير 2023.",
+  "new": "- **المرحلة الأولى (مرحلة الإصدار والحفظ):** بدأت في 4 ديسمبر 2021.\n- **المرحلة الثانية (مرحلة الربط والتكامل):** بدأت من 1 يناير 2023، وتتطبق على المنشآت على موجات.",
+  "reason": "fact: official phase names and wave rollout (zatca.gov.sa What-is-e-invoicing page)"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "- **Phase 1:** started on 4 December 2021.\n- **Phase 2:** started on 1 January 2023.",
+  "new": "- **Phase 1 (Generation):** in force since 4 December 2021.\n- **Phase 2 (Integration):** rolled out in waves starting 1 January 2023.",
+  "reason": "fact: official phase names and waves (ZATCA EN page)"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "وحسب الصفحة الرسمية للهيئة، هي تشمل",
+  "new": "وحسب [الصفحة الرسمية للفوترة الإلكترونية في هيئة الزكاة والضريبة والجمارك](https://zatca.gov.sa/ar/E-Invoicing/Pages/default.aspx)، هي تشمل",
+  "reason": "E-E-A-T/GEO: link the official source on first mention"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "According to the authority's official page, it covers",
+  "new": "According to the [official ZATCA e-invoicing page](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx), it covers",
+  "reason": "E-E-A-T/GEO: link the official source on first mention"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "- **دليل مزوّدي الحلول.**",
+  "new": "- **[دليل مزوّدي الحلول](https://zatca.gov.sa/ar/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx).**",
+  "reason": "E-E-A-T: link the solution providers directory"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "- **A solution providers directory.**",
+  "new": "- **A [solution providers directory](https://zatca.gov.sa/en/E-Invoicing/SolutionProviders/Pages/SolutionProvidersDirectory.aspx).**",
+  "reason": "E-E-A-T: link the solution providers directory"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "ونشوف معك أنهي جزء نبدأ فيه.",
+  "new": "ونشوف معك من وين نبدأ.",
+  "reason": "dialect: أنهي is Egyptian"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "وميزات ذكاء اصطناعي جوه النظام.",
+  "new": "وميزات ذكاء اصطناعي داخل النظام.",
+  "reason": "dialect: جوه is Egyptian"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "**النظام الناسب يتحدد",
+  "new": "**النظام المناسب يتحدد",
+  "reason": "language: typo"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "### من أين أتأكد من المواعيد والمتطلبات؟",
+  "new": "### من وين أتأكد من المواعيد والمتطلبات؟",
+  "reason": "dialect: MSA heading in a Saudi piece"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "بنشرح وش الفوترة الإلكترونية،",
+  "new": "نشرح وش الفوترة الإلكترونية،",
+  "reason": "dialect: neutral Saudi"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "ولو عندك مشكلة في تنظيم شغلك الداخلي (مخزون أو مبيعات أو عملاء)، نقدر نتكلم عنها.",
+  "new": "ولو عندك مشكلة في تنظيم شغلك الداخلي (مخزون أو مبيعات أو عملاء)، نقدر نتكلم عنها، وتقدر تشوف كيف نشتغل في [تنظيم مبيعاتك ومخزونك وعملائك في نظام واحد](/ar/services/custom-software-development).",
+  "reason": "link: service page (system-integration is 404); anchor makes no e-invoicing claim"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "If you have a problem organizing your internal work (inventory, sales, or customers), we can talk about it.",
+  "new": "If you have a problem organizing your internal work (inventory, sales, or customers), we can talk about it, and you can see how we work on [organizing sales, stock and customers in one system](/services/custom-software-development).",
+  "reason": "link: service page; no e-invoicing claim"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body_ar",
+  "old": "ابدأ بترتيب بياناتك ومراجعة المتطلبات من موقع الهيئة، وبعدين اختر الحل اللي يناسب حجم شغلك.",
+  "new": "ابدأ بترتيب بياناتك ومراجعة المتطلبات من موقع الهيئة، وبعدين اختر الحل اللي يناسب حجم شغلك. ولو تخطط لتطبيق أو نظام يخدم عملاء في أكثر من دولة خليجية، شوف [متطلبات السوق الخليجي](/ar/blog/build-app-for-gulf-market-saudi-uae-kuwait).",
+  "reason": "link: conclusion -> live Gulf market post"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "body",
+  "old": "Start by organizing your data and reviewing the requirements from the authority's website, then choose the solution that fits the size of your business.",
+  "new": "Start by organizing your data and reviewing the requirements from the authority's website, then choose the solution that fits the size of your business. If you plan an app or system for customers across the Gulf, see [Gulf market requirements](/blog/build-app-for-gulf-market-saudi-uae-kuwait).",
+  "reason": "link: live Gulf market post"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "title_ar",
+  "old": "الفوترة الإلكترونية (فاتورة): إيش تحتاج منشأتك الصغيرة",
+  "new": "الفوترة الإلكترونية في السعودية: المرحلتين ووش تجهّز منشأتك الصغيرة",
+  "reason": "SEO/dialect: target 'الفوترة الالكترونية السعودية' + المرحلة الثانية; وش instead of إيش"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "meta_title_ar",
+  "old": "الفوترة الإلكترونية في السعودية للمنشآت الصغيرة",
+  "new": "الفوترة الإلكترونية السعودية والمرحلة الثانية",
+  "reason": "SEO: review metaTitle"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "meta_description_ar",
+  "old": "شرح عام للفوترة الإلكترونية في السعودية لصاحب منشأة صغيرة: وش هي، مرحلتيها، وخطوات تجهيز منشأتك ببساطة.",
+  "new": "شرح عام للفوترة الإلكترونية في السعودية: مرحلة الإصدار والحفظ، ومرحلة الربط والتكامل على موجات، ووش تجهّز منشأتك الصغيرة قبل لا تختار أي حل.",
+  "reason": "SEO: review metaDesc with official phase names"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "title",
+  "old": "E-Invoicing (Fatoorah) in Saudi Arabia: What a Small Business Should Know",
+  "new": "ZATCA E-Invoicing Phase 1 and Phase 2: A Small Business Guide",
+  "reason": "SEO: review EN title"
+ },
+ {
+  "slug": "ksa-e-invoicing-fatoorah-small-business-guide",
+  "field": "meta_title",
+  "old": "Saudi E-Invoicing Guide for Small Businesses",
+  "new": "ZATCA E-Invoicing Phase 2 for Small Businesses",
+  "reason": "SEO: review EN metaTitle (46 ≤ 52)"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "وعندنا Demo جاهز بيوضح الفكرة: متجر ومخزون وبوت واتساب لحالة الأوردر، عشان تشوف الربط بنفسك قبل ما تقرر أي حاجة.",
+  "new": "وبنبدأ دايمًا من مسار الأوردر عندك: نرسمه معاك، ونحدد أول ربط يوفر أكبر وقت. وتقدر تعرف أكتر عن [خدمة تطوير الأنظمة المخصصة وربطها بالمتجر والواتساب](/ar/services/custom-software-development).",
+  "reason": "rule: remove ready-demo claim; link: service page"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "We have a ready demo that shows the idea: a store, inventory, and a WhatsApp bot for order status, so you can see the connection yourself before deciding anything.",
+  "new": "We always start from your order path: we map it with you and pick the first connection that saves the most time. You can read more about our [custom software and store and WhatsApp integration service](/services/custom-software-development).",
+  "reason": "rule: remove ready-demo claim; link: service page"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، وتقدر تشوف الفكرة فيه.\n\n",
+  "new": "",
+  "reason": "rule: remove FAQ built on a ready-demo claim"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status, and you can see the idea in it.\n\n",
+  "new": "",
+  "reason": "rule: remove FAQ built on a ready-demo claim"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "مش بالضرورة. في الغالب الربط بيتعمل مع المتجر اللي عندك. المهم نعرف المتجر اللي بتستخدمه وطريقة شغلك عشان نحدد المناسب.",
+  "new": "مش بالضرورة. أغلب منصات المتاجر المعروفة بتسمح بربط خارجي (API)، لكن ده بيتأكد من منصتك قبل أي حاجة. المهم نعرف بتستخدم إيه وشغلك ماشي إزاي.",
+  "reason": "fact: connection depends on the platform offering an API; do not promise it for every store"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "Not necessarily. In most cases the connection is made with the store you already have. We just need to know which store you use and how you work to decide what fits.",
+  "new": "Not necessarily. Most well-known store platforms allow an external connection (an API), but that is checked for your platform first. What matters is knowing which platform you use and how your work runs.",
+  "reason": "fact: depends on the platform API"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "ولو السؤال محتاج إنسان، المحادثة بتتحول لحد من الفريق ومعاه كل بيانات الأوردر قدامه.",
+  "new": "ولو السؤال محتاج إنسان، المحادثة بتتحول لحد من الفريق ومعاه كل بيانات الأوردر قدامه.\n\nالرد ده بيتعمل من خلال WhatsApp Business Platform (الـAPI)، مش تطبيق واتساب بيزنس العادي. ولما العميل يبعتلك، بتفتح نافذة 24 ساعة تقدر ترد فيها بحرية؛ برا النافذة دي مسموح بس برسايل قوالب متوافق عليها.",
+  "reason": "fact: automated replies need the WhatsApp Business Platform; 24-hour customer service window (developers.facebook.com/docs/whatsapp/pricing)"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "If the question needs a person, the conversation is handed to someone on the team with all the order details in front of them.",
+  "new": "If the question needs a person, the conversation is handed to someone on the team with all the order details in front of them.\n\nThis kind of reply runs through the WhatsApp Business Platform (the API), not the regular WhatsApp Business app. When a customer messages you, a 24-hour window opens in which you can reply freely; outside that window only approved template messages are allowed.",
+  "reason": "fact: WhatsApp Business Platform + 24-hour window"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "متقسم على ثلاث أماكن",
+  "new": "متقسم على تلات أماكن",
+  "reason": "language: unify تلات"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "لو الثلاثة دول",
+  "new": "لو التلاتة دول",
+  "reason": "language: unify التلاتة"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "واختيار الشركة اللي هتبني النظام قرار كبير، وفي مقال تاني عملنا [دليل كامل لاختيار شركة تطوير برمجيات](/ar/blog/how-to-choose-a-software-development-company) تقدر ترجع له قبل ما تقرر.",
+  "new": "واختيار الشركة اللي هتبني النظام قرار كبير، وفي مقال تاني شرحنا [إزاي تختار شركة تطوير برمجيات](/ar/blog/how-to-choose-a-software-development-company)، تقدر ترجع له قبل ما تقرر.",
+  "reason": "link text: 'complete guide' overstated the target"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "in another article we wrote a [complete guide to choosing a software development company](/blog/how-to-choose-a-software-development-company) you can go back to before deciding.",
+  "new": "in another article we explained [how to choose a software development company](/blog/how-to-choose-a-software-development-company), which you can go back to before deciding.",
+  "reason": "link text: 'complete guide' overstated the target"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "في المقال ده هنشرح يعني إيه تجمع التلاتة في نظام واحد،",
+  "new": "**باختصار:** ربط المتجر بالمخزون والواتساب معناه إن الأوردر اللي بييجي من المتجر ينزّل الكمية من المخزون لوحده، والعميل يسأل على واتساب عن أوردره فياخد الرد من نفس النظام. ابدأ بربط المتجر بالمخزون، وبعدين ضيف واتساب.\n\nفي المقال ده هنشرح يعني إيه تجمع التلاتة في سيستم واحد،",
+  "reason": "GEO/SEO: direct answer + 'سيستم' early"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "لو التلاتة دول بيحصلوا باليد، كل خطوة فيهم ممكن تتنسى أو تتكرر أو تتسجل غلط.",
+  "new": "لو التلاتة دول بيحصلوا باليد، كل خطوة فيهم ممكن تتنسى أو تتكرر أو تتسجل غلط. ولو أوردراتك لسه متفرقة بين الواتساب والموقع، ابدأ من [تنظيم أوردرات الواتساب](/ar/blog/organize-whatsapp-website-sheet-orders).",
+  "reason": "link: live post organize-whatsapp-website-sheet-orders"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "مفيش نسخ ولصق، ومفيش حد لازم يفتكر.",
+  "new": "مفيش نسخ ولصق، ومفيش حد لازم يفتكر. ولو عايز تفهم إزاي الأنظمة بتكلم بعض أصلًا، اقرا [يعني إيه API وربط الأنظمة](/ar/blog/what-is-api-and-system-integration-simple-explanation).",
+  "reason": "link: API explainer draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "الرقم اللي بتشوفه هو الرقم الحقيقي في أي وقت، مش الرقم اللي كان صح الأسبوع اللي فات.",
+  "new": "الرقم اللي بتشوفه هو الرقم الحقيقي في أي وقت، مش الرقم اللي كان صح الأسبوع اللي فات. ولو رقم المخزون عندك مش مظبوط من الأساس، اقرا [أسباب إن المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix).",
+  "reason": "link: store-inventory-not-accurate post"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "وده الفرق بين فريق بيسأل العميل «رقم الأوردر كام؟» وفريق عارف كل حاجة قبل ما يرد.",
+  "new": "وده الفرق بين فريق بيسأل العميل «رقم الأوردر كام؟» وفريق عارف كل حاجة قبل ما يرد. وعشان تعرف البوت يقدر يعمل إيه بالظبط، شوف [بوت حالة الطلب وحدوده](/ar/blog/whatsapp-order-status-bot-what-it-does-and-its-limits).",
+  "reason": "link: WhatsApp order-status bot draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "والقواعد اللي ما اتحددتش بتتحول لحلول مرتجلة من الفريق، وده بيرجعك للتلخبط تاني.",
+  "new": "والقواعد اللي ما اتحددتش بتتحول لحلول مرتجلة من الفريق، وده بيرجعك للتلخبط تاني. وللمرتجعات والشحن بالتفصيل، اقرا عن [تتبع الشحنات والمرتجعات](/ar/blog/order-tracking-and-returns-management-for-online-stores).",
+  "reason": "link: order tracking and returns draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "النظام المخصص بيتبني حوالين طريقتك بدل ما تتكيف إنت معاه.",
+  "new": "النظام المخصص بيتبني حوالين طريقتك بدل ما تتكيف إنت معاه. ولو عندك فرع ومتجر أونلاين، شوف [ربط مخزون الفرع بالمتجر الأونلاين](/ar/blog/unify-online-and-branch-sales).",
+  "reason": "link: unify online and branch sales draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "If all three happen by hand, each step can be forgotten, repeated, or recorded wrongly.",
+  "new": "If all three happen by hand, each step can be forgotten, repeated, or recorded wrongly. If your orders are still scattered between WhatsApp and the website, start with [organizing WhatsApp orders](/blog/organize-whatsapp-website-sheet-orders).",
+  "reason": "link: live post"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "No copy and paste, and nobody has to remember.",
+  "new": "No copy and paste, and nobody has to remember. To see how systems talk to each other in the first place, read [what an API is](/blog/what-is-api-and-system-integration-simple-explanation).",
+  "reason": "link: API explainer draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "the number you see is the real number at any time, not the one that was right last week.",
+  "new": "the number you see is the real number at any time, not the one that was right last week. If your stock number is wrong to begin with, read [why inventory is inaccurate](/blog/store-inventory-not-accurate-causes-and-fix).",
+  "reason": "link: store-inventory-not-accurate post"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "That is the difference between a team asking the customer \"what is your order number?\" and a team that already knows everything before replying.",
+  "new": "That is the difference between a team asking the customer \"what is your order number?\" and a team that already knows everything before replying. For what a bot can and cannot do, see [the order-status bot and its limits](/blog/whatsapp-order-status-bot-what-it-does-and-its-limits).",
+  "reason": "link: WhatsApp bot draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "Rules that were not defined turn into improvised fixes by the team, and that takes you back to the mess.",
+  "new": "Rules that were not defined turn into improvised fixes by the team, and that takes you back to the mess. For returns and shipping in detail, read about [shipment tracking and returns](/blog/order-tracking-and-returns-management-for-online-stores).",
+  "reason": "link: order tracking draft"
+ },
+ {
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "a custom system is built around how you work instead of you adapting to it.",
+  "new": "a custom system is built around how you work instead of you adapting to it. If you have a branch and an online store, see [unifying branch and online stock](/blog/unify-online-and-branch-sales).",
+  "reason": "link: unify sales draft"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر تقدر تشوف فيه الفكرة.",
+  "new": "وبنبدأ من القرارات اللي بتاخدها كل يوم، ونبني الشاشة حواليها.",
+  "reason": "rule: remove ready-demo claim (also unrelated to dashboards)"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea.",
+  "new": "We start from the decisions you make every day and build the screen around them.",
+  "reason": "rule: remove ready-demo claim"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال قبل ما أقرر؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر، تقدر تشوف الفكرة فيه.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "### Can I see an example before deciding?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status, and you can see the idea in it.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "مش لازم تكون كلها في شاشة واحدة من أول يوم. ابدأ باثنين أو ثلاثة وزود بالتدريج.",
+  "new": "مش لازم تكون كلها في شاشة واحدة من أول يوم. ابدأ بتلات أرقام بس، وزوّد بالتدريج لما تتعود. ولو رقم المخزون نفسه مش موثوق، اقرا [ليه رقم المخزون مش مظبوط](/ar/blog/store-inventory-not-accurate-causes-and-fix) قبل ما تحطه على الشاشة.",
+  "reason": "logic: unify the 2-3 vs 4-5 count; link: store-inventory-not-accurate post"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "المقياس إنك تكون بتقرأهم كلهم فعلًا وكل واحد بيساعدك في قرار. ابدأ باثنين أو ثلاثة.",
+  "new": "المقياس إنك تكون بتقراهم كلهم فعلًا وكل واحد بيساعدك في قرار. ابدأ بتلات أرقام بس، وزوّد بالتدريج لما تتعود.",
+  "reason": "logic: unify count with the rest of the article"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "1. **اختار أربع أو خمس أرقام** بس من اللي ذكرناهم.",
+  "new": "1. **اختار تلات أرقام** بس من اللي ذكرناهم، وزوّد بالتدريج.",
+  "reason": "logic: unify count"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "They do not all need to be on one screen from day one. Start with two or three and add gradually.",
+  "new": "They do not all need to be on one screen from day one. Start with just three numbers and add gradually as you get used to them. If the stock number itself is not reliable, read [why stock numbers are wrong](/blog/store-inventory-not-accurate-causes-and-fix) before putting it on the screen.",
+  "reason": "logic: unify count; link"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "The measure is that you actually read them and each helps with a decision. Start with two or three.",
+  "new": "The measure is that you actually read them and each helps with a decision. Start with just three and add gradually.",
+  "reason": "logic: unify count"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "1. **Choose four or five numbers** only from the ones we mentioned.",
+  "new": "1. **Choose three numbers** only from the ones we mentioned, and add gradually.",
+  "reason": "logic: unify count"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "- النهاردة اتسجل فيها 38 أوردر بس بدل 50.",
+  "new": "- النهاردة اتسجل 38 أوردر بس بدل 50.",
+  "reason": "language: stray فيها"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "- **المصروفات الثابتة:** بتتراجع شهريًا.",
+  "new": "- **المصروفات الثابتة:** تكفي مراجعتها مرة في الشهر، ومعاها [حساب صافي الربح الحقيقي](/ar/blog/link-expenses-and-accounting-to-sales).",
+  "reason": "language: ambiguous 'بتتراجع'; link: expenses/accounting draft"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "- **Fixed expenses:** reviewed monthly.",
+  "new": "- **Fixed expenses:** reviewing them once a month is enough, together with [calculating real profit](/blog/link-expenses-and-accounting-to-sales).",
+  "reason": "link: expenses/accounting draft"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "رقم من أمس بيخليك",
+  "new": "رقم من إمبارح بيخليك",
+  "reason": "language: MSA أمس in Egyptian text"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "القاعدة: لو الرقم مش هيغير تصرفك النهارده، سيبه للمراجعة الأسبوعية.",
+  "new": "**القاعدة: لو الرقم مش هيغير تصرفك النهاردة، سيبه للمراجعة الأسبوعية.**",
+  "reason": "language: unify النهاردة; GEO: bold the quotable rule"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "مليانة رسوم وأرقام كتير مما يخليهم مش عارفين",
+  "new": "مليانة رسوم وأرقام كتير لدرجة إنهم مش عارفين",
+  "reason": "language: MSA مما"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "حدد مين يتحرك ومتى.",
+  "new": "حدد مين يتحرك وإمتى.",
+  "reason": "language: MSA متى"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "**حدد مين بيدخل كل رقم ومتى.**",
+  "new": "**حدد مين بيدخل كل رقم وإمتى.**",
+  "reason": "language: MSA متى"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "**اسأل نفسك كام قرار اتاخد هذا الشهر بسبب لوحة الأرقام.**\n\n- **عدد القرارات اللي اتاخدت بناءً على رقم.**\n- **الوقت اللي كان بيضيع في جمع الأرقام يدويًا.**\n- **عدد المرات اللي اكتشفت فيها مشكلة بدري بسبب اللوحة.**\n- **ثقة الفريق في الأرقام:** هل بيسألوا «الرقم ده صح؟» ولا بيعتمدوا عليه؟\n\nلو اللوحة بتتفتح وبتتقفل من غير قرارات، قلل الأرقام اللي فيها لحد ما كل رقم يكون ليه سبب.",
+  "new": "**اسأل نفسك كام قرار اتاخد الشهر ده بسبب الداشبورد.** لو اللوحة بتتفتح وبتتقفل من غير قرارات، قلل الأرقام اللي فيها لحد ما كل رقم يكون ليه سبب. ولطريقة أوسع لقياس أي نظام جديد، شوف [مؤشرات نجاح السيستم](/ar/blog/how-to-know-your-new-system-succeeded).",
+  "reason": "overlap: shorten and point to how-to-know-your-new-system-succeeded"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "**Ask yourself how many decisions were made this month because of the numbers board.**\n\n- **The number of decisions made based on a number.**\n- **The time that used to be wasted gathering numbers by hand.**\n- **How many times you discovered a problem early because of the board.**\n- **The team's trust in the numbers:** do they ask \"is this number right?\" or do they rely on it?\n\nIf the board is opened and closed with no decisions, reduce the numbers in it until each number has a reason.",
+  "new": "**Ask yourself how many decisions were made this month because of the dashboard.** If it is opened and closed with no decisions, reduce the numbers in it until each number has a reason. For a fuller way to measure any new system, see [system success indicators](/blog/how-to-know-your-new-system-succeeded).",
+  "reason": "overlap: shorten and link"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body_ar",
+  "old": "ولذلك اللوحة من الأحسن تيجي بعد ما ترتب بياناتك مش قبلها.",
+  "new": "ولذلك اللوحة من الأحسن تيجي بعد ما ترتب بياناتك مش قبلها، وده اللي بيخلي [داشبورد جوه نظام الإدارة](/ar/services/custom-software-development) أدق من لوحة بتتغذى باليد.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "body",
+  "old": "That is why the board is best built after you organize your data, not before it.",
+  "new": "That is why the board is best built after you organize your data, not before it, and why [a dashboard inside your management system](/services/custom-software-development) is more accurate than one fed by hand.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "excerpt",
+  "old": "A good numbers board is not the one with the most charts",
+  "new": "A good dashboard is not the one with the most charts",
+  "reason": "language: literal translation"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "title_ar",
+  "old": "الداشبورد: الأرقام اللي تشوفها كل يوم",
+  "new": "داشبورد المبيعات: 6 أرقام تشوفها كل يوم في شغلك",
+  "reason": "SEO: target 'داشبورد مبيعات'"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "meta_title_ar",
+  "old": "الداشبورد: الأرقام اللي تشوفها كل يوم",
+  "new": "داشبورد المبيعات: الأرقام اللي تشوفها يوميًا",
+  "reason": "SEO: review metaTitle"
+ },
+ {
+  "slug": "daily-dashboard-numbers-business-owner-should-see",
+  "field": "meta_description_ar",
+  "old": "إيه الأرقام اللي لازم تشوفها كل يوم في شغلك؟ دليل بسيط لخطوات اختيار أرقام الداشبورد ومثال بالأرقام وأخطاء شائعة.",
+  "new": "إيه الأرقام اللي تحطها في داشبورد المبيعات وتشوفها كل يوم؟ 6 أرقام عملية، وإزاي تقرا كل رقم وتاخد منه قرار، وأخطاء شائعة.",
+  "reason": "SEO: review metaDesc"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "## إزاي تتعامل مع الصيغ والتواريخ والأرقام المتلخبطة؟\n\n**أكتر مشكلة بتظهر وقت النقل هي نفس المعلومة بأشكال مختلفة.** راجع النقاط دي في كل شيت:\n\n- **التواريخ:** صيغة واحدة للكل (يوم/شهر/سنة مثلًا).\n- **أرقام التليفون:** نفس الشكل، من غير مسافات أو رموز زيادة.\n- **المبالغ:** من غير نصوص جوه الخانة زي «حوالي» أو «تقريبًا».\n- **الأسماء:** من غير مسافات زيادة أو اختلاف في كتابة الاسم.\n- **الحالات:** قايمة محددة بدل كتابة حرة.\n\nتوحيد الحاجات دي في الشيت الأول بيوفر ساعات كتيرة وقت الاستيراد، لأن النظام بيقبل الشكل المنظم بس.\n\n## إزاي تحافظ على النسخ القديمة بأمان؟\n\n**النسخة القديمة هي شبكة الأمان بتاعتك.** احتفظ بالشيتات الأصلية كما هي من غير تعديل، وفي مكان معروف للفريق. واكتب عليها تاريخ يوم الانتقال، وإنها للقراءة فقط. ولو احتجت ترجع لحاجة بعد شهور، هتلاقيها زي ما كانت.\n\n",
+  "new": "",
+  "reason": "structure: move the formats and old-copies sections to where they belong (re-inserted by the next two patches)"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "## مثال توضيحي\n\n",
+  "new": "## إزاي تتعامل مع الصيغ والتواريخ والأرقام المتلخبطة؟\n\n**أكتر مشكلة بتظهر وقت النقل هي نفس المعلومة بأشكال مختلفة.** راجع النقاط دي في كل شيت:\n\n- **التواريخ:** صيغة واحدة للكل (يوم/شهر/سنة مثلًا).\n- **أرقام التليفون:** نفس الشكل، من غير مسافات أو رموز زيادة.\n- **المبالغ:** من غير نصوص جوه الخانة زي «حوالي» أو «تقريبًا».\n- **الأسماء:** من غير مسافات زيادة أو اختلاف في كتابة الاسم.\n- **الحالات:** قايمة محددة بدل كتابة حرة.\n\nتوحيد الحاجات دي في الشيت الأول بيوفر ساعات كتيرة وقت الاستيراد، لأن النظام بيقبل الشكل المنظم بس.\n\n## مثال توضيحي\n\n",
+  "reason": "structure: formats/dates section is part of cleaning, right after 'إزاي تبدأ؟'"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "## إيه اللي لازم يتنقل وإيه اللي يفضل أرشيف؟",
+  "new": "## إزاي تحافظ على النسخ القديمة بأمان؟\n\n**النسخة القديمة هي شبكة الأمان بتاعتك.** احتفظ بالشيتات الأصلية كما هي من غير تعديل، وفي مكان معروف للفريق. واكتب عليها تاريخ يوم الانتقال، وإنها للقراءة فقط. ولو احتجت ترجع لحاجة بعد شهور، هتلاقيها زي ما كانت.\n\n## إيه اللي لازم يتنقل وإيه اللي يفضل أرشيف؟",
+  "reason": "structure: old-copies section right after the migration steps"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "## How do you handle messy formats, dates, and numbers?\n\n**The most common problem at migration time is the same information in different forms.** Check these points in each sheet:\n\n- **Dates:** one format for all (day/month/year for example).\n- **Phone numbers:** the same form, without extra spaces or symbols.\n- **Amounts:** without text inside the cell such as \"about\" or \"approximately\".\n- **Names:** without extra spaces or differences in how the name is written.\n- **Statuses:** a defined list instead of free writing.\n\nUnifying these in the original sheet saves many hours at import time, because the system accepts only the organized form.\n\n## How do you keep the old copies safe?\n\n**The old copy is your safety net.** Keep the original sheets as they are, with no edits, in a place known to the team. Write the switch date on them and mark them read-only. And if you need to go back to something months later, you will find it as it was.\n\n",
+  "new": "",
+  "reason": "structure: move sections (re-inserted by the next two patches)"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "## Illustrative example\n\n",
+  "new": "## How do you handle messy formats, dates, and numbers?\n\n**The most common problem at migration time is the same information in different forms.** Check these points in each sheet:\n\n- **Dates:** one format for all (day/month/year for example).\n- **Phone numbers:** the same form, without extra spaces or symbols.\n- **Amounts:** without text inside the cell such as \"about\" or \"approximately\".\n- **Names:** without extra spaces or differences in how the name is written.\n- **Statuses:** a defined list instead of free writing.\n\nUnifying these in the original sheet saves many hours at import time, because the system accepts only the organized form.\n\n## Illustrative example\n\n",
+  "reason": "structure: formats section after 'How do you start?'"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "## What gets migrated and what stays as an archive?",
+  "new": "## How do you keep the old copies safe?\n\n**The old copy is your safety net.** Keep the original sheets as they are, with no edits, in a place known to the team. Write the switch date on them and mark them read-only. And if you need to go back to something months later, you will find it as it was.\n\n## What gets migrated and what stays as an archive?",
+  "reason": "structure: old copies after the migration steps"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "**النظام الجديد ما بينفعش لو الفريق مش بيستخدمه.**\n\n- **ابدأ بالأساسيات:** اللي كل شخص بيعمله يوميًا فقط.\n- **خلي كل واحد يجرب على بيانات حقيقية** من شغله هو.\n- **سيب وقت للأسئلة** في أول أسبوع، ومتتوقعش إن كله هيمشي من أول يوم.\n- **اكتب إجابات الأسئلة المتكررة** في مكان يرجعوا له.",
+  "new": "**النقل مش هيفيد لو الفريق رجع للشيتات.** ابدأ بالأساسيات اللي كل شخص بيعملها يوميًا، وخلي كل واحد يجرب على بيانات من شغله هو. وللتفاصيل، اقرا [إزاي تدرّب فريقك بعد النقل](/ar/blog/how-to-train-your-team-on-a-new-system).",
+  "reason": "overlap: shorten training section and link to the training article"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "**A new system is useless if the team does not use it.**\n\n- **Start with the basics:** only what each person does daily.\n- **Let each person try with real data** from their own work.\n- **Leave time for questions** in the first week, and do not expect everything to run from day one.\n- **Write down the answers to repeated questions** in a place they can return to.",
+  "new": "**The migration will not help if the team goes back to the sheets.** Start with the basics each person does daily, and let each one try with data from their own work. For the details, read about [training after migration](/blog/how-to-train-your-team-on-a-new-system).",
+  "reason": "overlap: shorten and link"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "بتجي من نفس الأخطاء",
+  "new": "بتيجي من نفس الأخطاء",
+  "reason": "language"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "وكل ما نظفت أكتر قبل النقل، اتعبت أقل بعده.",
+  "new": "وكل ما نضّفت أكتر قبل النقل، هتتعب أقل بعده.",
+  "reason": "language: tense"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "المفروض النقل يترتب بشكل لا يعطل الشغل",
+  "new": "المفروض النقل يترتب من غير ما يعطل الشغل",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "ولو مراجعة الصف المكرر بتأخذ دقيقتين",
+  "new": "ولو مراجعة الصف المكرر بتاخد دقيقتين",
+  "reason": "language"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "## The move steps themselves",
+  "new": "## Migration steps",
+  "reason": "language: literal translation"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "سنين من الشغل متسجلة على شيتات، وأي خطأ في النقل ممكن يخلي النظام الجديد يبدأ بأرقام غلط.",
+  "new": "سنين من الشغل متسجلة على شيتات، وأي خطأ في النقل ممكن يخلي النظام الجديد يبدأ بأرقام غلط. ولو لسه مش متأكد إن وقت النقل جه، شوف [علامات إن الإكسل مابقاش مكفّي](/ar/blog/7-signs-your-store-outgrew-spreadsheets).",
+  "reason": "link: intro -> 7-signs draft"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "and any mistake in the move could make the new system start with wrong numbers.",
+  "new": "and any mistake in the move could make the new system start with wrong numbers. If you are not sure it is time yet, see the [signs you outgrew Excel](/blog/7-signs-your-store-outgrew-spreadsheets).",
+  "reason": "link: 7-signs draft"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body_ar",
+  "old": "وتفاصيل نقل بياناتك بتتحدد معاك قبل أي خطوة.",
+  "new": "وتفاصيل نقل بياناتك بتتحدد معاك قبل أي خطوة، سواء في [نظام إدارة بيستقبل بياناتك القديمة](/ar/services/custom-software-development) أو في خطة النقل نفسها.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "body",
+  "old": "The details of moving your data are defined with you before any step.",
+  "new": "The details of moving your data are defined with you before any step, both for [a management system that takes your old data](/services/custom-software-development) and for the migration plan itself.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "title_ar",
+  "old": "نقل بياناتك من الشيتات للنظام الجديد",
+  "new": "نقل بياناتك من الإكسل والشيتات لنظام جديد من غير ضياع",
+  "reason": "SEO: add إكسل ('بديل اكسل' AC strong)"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "meta_title_ar",
+  "old": "نقل بياناتك من الشيتات للنظام الجديد",
+  "new": "نقل البيانات من الإكسل لنظام جديد",
+  "reason": "SEO: review metaTitle"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "meta_description_ar",
+  "old": "إزاي تنقل بياناتك من الشيتات للنظام الجديد من غير ضياع أو تكرار؟ خطوات عملية، مثال بالأرقام، وأخطاء شائعة قبل ما تنقل أي حاجة.",
+  "new": "إزاي تنقل بياناتك من الإكسل والشيتات لنظام جديد من غير ضياع أو تكرار؟ جرد، تنظيف، تجربة صغيرة، وقايمة فحص قبل يوم الانتقال.",
+  "reason": "SEO: review metaDesc"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "title",
+  "old": "Moving Your Data from Spreadsheets to a New System",
+  "new": "How to Migrate Data from Excel to a New Business System",
+  "reason": "SEO: review EN title"
+ },
+ {
+  "slug": "move-data-from-spreadsheets-to-new-system",
+  "field": "meta_title",
+  "old": "Moving Spreadsheet Data to a New System",
+  "new": "Migrating from Excel to a New System",
+  "reason": "SEO: review EN metaTitle (36)"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "وعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الطلب، وتقدر تشوف فيه الفكرة.",
+  "new": "احكِ لنا عن متجرك وأكثر الأسئلة تكرارًا عندك، ونشرح لك الفكرة على وضعك، وتقدر تشوف كيف نشتغل في [ربط الواتساب بنظام الطلبات](/ar/services/custom-software-development).",
+  "reason": "rule: remove ready-demo claim; link: service page"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body",
+  "old": "We have a ready demo of a store, inventory and a WhatsApp bot for order status where you can see the idea.",
+  "new": "Tell us about your store and your most repeated questions, and we will walk you through the idea using your own case. You can also see how we work on [connecting WhatsApp to your orders](/services/custom-software-development).",
+  "reason": "rule: remove ready-demo claim; link"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "### أقدر أشوف مثال؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الطلب.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body",
+  "old": "### Can I see an example?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "ارجع دايمًا لصفحات واتساب الرسمية للأعمال قبل ما تخطط لأي حملة أو بوت.",
+  "new": "ارجع دايمًا لصفحات واتساب الرسمية للأعمال قبل ما تخطط لأي حملة أو بوت.\n\nلكن فيه قاعدتين ثابتة تبني عليها: البوت المربوط بنظامك يشتغل من خلال WhatsApp Business Platform (الـAPI) مو تطبيق واتساب بزنس العادي، ولما العميل يراسلك تنفتح نافذة 24 ساعة ترد فيها بحرية، وبعدها ما تقدر تراسله إلا برسائل قوالب معتمدة. وتفاصيل الأسعار والنوافذ في [صفحة واتساب الرسمية للأسعار والنوافذ](https://developers.facebook.com/docs/whatsapp/pricing)، ولشرح أوسع للحدود شوف [قواعد واتساب بزنس وحدود البوت بالتفصيل](/ar/blog/whatsapp-order-status-bot-what-it-does-and-its-limits).",
+  "reason": "fact: the two stable official rules (Platform/API + 24-hour window); external source + internal link"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body",
+  "old": "Always go back to WhatsApp's official business pages before planning any campaign or bot.",
+  "new": "Always go back to WhatsApp's official business pages before planning any campaign or bot.\n\nTwo rules are stable enough to build on: a bot linked to your system runs through the WhatsApp Business Platform (the API), not the regular WhatsApp Business app, and when a customer messages you a 24-hour window opens in which you can reply freely; after it you can only send approved template messages. Prices and windows are on the [WhatsApp official pricing page](https://developers.facebook.com/docs/whatsapp/pricing).",
+  "reason": "fact: Platform/API + 24-hour window"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "## وين المصدر الرسمي للقواعد؟",
+  "new": "## لو متجرك على سلة أو زد\n\n**حالة الطلب أصلًا موجودة في لوحة متجرك، والبوت يحتاج يقراها من المنصة عن طريق الربط الرسمي.** سلة وزد يوفرون للمطورين واجهات برمجة (API) موثقة وإشعارات فورية (Webhooks) لما يصير طلب جديد أو تتغير حالته، فالبوت يقدر يرد على «وين طلبي؟» بالحالة الصحيحة بدل ما الموظف يفتح اللوحة ويدور. وقبل ما تبني شي، شوف متجر تطبيقات منصتك: ممكن تلقى حل جاهز يكفي سؤال واحد. وتفاصيل كل واجهة وحدودها ترجع لتوثيق المنصة نفسها: [توثيق سلة للمطورين](https://docs.salla.dev) و[توثيق زد للمطورين](https://docs.zid.sa).\n\n## وين المصدر الرسمي للقواعد؟",
+  "reason": "angle (decision 12): Salla/Zid section; official APIs + webhooks are documented (docs.salla.dev, docs.zid.sa/webhooks); no integration claim by Etqan"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "لكنه أداة مساعدة وليس بديلًا عن الموظف.",
+  "new": "لكنه أداة مساعدة ومو بديل عن الموظف.",
+  "reason": "dialect: MSA وليس"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "ابدأ بسؤال واحد متكرر، وسهّل على العميل يوصل لموظف، وراجع الردود باستمرار.",
+  "new": "ابدأ بسؤال واحد متكرر، وسهّل على العميل يوصل لموظف، وراجع الردود باستمرار. ولو متجرك يخدم عملاء في أكثر من دولة خليجية، شوف [متطلبات السوق الخليجي](/ar/blog/build-app-for-gulf-market-saudi-uae-kuwait).",
+  "reason": "link: conclusion -> live Gulf market post"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "في هالمقال نشرح إيش يسوي بوت الواتساب للمتجر فعلًا، وإيش حدوده،",
+  "new": "في هالمقال نشرح وش يسوي بوت الواتساب للمتجر فعلًا، ووش حدوده،",
+  "reason": "dialect: unify on وش"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "body_ar",
+  "old": "## إيش يسوي البوت فعلًا؟",
+  "new": "## وش يسوي البوت فعلًا؟",
+  "reason": "dialect: unify on وش"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "excerpt_ar",
+  "old": "إيش يسوي بوت الواتساب فعلًا للمتجر، وإيش حدوده،",
+  "new": "وش يسوي بوت الواتساب فعلًا للمتجر، ووش حدوده،",
+  "reason": "dialect: unify on وش"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "title_ar",
+  "old": "أتمتة طلبات الواتساب للمتجر: إيش يسوي البوت وإيش حدوده",
+  "new": "بوت واتساب لمتجرك على سلة أو زد: وش يسوي مع «وين طلبي؟» ووش حدوده",
+  "reason": "SEO/angle: Salla/Zid + 'وين طلبي'; dialect وش"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "meta_title_ar",
+  "old": "أتمتة طلبات الواتساب للمتجر: إيش يسوي البوت وحدوده",
+  "new": "بوت واتساب للمتجر: وش يسوي ووش حدوده",
+  "reason": "SEO/dialect: review metaTitle"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "meta_description_ar",
+  "old": "إيش يسوي بوت الواتساب للمتجر وإيش حدوده؟ شرح مبسط مع مثال بالأرقام وخطوات تطبيق وأخطاء شائعة تجنبها قبل ما تبدأ.",
+  "new": "وش يسوي بوت الواتساب لمتجرك على سلة أو زد؟ يرد على «وين طلبي؟» من نظامك، ويحوّل الباقي لموظف. شرح مبسط للحدود والقواعد الرسمية.",
+  "reason": "SEO: review metaDesc"
+ },
+ {
+  "slug": "ksa-whatsapp-order-automation-for-store-what-bot-does-and-limits",
+  "field": "meta_title",
+  "old": "WhatsApp Order Automation for a Store: What the Bot Does and Its Limits",
+  "new": "Salla and Zid WhatsApp Order Bot: What It Does",
+  "reason": "meta: EN metaTitle was 71 chars (+8 suffix); now 46"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "وعندنا Demo جاهز لـ mini CRM مع AI Copilot تقدر تشوف فيه فكرة تنظيم العملاء والمتابعة.",
+  "new": "وبنبدأ من يوم فني واحد عندك: نرسم الزيارات والمسافات، ونبني الجدولة حواليه، سواء في [CRM فيه جدولة الزيارات](/ar/services/custom-software-development) أو في نظام أكبر.",
+  "reason": "rule: remove ready-demo claim; link: service page (crm-system-development is 404)"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body",
+  "old": "We have a ready demo of a mini CRM with an AI Copilot where you can see the idea of organizing customers and follow-up.",
+  "new": "We start from one technician's day with you: we map the visits and distances and build the scheduling around it, whether in [a CRM with visit scheduling](/services/custom-software-development) or a larger system.",
+  "reason": "rule: remove ready-demo claim; link"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال؟\n\nعندنا Demo جاهز لـ mini CRM مع AI Copilot.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body",
+  "old": "### Can I see an example?\n\nWe have a ready demo of a mini CRM with an AI Copilot.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "ولو الشركة بتستخدم واتساب في التواصل، ممكن الرسايل دي تتبعت منه.",
+  "new": "ولو بتستخدم واتساب، خلي بالك إن التذكير اللي بيتبعت أوتوماتيك من السيستم بيحتاج WhatsApp Business Platform، ولو العميل ما بعتلكش في آخر 24 ساعة، الرسالة لازم تكون قالب متوافق عليه من واتساب.",
+  "reason": "fact: a reminder a day before is usually outside the 24-hour window (developers.facebook.com/docs/whatsapp/pricing)"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body",
+  "old": "If the company uses WhatsApp for communication, these messages can be sent from there.",
+  "new": "If you use WhatsApp, note that a reminder sent automatically from the system needs the WhatsApp Business Platform, and if the customer has not messaged you in the last 24 hours, the message must be a template approved by WhatsApp.",
+  "reason": "fact: 24-hour window"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "زيارتان متلاصقتان في مناطق بعيدة",
+  "new": "زيارتين ورا بعض في مناطق بعيدة",
+  "reason": "dialect"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "وما فيه مرجع موحد",
+  "new": "ومفيش مرجع موحد",
+  "reason": "dialect: Gulf ما فيه"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "والتغيير ما يصل للفني",
+  "new": "والتغيير ما بيوصلش للفني",
+  "reason": "dialect: MSA"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "لزيارة ثانية.",
+  "new": "لزيارة تانية.",
+  "reason": "dialect"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "في زيارة لم تتم.",
+  "new": "في زيارة ما اتعملتش.",
+  "reason": "dialect: MSA"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "**أرسل تأكيدًا للعميل لما تحجز، وتذكيرًا قبل الموعد بيوم،",
+  "new": "**ابعت للعميل تأكيد لما تحجز، وتذكير قبل الموعد بيوم،",
+  "reason": "dialect: MSA"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "- **أكثر من جدول:**",
+  "new": "- **أكتر من جدول:**",
+  "reason": "dialect"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "لا تحجز زيارتين متلاصقتين.",
+  "new": "ما تحجزش زيارتين ورا بعض.",
+  "reason": "dialect: MSA"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "**قيس ثلاثة أرقام من شغلك:",
+  "new": "**قيس تلات أرقام من شغلك:",
+  "reason": "dialect"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "بتواجه مشكلة متكررة: موعدان في نفس الوقت لنفس الفني، أو زيارة اتنسيت، أو عميل مستني وما حد جه له.",
+  "new": "بتواجه مشكلة متكررة: موعدين في نفس الوقت لنفس الفني، أو زيارة اتنسيت، أو عميل مستني ومحدش جه له.\n\n**باختصار:** زيارات الفنيين بتتضارب لما مفيش جدول واحد مشترك. الحل: جدول واحد، مدة تقديرية لكل نوع زيارة، وقت تنقل بين كل زيارتين، تأكيد مع العميل قبلها بيوم، وتسجيل نتيجة كل زيارة.",
+  "reason": "dialect (موعدين، محدش); GEO: direct answer in the first 50 words"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "وإزاي نظام مخصص بيساعد في الموضوع.",
+  "new": "وإزاي نظام مخصص بيساعد في الموضوع. ولو لسه بتفكر في نظام لمتابعة العملاء نفسهم، شوف [CRM لشركة خدمات صغيرة](/ar/blog/crm-for-small-service-company).",
+  "reason": "link: intro -> CRM for small service company draft"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body_ar",
+  "old": "الأسباب دي بتعلمك تحسّن الشغل.",
+  "new": "الأسباب دي بتعلمك تحسّن الشغل. ولو الزيارة جاية بعد عرض سعر، شوف إزاي تربط [من عرض السعر للزيارة](/ar/blog/quotations-sales-follow-up-in-one-system).",
+  "reason": "link: cancellations section -> quotations draft"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body",
+  "old": "and how a custom system helps.",
+  "new": "and how a custom system helps. If you are still thinking about a system for following up customers themselves, see [CRM for a small service company](/blog/crm-for-small-service-company).",
+  "reason": "link: CRM draft"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "body",
+  "old": "These reasons teach you how to improve the work.",
+  "new": "These reasons teach you how to improve the work. If the visit comes after a quotation, see how to link [from quotation to visit](/blog/quotations-sales-follow-up-in-one-system).",
+  "reason": "link: quotations draft"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "title_ar",
+  "old": "جدولة الزيارات والمواعيد لشركة خدمات",
+  "new": "جدولة زيارات الفنيين والمواعيد في شركة الخدمات من غير تضارب",
+  "reason": "SEO: review title"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "meta_title_ar",
+  "old": "جدولة الزيارات والمواعيد لشركة خدمات",
+  "new": "جدولة زيارات الفنيين من غير تضارب",
+  "reason": "SEO: review metaTitle"
+ },
+ {
+  "slug": "scheduling-visits-and-appointments-for-service-company",
+  "field": "meta_title",
+  "old": "Scheduling Visits and Appointments for a Service Company",
+  "new": "Scheduling Technician Visits Without Clashes",
+  "reason": "meta: EN metaTitle 56 (+8 suffix = 64); now 44"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "### ممكن أشوف مثال؟\n\nعندنا Demo جاهز لمتجر ومخزون وبوت واتساب لحالة الأوردر.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ (example linked in the body instead)"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "### Can I see an example?\n\nWe have a ready demo of a store, inventory and a WhatsApp bot for order status.\n\n",
+  "new": "",
+  "reason": "rule: remove ready-demo FAQ"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "الربط المناسب يخلي النقل هذا يحصل تلقائيًا، فيرجع للموظف وقته لشغل أهم.",
+  "new": "الربط المناسب يخلي النقل ده يحصل لوحده، فيرجع للموظف وقته لشغل أهم. وتقدر تشوف [مثال عملي: ربط المتجر بالمخزون والواتساب](/ar/blog/connect-store-inventory-whatsapp-in-one-system) بالخطوات.",
+  "reason": "language: MSA هذا; link: worked example article"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "The right link makes this transfer happen automatically, giving the employee back time for more important work.",
+  "new": "The right link makes this transfer happen automatically, giving the employee back time for more important work. See [a worked example: store, stock and WhatsApp](/blog/connect-store-inventory-whatsapp-in-one-system) step by step.",
+  "reason": "link: worked example"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "معنى هذا إن نظام المخزون",
+  "new": "يعني نظام المخزون",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "## كيف تفكر في الربط قبل البناء؟",
+  "new": "## إزاي تفكر في الربط قبل ما تبني؟",
+  "reason": "language: MSA heading"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "1. **ما الأنظمة اللي بتستخدمها حاليًا؟**",
+  "new": "1. **إيه الأنظمة اللي بتستخدمها دلوقتي؟**",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "فهذا يحدد الممكن.",
+  "new": "وده اللي بيحدد الممكن.",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "### هل أحتاج أن أفهم التقنية بالتفصيل؟\n\nلا. يكفي تفهم الفكرة وتعرف ماذا تريد أن يحصل تلقائيًا،",
+  "new": "### لازم أفهم التقنية بالتفصيل؟\n\nلأ. كفاية تفهم الفكرة وتعرف عايز إيه يحصل لوحده،",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "### ما الفرق بين الربط والنقل اليدوي؟",
+  "new": "### إيه الفرق بين الربط والنقل اليدوي؟",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "ربط واحد شغال أحسن من خمسة ربط ناقصين.",
+  "new": "ربط واحد شغال أحسن من خمس ربطات نص مخلصة.",
+  "reason": "language: awkward"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "**الاعتماد على ما لا تعرفه عن النظام الخارجي:**",
+  "new": "**الاعتماد على افتراضات عن النظام الخارجي:**",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "النظام المربوط يمكن يحتاج تحديث",
+  "new": "النظام المربوط ممكن يحتاج تحديث",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "ثم اربط واحدًا مهمًا أولًا.",
+  "new": "وبعدين اربط حاجة واحدة مهمة الأول.",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "الربط اللحظي أغلى في البناء وأصعب في المتابعة.",
+  "new": "| | لحظي | على فترات |\n|---|---|---|\n| بينقل إمتى | أول ما يحصل الحدث | كل ساعة أو كل يوم |\n| يناسب | المخزون بين المتجر والمخزن | التقارير والإجماليات |\n| الصعوبة | أصعب في البناء والمتابعة | أبسط |\n\nالربط اللحظي غالبًا أصعب في البناء والمتابعة.",
+  "reason": "fact: soften absolute claim; GEO: comparison table from the article's own content"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "Real-time integration costs more to build and is harder to maintain.",
+  "new": "| | Real-time | Periodic |\n|---|---|---|\n| When it moves | As soon as the event happens | Every hour or every day |\n| Suits | Stock between store and warehouse | Reports and totals |\n| Difficulty | Harder to build and maintain | Simpler |\n\nReal-time integration is usually harder to build and maintain.",
+  "reason": "fact: soften absolute claim; GEO table"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "- **Webhook:** إشعار بيوصل نظامك أول ما يحصل حدث، زي «جالك أوردر جديد».",
+  "new": "- **Webhook:** إشعار بيوصل نظامك أول ما يحصل حدث، زي «جالك أوردر جديد»، وده نفس نوع الإشعار اللي منصات متاجر زي سلة وزد بتبعته لما ييجي أوردر جديد.",
+  "reason": "fact: real example; Salla and Zid document webhooks (docs.salla.dev, docs.zid.sa/webhooks)"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "- **Webhook:** a notice that reaches your system the moment an event happens, like \"a new order arrived\".",
+  "new": "- **Webhook:** a notice that reaches your system the moment an event happens, like \"a new order arrived\". Store platforms such as Salla and Zid send this kind of notice when a new order comes in.",
+  "reason": "fact: real webhook example"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "وتفاصيل الربط المناسب لشغلك بتتحدد معاك بعد ما نفهم أنظمتك الحالية.",
+  "new": "وتفاصيل الربط المناسب لشغلك بتتحدد معاك بعد ما نفهم أنظمتك الحالية. تقدر تعرف أكتر عن [خدمة ربط الأنظمة ببعض](/ar/services/custom-software-development).",
+  "reason": "link: service page (system-integration is 404)"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "and the integration details suited to your work are defined with you after we understand your current systems.",
+  "new": "and the integration details suited to your work are defined with you after we understand your current systems. Read more about our [system integration service](/services/custom-software-development).",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body_ar",
+  "old": "وده كلام صريح مهم، لأن الشركة الأمينة ممكن تقولك «ما تحتاجش ده دلوقتي».",
+  "new": "وده كلام صريح مهم، لأن الشركة الأمينة ممكن تقولك «ما تحتاجش ده دلوقتي». ولو عايز تعرف تبدأ منين في الأتمتة عمومًا، اقرا [أتمتة الشغل: تبدأ منين](/ar/blog/automation-for-small-business-how-to-start).",
+  "reason": "link: automation draft"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "body",
+  "old": "because a trustworthy company may tell you \"you do not need this now\".",
+  "new": "because a trustworthy company may tell you \"you do not need this now\". For where to start with automation in general, read [where to start with automation](/blog/automation-for-small-business-how-to-start).",
+  "reason": "link: automation draft"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "meta_description",
+  "old": "What is an API and how does it let your systems talk to each other? A simple explanation for business owners, with an analogy, an example and common mistakes.",
+  "new": "What an API is and how it lets your systems talk to each other, explained simply for business owners with an everyday analogy and common mistakes.",
+  "reason": "meta: was 158 chars (> 155)"
+ },
+ {
+  "slug": "what-is-api-and-system-integration-simple-explanation",
+  "field": "title_ar",
+  "old": "الـ API وربط الأنظمة بلغة بسيطة",
+  "new": "يعني إيه API؟ شرح ربط الأنظمة ببعض لصاحب الشغل",
+  "reason": "SEO: put 'يعني إيه API' in the title"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "**ورقة المتطلبات الكويسة صفحة واحدة بخمس عناوين: المشكلة، والوضع الحالي، والمستخدمين، والمطلوب بالترتيب، وإزاي هتقيس النجاح.**",
+  "new": "**ورقة المتطلبات الكويسة صفحة واحدة بسبع عناوين، هي نفس البنود السبعة اللي فوق: المشكلة، الطريقة الحالية، المستخدمين، المهام اليدوية، الأنظمة اللي هتتربط، الأولويات، وإزاي هتقيس النجاح.**",
+  "reason": "logic: 5 headings contradicted the 7-item list"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "**A good requirements sheet is one page with five headings: the problem, the current situation, the users, what is needed in order, and how you will measure success.**",
+  "new": "**A good requirements sheet is one page with seven headings, the same seven items above: the problem, the current way of working, the users, the manual tasks, the systems to connect, the priorities, and how you will measure success.**",
+  "reason": "logic: 5 vs 7"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "وابعتها للشركة قبل المكالمة بيوم، عشان يكونوا قروها وجهزوا أسئلتهم.",
+  "new": "وابعتها للشركة قبل المكالمة بيوم، عشان يكونوا قروها وجهزوا أسئلتهم.\n\nقالب سريع تقدر تملاه (البيانات هنا تجريبية للتوضيح):\n\n1. **المشكلة:** بنبيع منتجات خلصت وما بنعرفش إلا لما العميل يطلبها.\n2. **الطريقة الحالية:** الأوردرات على الواتساب، والمخزون في شيت.\n3. **المستخدمين:** موظفين مبيعات، وموظف مخزن، وصاحب الشغل.\n4. **المهام اليدوية:** تنزيل الكميات من الشيت بعد كل أوردر.\n5. **الأنظمة اللي هتتربط:** المتجر والواتساب.\n6. **الأولويات:** ضروري: المخزون يتحدث لوحده. مهم: تقرير يومي. ينتظر: تطبيق موبايل.\n7. **إزاي هتقيس النجاح:** مفيش أوردر يتقبل على منتج خلص.",
+  "reason": "GEO: one-page requirements template (sample data) promised in the new metaDesc"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "And send it to the company the day before the call, so they have read it and prepared their questions.",
+  "new": "And send it to the company the day before the call, so they have read it and prepared their questions.\n\nA quick template you can fill in (the data here is sample data):\n\n1. **The problem:** we sell products that ran out and only find out when the customer orders them.\n2. **Current way of working:** orders on WhatsApp, stock in a spreadsheet.\n3. **Users:** sales staff, a warehouse employee, and the owner.\n4. **Manual tasks:** deducting quantities in the sheet after every order.\n5. **Systems to connect:** the store and WhatsApp.\n6. **Priorities:** must: stock updates by itself. Important: a daily report. Can wait: a mobile app.\n7. **How you will measure success:** no order is accepted for a product that ran out.",
+  "reason": "GEO: template"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "## أسئلة تسألها للشركة\n\n**اسأل أسئلة تكشف إزاي هتشتغلوا معًا، مش بس إيه الناتج.**\n\n- **إزاي هتفهموا شغلي قبل البدء؟**\n- **هل التسليم على مراحل؟** وإيه اللي هيتسلم أولًا؟\n- **إزاي هتتعاملوا مع تغيير المتطلبات؟**\n- **مين هيدرب فريقي على النظام؟**\n- **إيه بعد التسليم؟** متابعة ودعم.\n\n",
+  "new": "",
+  "reason": "overlap: duplicated in the live how-to-choose post (linked below)"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "## Questions to ask the company\n\n**Ask questions that reveal how you will work together, not just what the product is.**\n\n- **How will you understand my work before starting?**\n- **Is delivery in stages?** And what will be delivered first?\n- **How do you handle changing requirements?**\n- **Who will train my team on the system?**\n- **What happens after delivery?** Follow-up and support.\n\n",
+  "new": "",
+  "reason": "overlap: duplicated in how-to-choose"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "**قارن بين الشركات بمدى فهمها لمشكلتك، مش بالكلام العام.** هل أعادت صياغة مشكلتك صح؟ هل سألت أسئلة ذكية؟ هل اقترحت حاجة مختلفة عن اللي قلته، وشرحت ليه؟\n\nوسجل ملاحظاتك بعد كل مكالمة في نفس الجدول، عشان المقارنة تبقى عادلة. ومتتسرعش في القرار بعد أول مكالمة حلوة.",
+  "new": "**قارن بين الشركات بمدى فهمها لمشكلتك، مش بالكلام العام.** ولما تخلص المكالمات، اقرا [إزاي تقارن بين شركات البرمجة وتختار](/ar/blog/how-to-choose-a-software-development-company)، وفيه الأسئلة اللي تسألها للشركة وطريقة المقارنة بالتفصيل.",
+  "reason": "overlap: shorten and point to the live how-to-choose post"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "**Compare companies by how well they understood your problem, not by general talk.** Did they restate your problem correctly? Did they ask smart questions? Did they suggest something different from what you said, and explain why?\n\nAnd record your notes after each call in the same table, so the comparison is fair. And do not rush the decision after the first good call.",
+  "new": "**Compare companies by how well they understood your problem, not by general talk.** When the calls are done, read [how to compare and choose a software company](/blog/how-to-choose-a-software-development-company), which covers the questions to ask and how to compare in detail.",
+  "reason": "overlap: shorten and link"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "**التحضير الجيد بياخد من ساعتين لتلات ساعات موزعة على يومين تلاتة، مش جلسة واحدة طويلة.** اكتب المسودة الأولى، وسيبها يوم، وارجع لها بعين جديدة.",
+  "new": "**التحضير الكويس مش جلسة واحدة طويلة: اكتب المسودة، وسيبها يوم، وارجعلها بعين جديدة.**",
+  "reason": "fact: unsourced '2-3 hours' figure removed"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "**Good preparation takes two to three hours spread over two or three days, not one long session.** Write the first draft, leave it for a day, and come back with fresh eyes.",
+  "new": "**Good preparation is not one long session: write the draft, leave it for a day, and come back with fresh eyes.**",
+  "reason": "fact: unsourced figure removed"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "نص ساعة كتابة هتوفر عليك ساعات من المكالمات،",
+  "new": "شوية كتابة دلوقتي هتوفر عليك وقت كتير في المكالمات،",
+  "reason": "fact: unsourced time figure"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "Half an hour of writing will save you hours of calls,",
+  "new": "A little writing now will save you a lot of time on calls,",
+  "reason": "fact: unsourced time figure"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "خلي الضروري قليل، وغالبًا مش بيزيد عن ثلث القايمة.",
+  "new": "خلي الضروري قليل، حوالي ثلث القايمة زي المثال اللي فوق. ولو لقيت أكتر من نص القايمة ضروري، غالبًا محتاج ترتب تاني. وعشان تعرف تبدأ بإيه، شوف [ابدأ بوحدة واحدة](/ar/blog/start-with-one-module-instead-of-a-huge-system).",
+  "reason": "fact: invented rule reframed as a guideline tied to the example; link: start-with-one-module draft"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "Keep the musts few, usually no more than a third of the list.",
+  "new": "Keep the musts few, around a third of the list as in the example above. If more than half the list is a must, you probably need to rank again. To decide what to build first, see [start with one module](/blog/start-with-one-module-instead-of-a-huge-system).",
+  "reason": "fact: invented rule reframed; link"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "بجملة أو اثنتين.",
+  "new": "بجملة أو اتنين.",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "الناس بتبدأ بما تريد من ميزات،",
+  "new": "الناس بتبدأ بالميزات اللي عايزاها،",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "7. **كيف تقيس النجاح:**",
+  "new": "7. **إزاي هتقيس النجاح:**",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "- **نسيان من هم المستخدمون الفعليون:**",
+  "new": "- **نسيان مين اللي هيستخدم النظام فعلًا:**",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "كل حاجة تبدو ضرورية.",
+  "new": "كل حاجة شكلها ضروري.",
+  "reason": "language: MSA"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "وللتعرف على إزاي تاخد قرارك في اختيار الشركة نفسها، اقرأ",
+  "new": "ولو عايز تعرف إزاي تختار الشركة نفسها، اقرا",
+  "reason": "language: awkward"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "في المقالة دي هنشرح",
+  "new": "في المقال ده هنشرح",
+  "reason": "language: unify"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body_ar",
+  "old": "ممكن تتكلم معنا عن شغلك باللي عندك، ونساعدك ترتب الصورة مع بعض. وتفاصيل نظامك بتتحدد معاك.",
+  "new": "ممكن تتكلم معانا عن شغلك باللي عندك، ونساعدك ترتب الصورة مع بعض. وتفاصيل [تطوير سيستم مخصص لشركتك](/ar/services/custom-software-development) بتتحدد معاك.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "body",
+  "old": "and we help you organize the picture together. The details of your system are defined with you.",
+  "new": "and we help you organize the picture together. The details of [custom software development](/services/custom-software-development) for your business are defined with you.",
+  "reason": "link: service page"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "title_ar",
+  "old": "جهز متطلباتك قبل ما تكلم شركة",
+  "new": "إزاي تجهّز متطلبات السيستم قبل ما تكلم شركة برمجة",
+  "reason": "SEO: buyer-intent wording ('ازاي اعمل سيستم لشركة', 'شركة برمجة')"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "meta_title_ar",
+  "old": "جهز متطلباتك قبل ما تكلم شركة برمجيات",
+  "new": "تجهيز متطلبات السيستم قبل ما تكلم شركة برمجة",
+  "reason": "SEO: review metaTitle"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "meta_description_ar",
+  "old": "إيه اللي تجهزه قبل أول مكالمة مع شركة برمجيات؟ خطوات بسيطة لترتيب متطلباتك مع مثال بالأرقام وأخطاء شائعة تجنبها.",
+  "new": "قبل أول مكالمة مع شركة برمجة، اكتب متطلبات السيستم في صفحة واحدة: المشكلة، المستخدمين، الأولويات، وإزاي هتقيس النجاح. مع قالب ومثال.",
+  "reason": "SEO: review metaDesc (template now exists)"
+ },
+ {
+  "slug": "prepare-your-requirements-before-contacting-a-software-company",
+  "field": "meta_title",
+  "old": "Prepare Your Requirements Before Contacting a Software Company",
+  "new": "Prepare Software Requirements Before the First Call",
+  "reason": "meta: EN metaTitle 62 (+8 = 70); now 51"
+ }
+]

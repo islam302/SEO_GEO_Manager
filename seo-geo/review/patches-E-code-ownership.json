@@ -1,0 +1,233 @@
+[
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "- **You want to own the system.** Full ownership of the code and the data means no\n  vendor lock-in and no surprise pricing changes.",
+  "new": "- **You want control over your system.** Owning your data, plus a clear written\n  agreement on who owns the code, reduces vendor lock-in and surprise pricing changes.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "- **تريد امتلاك النظام.** فملكية الكود والبيانات تعني لا ارتباط بمزوّد ولا مفاجآت في\n  الأسعار.",
+  "new": "- **تريد التحكم في نظامك.** فامتلاك بياناتك، مع اتفاق مكتوب وواضح على ملكية الكود،\n  يقلّل الارتباط بمزوّد واحد والمفاجآت في الأسعار.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "Look for clear scoping, written ownership of code and data, Arabic and RTL experience\nand a phased plan.",
+  "new": "Look for clear scoping, data that stays yours, a written agreement on who owns the code,\nArabic and RTL experience and a phased plan.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "ابحث عن نطاق واضح، وملكية مكتوبة للكود والبيانات، وخبرة في العربية واتجاه RTL، وخطة\nعلى مراحل.",
+  "new": "ابحث عن نطاق واضح، وبيانات تبقى ملكك، واتفاق مكتوب على ملكية الكود، وخبرة في العربية\nواتجاه RTL، وخطة على مراحل.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "- **Ownership:** you should own the code, design files and accounts after final payment.",
+  "new": "- **Ownership:** the accounts and your content should be in your name. The proposal should\n  also state who owns the code and design files: included, or available on request and at\n  what cost.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "- **الملكية:** ينبغي أن تملك الكود وملفات التصميم والحسابات بعد الدفعة الأخيرة.",
+  "new": "- **الملكية:** ينبغي أن تكون الحسابات والمحتوى باسمك. وينبغي أن يحدد العرض أيضًا من يملك\n  الكود وملفات التصميم: هل هي مشمولة، أم متاحة عند الطلب وبأي تكلفة.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "so you own the app.",
+  "new": "so the app listing is yours.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "لتمتلك التطبيق.",
+  "new": "لتبقى صفحة التطبيق في المتجر تحت سيطرتك.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "- **Ownership.** You should own the source code, the design files and the store and cloud\n  accounts.",
+  "new": "- **Ownership.** The store and cloud accounts and your data should be yours. Ask whether\n  ownership of the source code and design files is included or available on request, and\n  at what cost.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "- **الملكية.** يجب أن تمتلك الشيفرة المصدرية وملفات التصميم وحسابات المتاجر والسحابة.",
+  "new": "- **الملكية.** يجب أن تكون حسابات المتاجر والسحابة وبياناتك ملكك. واسأل هل ملكية\n  الشيفرة المصدرية وملفات التصميم مشمولة في العرض أم متاحة عند الطلب، وبأي تكلفة.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**Who owns the app?** You should. Make sure the contract gives you the source code and\nthe accounts.",
+  "new": "**Who owns the app?** The store and cloud accounts and your data should be yours.\nOwnership of the source code depends on the contract, so agree it in writing before you\nsign.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**من يمتلك التطبيق؟** يجب أن تمتلكه أنت. تأكد من أن العقد يمنحك الشيفرة المصدرية\nوالحسابات.",
+  "new": "**من يمتلك التطبيق؟** يجب أن تكون حسابات المتاجر والسحابة وبياناتك ملكك. أما ملكية\nالشيفرة المصدرية فتتوقف على العقد، فاتفق عليها كتابيًا قبل التوقيع.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "وتأكد من ملكيتك للشيفرة والحسابات.",
+  "new": "واسأل من يملك الشيفرة، وتأكد من تسجيل الحسابات باسمك.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "week, and hands you full ownership of the code and the accounts. Price and a polished\npitch matter less than those four things. The checklist below turns them into concrete\nquestions you can ask before you sign anything.",
+  "new": "week, and agrees in writing who owns the code, with your data and accounts in your\nname. Price and a polished pitch matter less than those four things. The checklist\nbelow turns them into concrete questions you can ask before you sign anything.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "make sure you own the code and the accounts",
+  "new": "make sure code and account ownership is agreed in writing",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "- **You own the source code**, and it lives in a repository you can access, for\n  example under your own GitHub or GitLab organisation.",
+  "new": "- **Code ownership is spelled out:** whether it is included or transferred on request,\n  at what cost, and what access you get to the repository.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "Will you receive the source code, the documentation\nand the access to every account (hosting, domain, app stores), so another team could\ntake over",
+  "new": "Will you receive the documentation and the access\nto every account (hosting, domain, app stores), and the source code if your agreement\nincludes it, so another team could take over",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "- Reluctance to put the code and accounts in your name.",
+  "new": "- Vagueness about who owns the code and data, or refusal to register the accounts in\n  your name.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "6. Will the code, domains and store accounts be in our name from day one?",
+  "new": "6. Who will own the code, and will the domains and store accounts be in our name from\n   day one?",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "process, full ownership, support after launch, and Arabic",
+  "new": "process, ownership agreed in writing, support after launch, and Arabic",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "process, full ownership, support after launch and Arabic",
+  "new": "process, ownership agreed in writing, support after launch and Arabic",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "a visible process, code ownership and support after",
+  "new": "a visible process, written ownership terms and support after",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "Sign only\nwhen ownership of the code and accounts is written into the contract.",
+  "new": "Before you sign,\nagree in writing who owns the code, and make sure the accounts are in your name.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "وتسلّمك ملكية الكود والحسابات كاملةً.",
+  "new": "وتتفق معك كتابيًا على من يملك الكود، وتُبقي بياناتك وحساباتك باسمك.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "تأكّد أنك تملك الكود والحسابات",
+  "new": "تأكّد أن ملكية الكود والحسابات متفق عليها كتابيًا",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "- **ملكية الكود المصدري لك**، وأنه محفوظ في مستودع يمكنك الوصول إليه، كأن يكون ضمن\n  حساب مؤسستك على GitHub أو GitLab.",
+  "new": "- **ملكية الكود المصدري محددة بوضوح**: هل هي مشمولة أم تُنقل عند الطلب، وبأي تكلفة،\n  وما صلاحيات الوصول التي تحصل عليها إلى المستودع.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "هل ستتسلّم الكود المصدري والتوثيق وصلاحيات الوصول إلى كل\nالحسابات (الاستضافة والنطاق ومتاجر التطبيقات)،",
+  "new": "هل ستتسلّم التوثيق وصلاحيات الوصول إلى كل الحسابات\n(الاستضافة والنطاق ومتاجر التطبيقات)، والكود المصدري إن كان الاتفاق يشمله،",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "- تردد في تسجيل الكود والحسابات باسمك.",
+  "new": "- غموض حول من يملك الكود والبيانات، أو رفض تسجيل الحسابات باسمك.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "6. هل سيكون الكود والنطاقات وحسابات المتاجر باسمنا من اليوم الأول؟",
+  "new": "6. مَن سيملك الكود، وهل ستكون النطاقات وحسابات المتاجر باسمنا من اليوم الأول؟",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "وملكية كاملة، ودعم",
+  "new": "وملكية متفق عليها كتابيًا، ودعم",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "وملكية الكود، ودعم بعد الإطلاق.",
+  "new": "وشروط ملكية مكتوبة، ودعم بعد الإطلاق.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "ولا توقّع إلا بعد أن تُكتب ملكية الكود والحسابات في العقد.",
+  "new": "وقبل أن توقّع، اتفق كتابيًا على من يملك الكود، وتأكد من تسجيل الحسابات باسمك.",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "وتوافق على تسجيل الكود والحسابات باسمك،",
+  "new": "وتتفق معك كتابيًا على ملكية الكود، وتسجّل الحسابات باسمك،",
+  "reason": "Policy alignment: code ownership is agreed in writing (not assumed); data and accounts stay with the client"
+ }
+]

@@ -1,0 +1,217 @@
+[
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    title: \"ETQAN — AI Products & Production Systems\",\n    description:\n      \"ETQAN builds AI-powered products and production-ready systems that solve real business problems — turning complex workflows into intelligent, reliable and scalable solutions.\",\n    ogLocale: \"en_US\",",
+  "after": "    title: \"Custom ERP & CRM Software Development in Egypt | ETQAN\",\n    description:\n      \"ETQAN builds custom ERP and CRM systems for companies in Egypt: sales, inventory, accounts and customers in one system, linked to your store and WhatsApp.\",\n    /** Official one-line entity statement (SEO/seo-geo/20 §1.2): Organization schema and profiles. */\n    entity:\n      \"ETQAN++ (Etqan, إتقان) is an Egyptian software company that builds custom ERP, CRM and integration systems for businesses in Egypt and the Gulf.\",\n    ogLocale: \"en_US\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    h1Line1: \"AI Products.\",\n    h1Line2: \"Production\",\n    h1Accent: \"Systems.\",\n    cta: \"Build with us\",\n    trust: [\"AI-native products\", \"Production-ready systems\", \"Workflow automation\", \"Arabic & English\"],\n    phrases: [\"Building Tomorrow\", \"Shaping Futures\", \"Shipping Products\"],",
+  "after": "    h1Line1: \"Custom ERP & CRM Systems\",\n    h1Line2: \"for Companies in\",\n    h1Accent: \"Egypt.\",\n    cta: \"Build with us\",\n    trust: [\"Custom ERP & CRM\", \"Built in Egypt\", \"Store & WhatsApp integration\", \"Arabic & English\"],\n    phrases: [\"Custom ERP\", \"Custom CRM\", \"Connected Systems\"],"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "  brands: { heading: \"AI models & tools we build with\", stackHeading: \"The technology behind our work\" },",
+  "after": "  brands: { heading: \"AI tools we can add inside your system\", stackHeading: \"The technology behind our systems\" },"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    intro:\n      \"We build AI products and intelligent systems designed for production environments — combining practical innovation, reliable performance, and seamless integration into real business operations.\",\n    items: [\n      {\n        title: \"Build AI Products\",\n        text: [\n          \"We design, develop, and launch AI-native products from concept to production.\",\n          \"Our focus is on solving meaningful problems through intelligent software, practical applications, and products built for long-term value.\",\n        ],\n      },\n      {\n        title: \"Build Production Systems\",\n        text: [\n          \"We develop end-to-end AI systems that integrate into existing business environments, including CRM, ERP, customer support, and internal operations.\",\n          \"Our solutions go beyond standalone AI tools to become part of how businesses actually work.\",\n        ],\n      },\n      {\n        title: \"Transform Workflows Into Intelligent Systems\",\n        text: [\n          \"We turn fragmented, repetitive, and manual processes into structured, automated, and measurable systems.\",\n          \"Every solution is designed with clear objectives, reliable outputs, appropriate safeguards, and continuous evaluation.\",\n        ],\n      },\n    ],",
+  "after": "    intro:\n      \"We build custom business systems for companies in Egypt: ERP to run sales, inventory, purchasing and accounts, CRM to follow up every customer, and the integrations that connect them to your store and WhatsApp.\",\n    items: [\n      {\n        title: \"Custom ERP Systems\",\n        text: [\n          \"One system for sales, inventory across multiple warehouses, purchasing, suppliers, accounts and cash, with permissions for every employee.\",\n          \"Start with one module, such as inventory and sales, and add the rest when you need them.\",\n        ],\n      },\n      {\n        title: \"Custom CRM Systems\",\n        text: [\n          \"A record for every customer, clear sales stages, quotations and follow-up reminders, so no lead gets lost between chats.\",\n          \"WhatsApp conversations stay linked to the customer's record through the WhatsApp Business Platform.\",\n        ],\n      },\n      {\n        title: \"Integrations & Automation\",\n        text: [\n          \"We connect your online store, inventory, WhatsApp and payment tools in one system, and automate repetitive work such as data entry, reports and notifications.\",\n          \"Where it saves real time, we add AI inside the system, such as summarising a customer conversation, with an employee reviewing the result.\",\n        ],\n      },\n    ],"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    eyebrow: \"Featured Product\",\n    heading: \"AI Products & Production Builds\",\n    intro: [\n      \"We don't just build prototypes. We build intelligent products and systems designed to work in the real world.\",\n      \"From specialized AI applications to complex business automation, our work focuses on turning ideas into practical, scalable solutions.\",\n    ],\n    cardLabel: \"Featured AI Product\",\n    cardTitle: \"An AI-powered workspace built for real-world applications.\",\n    cardText: [\n      \"We develop intelligent workspaces that bring knowledge, workflows, and AI capabilities together in one structured environment.\",\n      \"Our approach combines contextual intelligence, reliable information retrieval, workflow automation, and human oversight to deliver solutions that people can trust and use every day.\",\n    ],\n    pillars: [\"Contextual intelligence\", \"Reliable retrieval\", \"Workflow automation\", \"Human oversight\"],\n    cta: \"Explore our products\",",
+  "after": "    eyebrow: \"Our Product\",\n    heading: \"A Ready System We Build and Run\",\n    intro: [\n      \"Besides custom systems, we build and run our own product.\",\n      \"Etqan Tutor applies the way we build ERP and CRM systems to one kind of business: the academy.\",\n    ],\n    cardLabel: \"Academy management system\",\n    cardTitle: \"Etqan Tutor runs a whole online academy from one system.\",\n    cardText: [\n      \"Subscriptions that generate the sessions, attendance for students and teachers, family invoices and teacher payroll, and progress reports that parents can follow.\",\n      \"It works on the web in Arabic and English, with four portals for the office, teachers, parents and students. Qalamy Academy runs on it.\",\n    ],\n    pillars: [\"Subscriptions & sessions\", \"Attendance\", \"Invoices & payroll\", \"Parent reports\"],\n    cta: \"See Etqan Tutor\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    values: [\"Software Development\", \"Web Platforms\", \"Mobile Apps\", \"Custom Systems\", \"UI/UX Design\", \"Automation & Integrations\"],",
+  "after": "    values: [\"Custom ERP Systems\", \"CRM Systems\", \"Inventory & Sales\", \"Store & WhatsApp Integration\", \"Automation\", \"Web & Mobile Apps\"],"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    intro: [\"We don't optimize for impressive demos.\", \"We optimize for adoption, reliability, and measurable business outcomes.\"],",
+  "after": "    intro: [\"We don't start with code.\", \"We start with how your company works today, then build the system around it, one module at a time.\"],"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    headingLine2: \"Something\",\n    headingAccent: \"Meaningful.\",\n    intro: \"Have an AI product idea or a business workflow that could work better? Let's explore how intelligent software can turn it into a practical solution.\",\n    formTitle: \"Start a Conversation\",\n    formText:\n      \"Tell us about your project, your challenges, or the opportunity you're exploring. We'll help you identify the right approach and define the next steps toward building a production-ready solution.\",\n    closing: \"Let's turn ideas into intelligent systems.\",",
+  "after": "    headingLine2: \"Your\",\n    headingAccent: \"System.\",\n    intro: \"Running sales, stock or customers on spreadsheets and WhatsApp? Tell us how your company works today, and we'll suggest where a custom system should start.\",\n    formTitle: \"Start a Conversation\",\n    formText:\n      \"Tell us about your company, the tools you use today and where the work gets stuck. We'll suggest the first module to build and the next steps.\",\n    closing: \"Let's build a system that fits how you work.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    tagline: \"AI products and production systems — built with mastery.\",",
+  "after": "    tagline: \"Custom ERP & CRM systems for companies in Egypt, built with mastery.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    servicesTitle: \"Software, web & app development services\",\n    servicesIntro: \"Four disciplines, one team. Pick what you need — or let us design and build the whole product with you.\",\n    projectsTitle: \"Projects: web, mobile and custom software\",\n    projectsIntro: \"Products designed and built by ETQAN — and apps our team has shipped.\",",
+  "after": "    servicesTitle: \"Custom ERP, CRM & Software Development Services\",\n    servicesIntro: \"Custom ERP and CRM systems for companies in Egypt, plus the websites, mobile apps and UI/UX design around them. One team plans, builds and supports your system.\",\n    projectsTitle: \"Projects: Custom Systems, Web Platforms & Apps\",\n    projectsIntro: \"Systems and products designed and built by ETQAN, and apps our team shipped before founding it.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    metaTitle: \"About ETQAN — Software Development Company in Egypt\",\n    metaDescription:\n      \"ETQAN is a software development company in 6th of October, Giza. Engineers and designers who build web platforms, mobile apps and custom business software.\",\n    eyebrow: \"About us\",\n    h1: \"Software products and solutions, built with mastery.\",\n    intro:\n      \"ETQAN is a software development and digital solutions company based in 6th of October City, Giza, Egypt. We design and build websites, mobile apps and custom business software for companies in Egypt and the Gulf.\",",
+  "after": "    metaTitle: \"About ETQAN: Custom ERP & CRM Software Company in Egypt\",\n    metaDescription:\n      \"ETQAN (ETQAN++) is a software company in 6th of October City, Giza, that builds custom ERP and CRM systems and store, inventory and WhatsApp integrations.\",\n    eyebrow: \"About us\",\n    h1: \"A software company that builds custom business systems.\",\n    intro:\n      \"ETQAN++ (Etqan) is a software development company based in 6th of October City, Giza, Egypt. We build custom ERP and CRM systems for small and mid-sized companies, the integrations that connect them to online stores, inventory and WhatsApp, and the web and mobile apps around them.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "      { title: \"Software development\", text: \"Web platforms, iOS and Android apps, and custom systems such as dashboards, admin panels, ERP/CRM tools and integrations — built on modern stacks like Next.js, React, React Native, Flutter, Node.js and Django.\" },\n      { title: \"Digital solutions\", text: \"Automation, integrations and e-commerce: connecting stores, suppliers, payments and internal tools so operations run with less manual work.\" },\n      { title: \"Product design\", text: \"UI/UX design for web and mobile — user flows, wireframes, interfaces and design systems, built for Arabic and English users from the start.\" },\n    ],\n    approachTitle: \"Our approach\",\n    approachText: \"Three stages — assess, build, scale — optimised for adoption, reliability and measurable business outcomes.\",",
+  "after": "      { title: \"Custom ERP systems\", text: \"Sales, inventory and warehouses, purchasing, suppliers, accounts and cash in one system, with permissions and an activity log. Built on Next.js and React, Django or Node.js, and PostgreSQL.\" },\n      { title: \"Custom CRM systems\", text: \"Customer records, sales stages, quotations, tasks and follow-up reminders, with WhatsApp conversations linked to each customer through the WhatsApp Business Platform.\" },\n      { title: \"Integrations and apps\", text: \"Connecting online stores such as Shopify, WooCommerce, Salla and Zid to inventory, payments and WhatsApp, plus iOS and Android apps and Arabic-first UI/UX design.\" },\n    ],\n    approachTitle: \"Our approach\",\n    approachText: \"Three stages: we map how you work, build the first module with your real data, then grow the system in phases.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "      { title: \"Arabic-first, bilingual products\", text: \"We design and build for Arabic-speaking users from the start: right-to-left interfaces, Arabic content and English side by side.\" },\n      { title: \"Proven mobile & web experience\", text: \"Our team has shipped production apps and platforms — including a React Native app used by 60,000+ people and a high-scale automation platform.\" },\n      { title: \"A transparent process\", text: \"Clear scope, timeline and cost before we start, and visibility into progress throughout the project.\" },\n    ],\n    missionTitle: \"Our mission\",\n    mission:\n      \"To help businesses in Egypt and the Gulf build software products and solutions that work well and last — through careful engineering and clear communication.\",\n    visionTitle: \"Our vision\",\n    vision: \"To be the region's most trusted partner for Arabic-first software products.\",\n    teamTitle: \"The team\",\n    ctaTitle: \"Have a project in mind?\",\n    ctaText: \"Tell us what you want to build. We'll come back with clear next steps.\",",
+  "after": "      { title: \"Arabic-first systems\", text: \"We design and build for Arabic-speaking teams from the start: right-to-left interfaces, Arabic content and English side by side.\" },\n      { title: \"Our own product in daily use\", text: \"We build and run Etqan Tutor, an academy management system, and the online academy Qalamy runs on it.\" },\n      { title: \"Honest scope, built in phases\", text: \"We agree the first module, timeline and cost before we start, and we recommend ready-made software when it fits you better.\" },\n    ],\n    missionTitle: \"Our mission\",\n    mission:\n      \"To help companies in Egypt move their daily work from scattered spreadsheets and chats into one custom system built around how they operate, through careful engineering and clear communication.\",\n    visionTitle: \"Our vision\",\n    vision: \"Every company in Egypt running its sales, stock and customers from a system that fits it, in Arabic, without bending its work around software built for someone else.\",\n    teamTitle: \"The team\",\n    ctaTitle: \"Is your work running on spreadsheets?\",\n    ctaText: \"Tell us how your company works today. We'll come back with a clear first step.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    metaTitle: \"Contact ETQAN — 6th of October, Giza · WhatsApp 01505858198\",\n    metaDescription:\n      \"Talk to ETQAN about your website, app or software project. Call or WhatsApp 01505858198, email us, or send the form — based in 6th of October, Giza, Egypt.\",",
+  "after": "    metaTitle: \"Contact ETQAN: ERP & CRM Software, 6th of October, Giza\",\n    metaDescription:\n      \"Talk to ETQAN about a custom ERP, CRM or inventory system for your company. Call or WhatsApp 01505858198, email us or send the form. 6th of October, Giza.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    intro: \"Send the form, message us on WhatsApp or call — whichever is easiest. We work with businesses in Egypt, Saudi Arabia and the UAE, in Arabic and English.\",",
+  "after": "    intro: \"Send the form, message us on WhatsApp or call, whichever is easiest. Our team is in 6th of October City, Giza, works in Arabic and English, and can also work remotely with companies in the Gulf.\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "      { question: \"Do you work with clients outside Egypt?\", answer: \"Yes. We work remotely with businesses in Egypt, Saudi Arabia and the UAE, in Arabic and English, with online meetings and regular progress updates.\" },\n      { question: \"How much does a project cost?\", answer: \"It depends on scope — the platforms, features, integrations and content involved. After a short discovery call we send a clear proposal with scope, timeline and cost.\" },\n      { question: \"How long does it take to build a website or app?\", answer: \"Timelines depend on scope. We agree on milestones before development starts, so you always know what is being delivered and when.\" },",
+  "after": "      { question: \"Do I need a custom system or ready-made software?\", answer: \"If a ready-made product covers most of what you need, we will tell you. A custom ERP or CRM makes sense when the way you work sets you apart and off-the-shelf templates do not fit it.\" },\n      { question: \"Do you work with clients outside Egypt?\", answer: \"Egypt is our main market. We can also work remotely with companies in the Gulf, in Arabic and English, with online meetings and regular progress updates.\" },\n      { question: \"How much does a custom ERP or CRM system cost?\", answer: \"It depends on scope: the number of modules, the integrations, the data to move and the number of users. After a short discovery call we send a clear proposal with scope, timeline and cost.\" },\n      { question: \"How long does it take to build an ERP or CRM system?\", answer: \"It depends on the modules. We start with one module, agree milestones before development starts, and add the rest in phases, so you always know what is being delivered and when.\" },"
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "    metaTitle: \"Blog — Software, Web & App Development Insights | ETQAN\",\n    metaDescription: \"Practical guides on building websites, mobile apps and custom software — from the ETQAN team.\",\n    eyebrow: \"Blog\",\n    h1: \"Insights on building digital products\",",
+  "after": "    metaTitle: \"Blog: ERP, CRM & Business Software Guides | ETQAN\",\n    metaDescription: \"Practical guides on ERP and CRM systems, inventory, store and WhatsApp integration, and custom software for companies in Egypt, from the ETQAN team.\",\n    eyebrow: \"Blog\",\n    h1: \"Guides to ERP, CRM and business systems\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "          name: \"Custom software\",\n          why: [\"Your main need is running and connecting internal operations\",",
+  "after": "          name: \"A custom system (ERP or CRM)\",\n          why: [\"Your main need is running and connecting internal operations\","
+ },
+ {
+  "file": "frontend/src/i18n/en.ts",
+  "before": "          serviceLabel: \"Our custom software service\",",
+  "after": "          serviceLabel: \"Our custom ERP & CRM service\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    title: \"إتقان — منتجات ذكاء اصطناعي وأنظمة جاهزة للإنتاج\",\n    description:\n      \"في إتقان نبني منتجات مدعومة بالذكاء الاصطناعي وأنظمة جاهزة للإنتاج تحلّ مشكلات أعمال حقيقية — ونحوّل سير العمل المعقّد إلى حلول ذكية وموثوقة وقابلة للتوسّع.\",\n    ogLocale: \"ar_AR\",",
+  "after": "    title: \"برمجة أنظمة ERP وCRM مخصصة للشركات في مصر | إتقان\",\n    description:\n      \"إتقان شركة برمجيات في مصر تبني أنظمة ERP وCRM مخصصة: المبيعات والمخازن والحسابات ومتابعة العملاء في نظام واحد مربوط بمتجرك والواتساب. نبدأ بموديول واحد.\",\n    entity:\n      \"إتقان (ETQAN++) شركة برمجيات مصرية تبني أنظمة إدارة مخصصة للشركات: ERP وCRM وتكاملات المتجر والمخزون والواتساب، وتخدم مصر والخليج.\",\n    ogLocale: \"ar_AR\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    h1Line1: \"منتجات ذكاء اصطناعي.\",\n    h1Line2: \"أنظمة جاهزة\",\n    h1Accent: \"للإنتاج.\",\n    cta: \"ابنِ معنا\",\n    trust: [\"منتجات مبنية على الذكاء الاصطناعي\", \"أنظمة جاهزة للإنتاج\", \"أتمتة سير العمل\", \"بالعربية والإنجليزية\"],\n    phrases: [\"نبني الغد\", \"نصنع المستقبل\", \"نطلق المنتجات\"],",
+  "after": "    h1Line1: \"أنظمة ERP وCRM مخصصة\",\n    h1Line2: \"لإدارة شركتك في\",\n    h1Accent: \"مصر.\",\n    cta: \"ابنِ معنا\",\n    trust: [\"أنظمة ERP وCRM مخصصة\", \"من فريق في مصر\", \"ربط المتجر والواتساب\", \"بالعربية والإنجليزية\"],\n    phrases: [\"أنظمة ERP\", \"أنظمة CRM\", \"أنظمة مترابطة\"],"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "  brands: { heading: \"نماذج وأدوات الذكاء الاصطناعي التي نبني بها\", stackHeading: \"التقنيات التي نبني بها\" },",
+  "after": "  brands: { heading: \"أدوات ذكاء اصطناعي يمكن إضافتها داخل نظامك\", stackHeading: \"التقنيات التي نبني بها أنظمتنا\" },"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    intro:\n      \"نبني منتجات ذكاء اصطناعي وأنظمة ذكية مصمّمة لبيئات الإنتاج — تجمع بين الابتكار العملي والأداء الموثوق والتكامل السلس مع عمليات الأعمال الفعلية.\",\n    items: [\n      {\n        title: \"نبني منتجات الذكاء الاصطناعي\",\n        text: [\n          \"نصمّم ونطوّر ونطلق منتجات قائمة على الذكاء الاصطناعي، من الفكرة حتى الإنتاج.\",\n          \"نركّز على حلّ مشكلات حقيقية من خلال برمجيات ذكية وتطبيقات عملية ومنتجات تُبنى لقيمة طويلة المدى.\",\n        ],\n      },\n      {\n        title: \"نبني أنظمة جاهزة للإنتاج\",\n        text: [\n          \"نطوّر أنظمة ذكاء اصطناعي متكاملة تندمج في بيئة أعمالك الحالية، بما فيها أنظمة CRM وERP وخدمة العملاء والعمليات الداخلية.\",\n          \"حلولنا لا تقف عند أدوات ذكاء اصطناعي منفصلة، بل تصبح جزءاً من طريقة عمل الشركة فعلاً.\",\n        ],\n      },\n      {\n        title: \"نحوّل سير العمل إلى أنظمة ذكية\",\n        text: [\n          \"نحوّل العمليات المجزّأة والمتكرّرة واليدوية إلى أنظمة منظّمة ومؤتمتة وقابلة للقياس.\",\n          \"كل حلّ نصمّمه بأهداف واضحة ومخرجات موثوقة وضوابط مناسبة وتقييم مستمر.\",\n        ],\n      },\n    ],",
+  "after": "    intro:\n      \"نبني أنظمة إدارة مخصصة للشركات في مصر: نظام ERP لإدارة المبيعات والمخازن والمشتريات والحسابات، وبرنامج CRM لمتابعة كل عميل، والتكاملات التي تربطهما بمتجرك والواتساب.\",\n    items: [\n      {\n        title: \"أنظمة ERP مخصصة\",\n        text: [\n          \"نظام واحد للمبيعات والمخازن المتعددة والمشتريات والموردين والحسابات والخزينة، مع صلاحيات لكل موظف.\",\n          \"ابدأ بموديول واحد، مثل برنامج المخازن والمبيعات، ثم أضف باقي الأقسام حين تحتاجها.\",\n        ],\n      },\n      {\n        title: \"أنظمة CRM مخصصة\",\n        text: [\n          \"ملف لكل عميل، ومراحل بيع واضحة، وعروض أسعار وتذكيرات بالمتابعة، حتى لا يضيع أي عميل بين المحادثات.\",\n          \"تبقى محادثات الواتساب مرتبطة بملف العميل عبر WhatsApp Business Platform.\",\n        ],\n      },\n      {\n        title: \"الربط والأتمتة\",\n        text: [\n          \"نربط متجرك الإلكتروني والمخزون والواتساب وأدوات الدفع في نظام واحد، ونؤتمت المهام المتكررة مثل إدخال البيانات والتقارير والإشعارات.\",\n          \"وحين يوفّر وقتاً حقيقياً، نضيف الذكاء الاصطناعي داخل النظام، مثل تلخيص محادثة العميل، على أن يراجع الموظف النتيجة.\",\n        ],\n      },\n    ],"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    eyebrow: \"منتج مميّز\",\n    heading: \"منتجات ذكاء اصطناعي وأنظمة للإنتاج\",\n    intro: [\n      \"لا نكتفي ببناء نماذج أولية؛ نبني منتجات وأنظمة ذكية مصمّمة لتعمل في الواقع.\",\n      \"من تطبيقات الذكاء الاصطناعي المتخصّصة إلى أتمتة الأعمال المعقّدة، يركّز عملنا على تحويل الأفكار إلى حلول عملية قابلة للتوسّع.\",\n    ],\n    cardLabel: \"منتج ذكاء اصطناعي مميّز\",\n    cardTitle: \"مساحة عمل مدعومة بالذكاء الاصطناعي، مبنية للاستخدام الفعلي.\",\n    cardText: [\n      \"نطوّر مساحات عمل ذكية تجمع المعرفة وسير العمل وقدرات الذكاء الاصطناعي في بيئة واحدة منظّمة.\",\n      \"يجمع نهجنا بين الفهم السياقي، والاسترجاع الموثوق للمعلومات، وأتمتة سير العمل، والإشراف البشري — لنقدّم حلولاً يثق بها الناس ويستخدمونها كل يوم.\",\n    ],\n    pillars: [\"فهم سياقي\", \"استرجاع موثوق\", \"أتمتة سير العمل\", \"إشراف بشري\"],\n    cta: \"استكشف منتجاتنا\",",
+  "after": "    eyebrow: \"منتجنا\",\n    heading: \"نظام جاهز نبنيه ونشغّله\",\n    intro: [\n      \"إلى جانب الأنظمة المخصصة، نبني منتجنا الخاص ونشغّله.\",\n      \"إتقان تيوتر يطبّق طريقتنا في بناء أنظمة ERP وCRM على نوع واحد من الأعمال: الأكاديميات.\",\n    ],\n    cardLabel: \"نظام إدارة أكاديميات\",\n    cardTitle: \"إتقان تيوتر يدير أكاديمية أونلاين كاملة من نظام واحد.\",\n    cardText: [\n      \"اشتراكات تولّد الحصص، وحضور الطلاب والمعلمين، وفواتير العائلات ورواتب المعلمين، وتقارير تقدّم يتابعها أولياء الأمور.\",\n      \"يعمل على الويب بالعربية والإنجليزية، بأربع بوابات للإدارة والمعلم وولي الأمر والطالب، وتعمل عليه أكاديمية قلمي.\",\n    ],\n    pillars: [\"الاشتراكات والحصص\", \"الحضور والغياب\", \"الفواتير والرواتب\", \"تقارير أولياء الأمور\"],\n    cta: \"تعرّف على إتقان تيوتر\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    values: [\"تطوير البرمجيات\", \"منصات الويب\", \"تطبيقات الجوال\", \"الأنظمة المخصصة\", \"تصميم UI/UX\", \"الأتمتة والتكاملات\"],",
+  "after": "    values: [\"أنظمة ERP مخصصة\", \"أنظمة CRM\", \"المخازن والمبيعات\", \"ربط المتجر والواتساب\", \"الأتمتة\", \"تطبيقات الويب والموبايل\"],"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    intro: [\"لا نصمّم لعروض مبهرة فحسب.\", \"نصمّم للتبنّي الفعلي والموثوقية ونتائج أعمال قابلة للقياس.\"],",
+  "after": "    intro: [\"لا نبدأ بالبرمجة.\", \"نبدأ بفهم طريقة عمل شركتك اليوم، ثم نبني النظام حولها، موديولاً بعد موديول.\"],"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    headingLine2: \"شيئاً\",\n    headingAccent: \"ذا قيمة.\",\n    intro: \"لديك فكرة منتج ذكاء اصطناعي أو سير عمل يمكن أن يعمل بشكل أفضل؟ لنستكشف معاً كيف تحوّله البرمجيات الذكية إلى حلّ عملي.\",\n    formTitle: \"ابدأ محادثة\",\n    formText:\n      \"أخبرنا عن مشروعك أو التحديات التي تواجهها أو الفرصة التي تستكشفها، وسنساعدك على تحديد النهج المناسب والخطوات التالية نحو حلّ جاهز للإنتاج.\",\n    closing: \"لنحوّل الأفكار إلى أنظمة ذكية.\",",
+  "after": "    headingLine2: \"نظام\",\n    headingAccent: \"شركتك.\",\n    intro: \"تدير المبيعات أو المخزون أو العملاء من جداول Excel والواتساب؟ أخبرنا كيف تعمل شركتك اليوم، وسنقترح من أين يبدأ نظامك المخصص.\",\n    formTitle: \"ابدأ محادثة\",\n    formText:\n      \"حدّثنا عن شركتك والأدوات التي تستخدمها اليوم وأين يتعطل العمل، وسنقترح أول موديول نبنيه والخطوات التالية.\",\n    closing: \"لنبنِ نظاماً يناسب طريقة عملك.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    hint: \"اترك بريداً إلكترونياً أو رقم واتساب — أيهما تفضّل.\",",
+  "after": "    hint: \"اترك بريداً إلكترونياً أو رقم واتساب، أيهما تفضّل.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    tagline: \"منتجات ذكاء اصطناعي وأنظمة جاهزة للإنتاج — صُنعت بإتقان.\",",
+  "after": "    tagline: \"أنظمة ERP وCRM مخصصة للشركات في مصر. ما يُبنى بإتقان يدوم.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    hours: \"الأحد — الخميس، 9:00 — 18:00\",",
+  "after": "    hours: \"من الأحد إلى الخميس، من 9:00 إلى 18:00\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    heading: \"شكراً لك — إليك ما سيحدث بعد ذلك.\",",
+  "after": "    heading: \"شكراً لك. إليك ما سيحدث بعد ذلك.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "\"النطاق والجدول الزمني والتكلفة — لتتخذ قرارك بثقة.\"",
+  "after": "\"النطاق والجدول الزمني والتكلفة، لتتخذ قرارك بثقة.\""
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    servicesTitle: \"خدمات تطوير البرمجيات والمواقع والتطبيقات\",\n    servicesIntro: \"أربعة تخصصات وفريق واحد. اختر ما تحتاجه — أو دعنا نصمّم منتجك ونبنيه معك بالكامل.\",\n    projectsTitle: \"أعمالنا: مواقع وتطبيقات وبرمجيات مخصصة\",\n    projectsIntro: \"منتجات صمّمتها إتقان وطوّرتها — وتطبيقات أطلقها فريقنا.\",",
+  "after": "    servicesTitle: \"خدمات برمجة أنظمة ERP وCRM والبرمجيات المخصصة\",\n    servicesIntro: \"أنظمة ERP وCRM مخصصة للشركات في مصر، ومعها المواقع وتطبيقات الموبايل وتصميم الواجهات المرتبطة بها. فريق واحد يخطط لنظامك ويبنيه ويدعمه.\",\n    projectsTitle: \"أعمالنا: أنظمة مخصصة ومنصات ويب وتطبيقات\",\n    projectsIntro: \"أنظمة ومنتجات صمّمتها إتقان وطوّرتها، وتطبيقات أطلقها فريقنا قبل تأسيسها.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    teamNote: \"تطبيقات ومنصات بناها فريقنا قبل تأسيس إتقان — نعرضها لتوضيح الخبرة التي نضيفها إلى مشروعك.\",",
+  "after": "    teamNote: \"تطبيقات ومنصات بناها فريقنا قبل تأسيس إتقان، نعرضها لتوضيح الخبرة التي نضيفها إلى مشروعك.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    metaTitle: \"من نحن — إتقان لتطوير البرمجيات والحلول الرقمية في مصر\",\n    metaDescription:\n      \"إتقان شركة تطوير برمجيات في السادس من أكتوبر، الجيزة. مهندسون ومصممون يبنون منصات الويب وتطبيقات الجوال والأنظمة المخصصة للشركات.\",\n    eyebrow: \"من نحن\",\n    h1: \"منتجات وحلول برمجية، نصنعها بإتقان.\",\n    intro:\n      \"إتقان شركة لتطوير البرمجيات والحلول الرقمية مقرّها مدينة السادس من أكتوبر، الجيزة، مصر. نصمّم ونطوّر المواقع الإلكترونية وتطبيقات الجوال والأنظمة المخصصة للشركات في مصر والخليج.\",",
+  "after": "    metaTitle: \"من نحن: إتقان، شركة برمجة أنظمة ERP وCRM في مصر\",\n    metaDescription:\n      \"إتقان (ETQAN++) شركة برمجيات في مدينة السادس من أكتوبر بالجيزة، تبني أنظمة ERP وCRM مخصصة للشركات وتربطها بالمتجر والمخزون والواتساب، بالعربية والإنجليزية.\",\n    eyebrow: \"من نحن\",\n    h1: \"شركة برمجيات تبني أنظمة إدارة مخصصة للشركات.\",\n    intro:\n      \"إتقان (ETQAN++) شركة تطوير برمجيات مقرّها مدينة السادس من أكتوبر، الجيزة، مصر. نبني أنظمة ERP وCRM مخصصة للشركات الصغيرة والمتوسطة، والتكاملات التي تربطها بالمتجر الإلكتروني والمخزون والواتساب، وتطبيقات الويب والموبايل المرتبطة بها.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "      { title: \"تطوير البرمجيات\", text: \"منصات ويب وتطبيقات iOS وAndroid وأنظمة مخصصة مثل لوحات التحكم وأنظمة ERP وCRM والتكاملات — مبنية بتقنيات حديثة مثل Next.js وReact وReact Native وFlutter وNode.js وDjango.\" },\n      { title: \"الحلول الرقمية\", text: \"الأتمتة والتكاملات والتجارة الإلكترونية: ربط المتاجر والموردين وبوابات الدفع والأدوات الداخلية لتسير العمليات بأقل مجهود يدوي.\" },\n      { title: \"تصميم المنتجات\", text: \"تصميم واجهات وتجربة المستخدم للويب والجوال — مسارات الاستخدام والنماذج الأولية والواجهات وأنظمة التصميم، للمستخدم العربي والإنجليزي منذ البداية.\" },\n    ],\n    approachTitle: \"منهجيتنا\",\n    approachText: \"ثلاث مراحل — التقييم والبناء والتوسّع — هدفها التبنّي الفعلي والموثوقية ونتائج أعمال قابلة للقياس.\",",
+  "after": "      { title: \"أنظمة ERP مخصصة\", text: \"المبيعات والمخازن والمشتريات والموردون والحسابات والخزينة في نظام واحد، مع صلاحيات وسجل للعمليات. مبنية بـ Next.js وReact وDjango أو Node.js وقاعدة بيانات PostgreSQL.\" },\n      { title: \"أنظمة CRM مخصصة\", text: \"ملفات العملاء ومراحل البيع وعروض الأسعار والمهام وتذكيرات المتابعة، مع ربط محادثات الواتساب بملف كل عميل عبر WhatsApp Business Platform.\" },\n      { title: \"التكاملات والتطبيقات\", text: \"ربط المتاجر الإلكترونية مثل Shopify وWooCommerce وسلة وزد بالمخزون والدفع والواتساب، إلى جانب تطبيقات iOS وAndroid وتصميم واجهات عربية أولاً.\" },\n    ],\n    approachTitle: \"منهجيتنا\",\n    approachText: \"ثلاث مراحل: نفهم طريقة عملك، ثم نبني أول موديول ببياناتك الحقيقية، ثم نوسّع النظام على مراحل.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "      { title: \"فريق واحد من الفكرة إلى الإطلاق\", text: \"التخطيط والتصميم والهندسة تحت سقف واحد — بلا تنقّل بين جهات متعددة، وشريك واحد مسؤول عن المنتج.\" },\n      { title: \"منتجات عربية أولاً وثنائية اللغة\", text: \"نصمّم ونطوّر للمستخدم العربي منذ البداية: واجهات من اليمين إلى اليسار ومحتوى عربي وإنجليزي جنباً إلى جنب.\" },\n      { title: \"خبرة مثبتة في الجوال والويب\", text: \"أطلق فريقنا تطبيقات ومنصات حقيقية — منها تطبيق React Native يستخدمه أكثر من 60,000 شخص ومنصة أتمتة واسعة النطاق.\" },\n      { title: \"منهجية واضحة وشفافة\", text: \"نطاق وجدول زمني وتكلفة واضحة قبل البدء، ومتابعة مستمرة لسير العمل طوال المشروع.\" },\n    ],\n    missionTitle: \"رسالتنا\",\n    mission: \"أن نساعد الشركات في مصر والخليج على بناء منتجات وحلول برمجية تعمل بكفاءة وتدوم — بهندسة متقنة وتواصل واضح.\",\n    visionTitle: \"رؤيتنا\",\n    vision: \"أن نكون الشريك الأكثر ثقة في المنطقة للمنتجات البرمجية العربية أولاً.\",\n    teamTitle: \"الفريق\",\n    ctaTitle: \"لديك مشروع في ذهنك؟\",\n    ctaText: \"أخبرنا بما تريد بناءه، وسنعود إليك بخطوات واضحة.\",",
+  "after": "      { title: \"فريق واحد من الفكرة إلى الإطلاق\", text: \"التخطيط والتصميم والهندسة تحت سقف واحد، بلا تنقّل بين جهات متعددة، وشريك واحد مسؤول عن النظام.\" },\n      { title: \"أنظمة عربية أولاً\", text: \"نصمّم ونطوّر لفرق العمل العربية منذ البداية: واجهات من اليمين إلى اليسار ومحتوى عربي وإنجليزي جنباً إلى جنب.\" },\n      { title: \"منتجنا الخاص قيد الاستخدام اليومي\", text: \"نبني ونشغّل إتقان تيوتر، نظام إدارة الأكاديميات، وتعمل عليه أكاديمية قلمي الأونلاين.\" },\n      { title: \"نطاق واضح وتنفيذ على مراحل\", text: \"نتفق على أول موديول والمدة والتكلفة قبل البدء، وننصحك بالبرنامج الجاهز حين يناسبك أكثر.\" },\n    ],\n    missionTitle: \"رسالتنا\",\n    mission: \"أن نساعد الشركات في مصر على نقل عملها اليومي من الجداول المتفرقة والمحادثات إلى نظام واحد مخصص مبني على طريقة عملها، بهندسة متقنة وتواصل واضح.\",\n    visionTitle: \"رؤيتنا\",\n    vision: \"أن تدير كل شركة في مصر مبيعاتها ومخزونها وعملاءها من نظام يناسبها، بالعربية، دون أن تغيّر طريقة عملها لتناسب برنامجاً صُمم لغيرها.\",\n    teamTitle: \"الفريق\",\n    ctaTitle: \"هل يدار عملك من جداول Excel؟\",\n    ctaText: \"أخبرنا كيف تعمل شركتك اليوم، وسنعود إليك بخطوة أولى واضحة.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    metaTitle: \"تواصل مع إتقان — السادس من أكتوبر، الجيزة · واتساب 01505858198\",\n    metaDescription:\n      \"تحدّث مع إتقان عن موقعك أو تطبيقك أو نظامك البرمجي. اتصل أو راسلنا على واتساب 01505858198 أو عبر البريد أو النموذج — مقرّنا السادس من أكتوبر، الجيزة، مصر.\",",
+  "after": "    metaTitle: \"تواصل مع إتقان: برمجة أنظمة ERP وCRM في 6 أكتوبر\",\n    metaDescription:\n      \"تحدّث مع إتقان عن نظام ERP أو CRM أو برنامج مخازن لشركتك. اتصل أو راسلنا على واتساب 01505858198 أو عبر البريد أو النموذج. مقرّنا السادس من أكتوبر، الجيزة.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    intro: \"أرسل النموذج أو راسلنا على واتساب أو اتصل بنا — أيها أسهل لك. نعمل مع الشركات في مصر والسعودية والإمارات، بالعربية والإنجليزية.\",",
+  "after": "    intro: \"أرسل النموذج أو راسلنا على واتساب أو اتصل بنا، أيها أسهل لك. فريقنا في مدينة السادس من أكتوبر بالجيزة، يعمل بالعربية والإنجليزية، ويمكنه العمل عن بُعد مع الشركات في الخليج.\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "      { question: \"هل تعملون مع عملاء خارج مصر؟\", answer: \"نعم. نعمل عن بُعد مع الشركات في مصر والسعودية والإمارات، بالعربية والإنجليزية، عبر اجتماعات أونلاين وتحديثات منتظمة لسير العمل.\" },\n      { question: \"كم تبلغ تكلفة المشروع؟\", answer: \"تعتمد على نطاق العمل — المنصات والميزات والتكاملات والمحتوى. بعد مكالمة تعارف قصيرة نرسل لك عرضاً واضحاً بالنطاق والجدول الزمني والتكلفة.\" },\n      { question: \"كم يستغرق بناء موقع أو تطبيق؟\", answer: \"تعتمد المدة على نطاق المشروع. نتفق على مراحل التسليم قبل بدء التطوير، لتعرف دائماً ما الذي سيُسلَّم ومتى.\" },",
+  "after": "      { question: \"هل أحتاج نظاماً مخصصاً أم برنامجاً جاهزاً؟\", answer: \"إذا كان برنامج جاهز يغطي معظم احتياجك، فسننصحك به بصراحة. نظام ERP أو CRM المخصص مناسب حين تكون طريقة عملك هي ما يميزك ولا تناسبها القوالب الجاهزة.\" },\n      { question: \"هل تعملون مع عملاء خارج مصر؟\", answer: \"مصر هي سوقنا الأساسي. ويمكننا العمل عن بُعد مع الشركات في الخليج، بالعربية والإنجليزية، عبر اجتماعات أونلاين وتحديثات منتظمة لسير العمل.\" },\n      { question: \"كم تبلغ تكلفة نظام ERP أو CRM مخصص؟\", answer: \"تعتمد على نطاق العمل: عدد الموديولات والتكاملات وحجم البيانات المطلوب نقلها وعدد المستخدمين. بعد مكالمة تعارف قصيرة نرسل لك عرضاً واضحاً بالنطاق والجدول الزمني والتكلفة.\" },\n      { question: \"كم يستغرق بناء نظام ERP أو CRM؟\", answer: \"تعتمد المدة على الموديولات المطلوبة. نبدأ بموديول واحد، ونتفق على مراحل التسليم قبل بدء التطوير، ثم نضيف الباقي على مراحل، لتعرف دائماً ما الذي سيُسلَّم ومتى.\" },"
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "    metaTitle: \"المدونة — رؤى في تطوير البرمجيات والمواقع والتطبيقات | إتقان\",\n    metaDescription: \"أدلة عملية لبناء المواقع وتطبيقات الجوال والبرمجيات المخصصة — من فريق إتقان.\",\n    eyebrow: \"المدونة\",\n    h1: \"رؤى في بناء المنتجات الرقمية\",",
+  "after": "    metaTitle: \"المدونة: أدلة أنظمة ERP وCRM وبرامج إدارة الشركات | إتقان\",\n    metaDescription: \"أدلة عملية عن أنظمة ERP وCRM وبرامج المخازن وربط المتجر والواتساب والبرمجيات المخصصة للشركات في مصر، من فريق إتقان.\",\n    eyebrow: \"المدونة\",\n    h1: \"أدلة أنظمة ERP وCRM وإدارة الشركات\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "          name: \"نظام برمجي مخصص\",",
+  "after": "          name: \"نظام مخصص (ERP أو CRM)\","
+ },
+ {
+  "file": "frontend/src/i18n/ar.ts",
+  "before": "          serviceLabel: \"خدمة البرمجيات المخصصة\",",
+  "after": "          serviceLabel: \"خدمة أنظمة ERP وCRM المخصصة\","
+ }
+]

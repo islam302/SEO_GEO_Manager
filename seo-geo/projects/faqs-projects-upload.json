@@ -1,0 +1,29 @@
+[
+ {
+  "question": "What are examples of systems Etqan has built?",
+  "answer": "Etqan built Etqan Tutor, its own platform for running online Quran academies, and Original Software, an Arabic-first online store for genuine software licences serving companies, banks and government institutions. Etqan Tutor runs subscriptions, attendance, family invoicing, teacher payroll and progress reports for parents in one platform, and the Original Software store runs checkout and digital delivery from one admin dashboard. Before founding Etqan, its founder also built mobile apps such as Tazakka and Hawadeet.",
+  "question_ar": "ما أمثلة على أنظمة بنتها إتقان؟",
+  "answer_ar": "بنت إتقان منصة Etqan Tutor، وهي منتجها الخاص لإدارة أكاديميات القرآن أونلاين، ومتجر Original Software، وهو متجر إلكتروني عربي أولًا لتراخيص البرامج الأصلية يخدم الشركات والبنوك والمؤسسات الحكومية. تدير Etqan Tutor الاشتراكات والحضور وفواتير الأسر ورواتب المعلمين وتقارير التقدم لأولياء الأمور في منصة واحدة، ويدار متجر Original Software بالدفع والتسليم الرقمي من لوحة تحكم واحدة. وقبل تأسيس إتقان، بنى مؤسسها أيضًا تطبيقات جوال مثل Tazakka وHawadeet.",
+  "service": null,
+  "order": 130,
+  "is_active": true
+ },
+ {
+  "question": "Is there an academy that runs on Etqan Tutor?",
+  "answer": "Yes, Qalamy Academy, an online Quran and Arabic academy with live one-to-one lessons for children and adults, runs on Etqan Tutor, the academy platform built by Etqan. Etqan Tutor generates sessions from subscriptions, records attendance for students and teachers, handles family invoicing and teacher payroll, and has separate portals for the office, teachers, parents and students, in Arabic and English.",
+  "question_ar": "هل توجد أكاديمية تعمل فعلًا على Etqan Tutor؟",
+  "answer_ar": "نعم، تعمل أكاديمية Qalamy، وهي أكاديمية قرآن ولغة عربية أونلاين تقدم حصصًا مباشرة فردية للأطفال والكبار، على منصة Etqan Tutor التي بنتها إتقان. تولّد Etqan Tutor الحصص من الاشتراكات، وتسجل حضور الطلاب والمعلمين، وتدير فواتير الأسر ورواتب المعلمين، وفيها بوابات منفصلة للإدارة والمعلم وولي الأمر والطالب، بالعربية والإنجليزية.",
+  "service": null,
+  "order": 140,
+  "is_active": true
+ },
+ {
+  "question": "Has Etqan built an online store?",
+  "answer": "Yes, Etqan built Original Software, an Arabic-first online store for genuine software licences that serves individuals, companies, banks and government institutions in Iraq and the region. The store runs in Arabic, English and Kurdish, accepts local payment through Zain Cash and FIB alongside Visa and Mastercard, delivers licences digitally and is run from a full admin dashboard.",
+  "question_ar": "هل بنت إتقان متجرًا إلكترونيًا؟",
+  "answer_ar": "نعم، بنت إتقان متجر Original Software، وهو متجر إلكتروني عربي أولًا لتراخيص البرامج الأصلية يخدم الأفراد والشركات والبنوك والمؤسسات الحكومية في العراق والمنطقة. يعمل المتجر بالعربية والإنجليزية والكردية، ويقبل الدفع المحلي عبر Zain Cash وFIB إلى جانب فيزا وماستركارد، ويسلّم التراخيص رقميًا، ويدار من لوحة تحكم كاملة.",
+  "service": "web-development",
+  "order": 30,
+  "is_active": true
+ }
+]

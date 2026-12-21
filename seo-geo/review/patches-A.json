@@ -1,0 +1,1388 @@
+[
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "بتسجل كل ده في شيت، فأنت مش لوحدك.",
+  "new": "بتسجل كل ده في شيت، فإنت مش لوحدك.",
+  "reason": "Language: reader is «إنت» in Egyptian (review 1 #9)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "ده بيظهر في ثلاث حاجات:",
+  "new": "ده بيظهر في تلات حاجات:",
+  "reason": "Language: Egyptian «تلات» (review 1 #10)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "## إيه الخيارات المتاحة لتجميع الأوردرات؟",
+  "new": "## إيه الخيارات المتاحة لتجميع الأوردرات: شيت ولا برنامج أوردرات ولا سيستم؟",
+  "reason": "SEO: H2 targets «برنامج اوردرات / سيستم اوردرات» (04, AC strong) (review 1 #11)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "نظام اتبنى على طريقة شغلك أنت،",
+  "new": "نظام اتبنى على طريقة شغلك إنت،",
+  "reason": "Language: «إنت» (review 1 #9)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "| برنامج جاهز | شغلك بيمشي على الطريقة العادية للبرنامج |",
+  "new": "| برنامج أوردرات جاهز | شغلك بيمشي على الطريقة العادية للبرنامج |",
+  "reason": "SEO: «برنامج أوردرات» in the comparison table (review 1 #11)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "**قيس التغيير بأرقام من شغلك أنت،",
+  "new": "**قيس التغيير بأرقام من شغلك إنت،",
+  "reason": "Language: «إنت» (review 1 #9)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "- ميزة ذكاء اصطناعي جوه النظام (زي بوت واتساب بيرد على العميل بحالة الأوردر)، من غير ما الـ AI يبقى هو الوعد الرئيسي.\n\nتفاصيل التنفيذ بتتحدد على حسب شغلك أنت، وبنبدأ بالجزء اللي بيعمل أكبر مشكلة.",
+  "new": "- بوت واتساب بيرد على العميل بحالة الأوردر من نفس النظام، ولو تفيد شغلك نضيف ميزات ذكاء اصطناعي زي تلخيص محادثة العميل.\n\nتفاصيل التنفيذ بتتحدد على حسب شغلك إنت، وبنبدأ بالجزء اللي بيعمل أكبر مشكلة. تقدر تعرف أكتر عن [ربط الواتساب والمتجر بسيستم واحد](/ar/services/custom-software-development).",
+  "reason": "Fact/positioning: order-status bot is automation, not AI; drop internal-brief wording; add service link (review 1 #5, #9, #12)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "### إيه الفرق بين نظام مخصص وبرنامج جاهز؟\n\nالجاهز بتتأقلم أنت معاه،",
+  "new": "### إيه الفرق بين نظام مخصص وبرنامج جاهز؟\n\nالجاهز بتتأقلم إنت معاه،",
+  "reason": "Language: «إنت» (review 1 #9)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body_ar",
+  "old": "### النظام بيفيد لو عندي متجر على الموقع بس؟",
+  "new": "### البوت يقدر يبعت للعميل تحديث من نفسه؟\n\nأيوه، من خلال واتساب بيزنس API الرسمي، بس بشروط: الرد الحر مسموح خلال 24 ساعة من آخر رسالة بعتها العميل، وبعدها لازم رسالة بقالب (Template) توافق عليه Meta، والرسايل دي ليها تكلفة بتختلف حسب نوعها وبلد العميل.\n\n### النظام بيفيد لو عندي متجر على الموقع بس؟",
+  "reason": "Fact/GEO: WhatsApp Business API 24-hour window and template messages (Meta pricing docs, review 1 #6); no amounts"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body",
+  "old": "- An AI feature inside the system (for example, a WhatsApp bot that tells customers their order status), without AI being the main promise.\n\nImplementation details depend on your own business, and we start with the part that causes the biggest problem.",
+  "new": "- A WhatsApp bot that answers order-status questions from the same system, and, where it helps, AI features such as summarizing a customer conversation.\n\nImplementation details depend on your own business, and we start with the part that causes the biggest problem. Learn more about [connecting WhatsApp and your store to one system](/services/custom-software-development).",
+  "reason": "Fact/positioning: order-status bot is automation, not AI; add service link (review 1 #5, #12)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body",
+  "old": "## What options do you have for bringing orders together?",
+  "new": "## What options do you have for bringing orders together: a spreadsheet, order management software or a system?",
+  "reason": "SEO: mirror AR H2 (review 1 #11)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body",
+  "old": "| Ready-made software | Your work follows the software's usual way |",
+  "new": "| Ready-made order management software | Your work follows the software's usual way |",
+  "reason": "SEO: mirror AR table wording (review 1 #11)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "body",
+  "old": "### Does a system help if my store is only on a website?",
+  "new": "### Can the bot message a customer first?\n\nYes, through the official WhatsApp Business API, with conditions: free-form replies are allowed within 24 hours of the customer's last message, and after that you need a Meta-approved template message, which is charged based on its type and the customer's country.\n\n### Does a system help if my store is only on a website?",
+  "reason": "Fact/GEO: WhatsApp Business API rules (Meta pricing docs, review 1 #6)"
+ },
+ {
+  "slug": "organize-whatsapp-website-sheet-orders",
+  "field": "meta_description_ar",
+  "old": "أوردرات متجرك مشتتة بين الواتساب والموقع والشيتات؟ اعرف إزاي تجمعها في مكان واحد، وتوقف تضارب المخزون، وإمتى تحتاج نظام مخصص.",
+  "new": "أوردرات متجرك مشتتة بين الواتساب والموقع والشيت؟ اعرف إزاي تجمعها في مكان واحد، وإمتى يكفيك شيت وإمتى تحتاج برنامج أوردرات أو سيستم.",
+  "reason": "SEO: meta description recommended by review 1 (keywords «برنامج اوردرات / سيستم» from 04)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "title_ar",
+  "old": "موقع إلكتروني أم تطبيق جوال؟ كيف تختار ما يحتاجه نشاطك",
+  "new": "موقع إلكتروني أم تطبيق جوال أم نظام مخصص؟ كيف تختار ما يحتاجه نشاطك",
+  "reason": "SEO: H1 includes «نظام مخصص» (in slug and content, Etqan's specialty) (review 2 #10)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "title",
+  "old": "Website or Mobile App? How to Choose What Your Business Needs",
+  "new": "Website, Mobile App or Custom System? How to Choose What Your Business Needs",
+  "reason": "SEO: title includes custom system (review 2 #10)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "meta_title_ar",
+  "old": "موقع إلكتروني أم تطبيق جوال؟ دليل الاختيار",
+  "new": "موقع أم تطبيق أم نظام مخصص؟ دليل الاختيار",
+  "reason": "SEO: meta title adds custom system, 41 chars (review 2 #10)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "meta_title",
+  "old": "Website or Mobile App? A Simple Way to Decide",
+  "new": "Website, App or Custom System? How to Decide",
+  "reason": "SEO: meta title adds custom system, 44 chars (review 2 #10)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "meta_description_ar",
+  "old": "موقع إلكتروني أم تطبيق جوال؟ تعرّف على الفرق بين الموقع والتطبيق مع نطاقات الميزانية وقائمة فحص سريعة. تواصل معنا لنساعدك على اختيار الأنسب لنشاطك.",
+  "new": "موقع إلكتروني أم تطبيق جوال أم نظام مخصص؟ تعرّف على الفرق ومتى يناسبك كل خيار، مع جدول قرار وقائمة فحص سريعة تساعدك على البدء بالصحيح.",
+  "reason": "P0 brand rule: meta promised budget ranges (review 2 #7)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "meta_description",
+  "old": "Website or mobile app for your business? Learn the difference between a website and a mobile app, with budget ranges and a self-check. Talk to us for advice.",
+  "new": "Website, mobile app or custom system? Learn when each one fits your business, with a decision table and a quick self-check to start with the right one.",
+  "reason": "P0 brand rule + length (157 > 155): meta promised budget ranges (review 2 #8)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "excerpt_ar",
+  "old": "ونطاقات الميزانية التقريبية،",
+  "new": "وما الذي يكبّر المشروع أو يصغّره،",
+  "reason": "P0 brand rule: excerpt promised budget ranges (review 2 #9)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "excerpt",
+  "old": "typical budget ranges,",
+  "new": "what makes a project bigger or smaller,",
+  "reason": "P0 brand rule: excerpt promised budget ranges (review 2 #9)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "- «الأدوات الجاهزة تقترب مما نريد، لكننا ندفع مقابل مزايا لا نستخدمها ونلتف على\n  المزايا التي نحتاجها.»\n",
+  "new": "- «الأدوات الجاهزة تقترب مما نريد، لكننا ندفع مقابل مزايا لا نستخدمها ونلتف على\n  المزايا التي نحتاجها.»\n\nوإن كانت طلباتك متفرقة بين واتساب والموقع والجداول، فاقرأ\n[كيف تجمع طلبات واتساب والموقع والجداول في مكان واحد](/ar/blog/organize-whatsapp-website-sheet-orders).\n",
+  "reason": "Internal link recommended by review 2 (section 5 → organize-whatsapp)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "تحقق بصدق مما إذا كان منتج جاهز يغطي 80% من حاجتك.",
+  "new": "تحقق بصدق مما إذا كان منتج جاهز يغطي معظم حاجتك (قاعدة تقريبية يستخدمها كثيرون: نحو 80%).",
+  "reason": "Fact: unsourced 80% framed as a rule of thumb (review 2 #11)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "## 7. إرشاد لترتيب الميزانية\n\nتتغير التكلفة بحسب النطاق والتصميم والتكاملات وعدد اللغات، لذا اعتبر هذه الأرقام\nنطاقات بداية نموذجية بالدولار الأمريكي. هي تقديرات فقط وليست عروض أسعار.\n\n| نوع المشروع | النطاق النموذجي (دولار أمريكي) |\n| --- | --- |\n| موقع شركة | 800 - 3,000 دولار |\n| متجر إلكتروني | 3,000 - 10,000 دولار |\n| تطبيق جوال صغير | 2,000 - 7,000 دولار |\n| تطبيق جوال متوسط | 7,000 - 20,000 دولار |\n| أداة داخلية أو أتمتة | 2,000 - 8,000 دولار |\n| نظام CRM | 8,000 - 25,000 دولار |\n\nوهناك عوامل ترفع المشروع أو تخفضه داخل هذه النطاقات:\n",
+  "new": "## 7. ما الذي يكبّر المشروع أو يصغّره؟\n\nلا نضع أرقامًا هنا، لأن الرقم الصحيح يعتمد على نطاق مشروعك، ولأن مشروعين بالاسم نفسه قد\nيختلفان كثيرًا في حجم العمل. والعوامل التالية هي التي تحدد حجم أي مشروع:\n",
+  "reason": "P0 brand rule: USD price table removed, replaced by factors intro (review 2 #1, #2)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "- **المحتوى والتصميم.** التصميم المخصص والمحتوى الأصلي أغلى من القالب الجاهز والنصوص\n  التجريبية.\n\nوطريقة عملية لاستخدام هذه النطاقات: حدّد رتبة ميزانيتك أولًا، ثم اختر أصغر منتج يحل\nأهم مشكلاتك ضمنها. نسخة أولى مركّزة تعمل خير من نسخة واسعة لا تُطلَق أبدًا. ويمكنك\nالحصول على تقدير مناسب لحالتك عبر [حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator).",
+  "new": "- **المحتوى والتصميم.** التصميم المخصص والمحتوى الأصلي أغلى من القالب الجاهز والنصوص\n  التجريبية.\n- **المنصات.** موقع يعمل في المتصفح نسخة واحدة، أما تطبيق لنظامي iOS وأندرويد فيضيف\n  متجرين ومراجعات نشر واختبارًا على أجهزة أكثر.\n- **نقل البيانات.** نقل عملائك ومنتجاتك وسجلاتك القديمة من الجداول أو نظام سابق عمل\n  قائم بذاته، يكبر مع حجم البيانات ودرجة ترتيبها.\n- **الدعم بعد الإطلاق.** الاستضافة والتحديثات والإصلاحات والتحسينات بعد الإطلاق جزء من\n  التكلفة الحقيقية، فاتفق عليها من البداية.\n\nوطريقة عملية: حدّد سقف ميزانيتك أولًا، ثم اختر أصغر منتج يحل أهم مشكلاتك في حدوده.\nنسخة أولى مركّزة تعمل خير من نسخة واسعة لا تُطلَق أبدًا. وإن أردت مساعدة في تحديد نطاق\nالنسخة الأولى، فاحكِ لنا عن مشروعك عبر [صفحة التواصل](/ar/contact).",
+  "reason": "P0: complete factor list (platforms, data migration, support), sentence no longer refers to removed ranges, calculator (shows currency) replaced by contact (review 2 #3, #5)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "ويوضح جدول الميزانية أعلاه أن\nالموقع يكلّف عادة أقل من تطبيق الجوال.",
+  "new": "فالموقع يحتاج عادةً عملًا أقل من تطبيق\nالجوال، لأنه نسخة واحدة تعمل في المتصفح بلا متجرين ولا مراجعات نشر.",
+  "reason": "P0: FAQ relied on the removed price table (review 2 #4)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "وقارن\nالتكاليف في دليلي [تكلفة تطوير المواقع](/ar/blog/website-development-cost-egypt-gulf)\nو[تكلفة تطوير تطبيقات الجوال](/ar/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "واعرف\nما الذي يحدد التكلفة في دليلي [سعر عمل موقع إلكتروني](/ar/blog/website-development-cost-egypt-gulf)\nو[سعر عمل تطبيق موبايل](/ar/blog/mobile-app-development-cost-egypt-gulf).",
+  "reason": "Link text matches the cost guides after their price figures are removed (factors, not prices)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body_ar",
+  "old": "وإن كنت تعرف تقريبًا ما تريد، فاستخدم\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator) لمعرفة نطاق الميزانية. وإن\nفضّلت أن تناقش الأمر مع شخص، [تواصل معنا](/ar/contact) مع وصف قصير لنشاطك، وسنساعدك على\nاختيار أصغر منتج يحل مشكلتك.",
+  "new": "وإن كنت تعرف تقريبًا ما تريد، أو\nفضّلت أن تناقش الأمر مع شخص، [تواصل معنا](/ar/contact) مع وصف قصير لنشاطك، وسنحدد معك\nنطاق النسخة الأولى ونساعدك على اختيار أصغر منتج يحل مشكلتك.",
+  "reason": "P0: calculator link promised a budget range (calculator shows currency figures); replaced by contact (review 2 #5)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "- \"Ready-made tools almost fit, but we keep paying for features we do not use and working\n  around the ones we need.\"\n",
+  "new": "- \"Ready-made tools almost fit, but we keep paying for features we do not use and working\n  around the ones we need.\"\n\nIf your orders are scattered across WhatsApp, your website and spreadsheets, read\n[how to bring WhatsApp, website and spreadsheet orders into one place](/blog/organize-whatsapp-website-sheet-orders).\n",
+  "reason": "Internal link recommended by review 2 (section 5 → organize-whatsapp)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "check honestly whether an off-the-shelf product covers 80% of your need.",
+  "new": "check honestly whether an off-the-shelf product covers most of your need (a rough rule many\npeople use: about 80%).",
+  "reason": "Fact: unsourced 80% framed as a rule of thumb (review 2 #11)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "## 7. Budget-order guidance\n\nCosts depend on scope, design, integrations and how many languages you need, so treat\nthese as typical starting ranges in US dollars. They are estimates only, not quotes.\n\n| Project type | Typical range (USD) |\n| --- | --- |\n| Corporate website | $800 - $3,000 |\n| E-commerce store | $3,000 - $10,000 |\n| Small mobile app | $2,000 - $7,000 |\n| Medium mobile app | $7,000 - $20,000 |\n| Internal tool or automation | $2,000 - $8,000 |\n| CRM | $8,000 - $25,000 |\n\nA few things move a project up or down in this table:\n",
+  "new": "## 7. What makes a project bigger or smaller?\n\nWe do not put numbers here, because the right number depends on your scope, and two\nprojects with the same label can differ a lot in effort. These are the factors that set\nthe size of any project:\n",
+  "reason": "P0 brand rule: USD price table removed, replaced by factors intro (review 2 #6)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "- **Content and design.** Custom design and original content cost more than a template and\n  placeholder text.\n\nA practical way to use the ranges: decide your budget order first, then choose the\nsmallest product that solves your most important problem inside it. A focused first\nversion that works is worth more than a broad one that never launches. You can get a\ntailored estimate with our [project cost calculator](/tools/project-cost-calculator).",
+  "new": "- **Content and design.** Custom design and original content cost more than a template and\n  placeholder text.\n- **Platforms.** A website is one version that runs in the browser; an iOS and Android app\n  adds two stores, store reviews and testing on more devices.\n- **Data migration.** Moving your customers, products and records from spreadsheets or an\n  old system is a piece of work of its own, and it grows with how much data you have and\n  how tidy it is.\n- **Support after launch.** Hosting, updates, fixes and improvements after launch are part\n  of the real cost, so agree on them from the start.\n\nA practical approach: set your budget ceiling first, then choose the smallest product that\nsolves your most important problem within it. A focused first version that works is worth\nmore than a broad one that never launches. If you want help scoping that first version,\ntell us about your project through our [contact page](/contact).",
+  "reason": "P0: complete factor list, sentence no longer refers to removed ranges, calculator (shows currency) replaced by contact (review 2 #3, #5)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "The budget table above shows that a website usually costs less than a mobile app.",
+  "new": "A website usually needs less work than a mobile app, because it is one version that runs in\nthe browser, with no app stores or store reviews.",
+  "reason": "P0: FAQ relied on the removed price table (review 2 #4)"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "You can compare costs in our guides to\n[website development cost](/blog/website-development-cost-egypt-gulf) and\n[mobile app development cost](/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "You can see what drives the cost in our guides to\n[website development cost](/blog/website-development-cost-egypt-gulf) and\n[mobile app development cost](/blog/mobile-app-development-cost-egypt-gulf).",
+  "reason": "Link text matches the cost guides after their price figures are removed"
+ },
+ {
+  "slug": "website-or-mobile-app-or-custom-software",
+  "field": "body",
+  "old": "If you already know\nroughly what you want, use the [project cost calculator](/tools/project-cost-calculator)\nfor a budget range. And if you would rather talk it through with a person,\n[contact us](/contact) with a short description of your business and we will help you\nchoose the smallest product that solves your problem.",
+  "new": "If you already know\nroughly what you want, or you would rather talk it through with a person,\n[contact us](/contact) with a short description of your business and we will scope the\nfirst version with you and help you choose the smallest product that solves your problem.",
+  "reason": "P0: calculator link promised a budget range (calculator shows currency figures); replaced by contact (review 2 #5)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "**Apple Pay** و**STC Pay** وخدمات",
+  "new": "**Apple Pay** و**STC Bank (stc pay سابقًا)** وخدمات",
+  "reason": "Fact (review #9): stc pay became STC Bank (stcbank.com.sa notice of transformation)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "ERP أو نقاط بيع)، فقد تؤثر هذه المنظومة في بنية النظام. ووفق ما هو معروف وقت\nالكتابة، تتحدّث",
+  "new": "ERP أو نقاط بيع)، فقد تؤثر هذه المنظومة في بنية النظام. بدأت المرحلة الأولى (الإصدار) في 4 ديسمبر 2021،\nوالمرحلة الثانية (الربط والتكامل) في 1 يناير 2023 على موجات، وتُبلَّغ كل منشأة بموجتها قبل\nستة أشهر على الأقل. ووفق ما هو معروف وقت الكتابة، تتحدّث",
+  "reason": "Fact (review #6): ZATCA roll-out phase dates (zatca.gov.sa Roll-out phases)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "**البيانات والخصوصية.** للسعودية إطار لحماية البيانات الشخصية، وقد تخضع بعض\nالقطاعات (المالية والصحة والأعمال المرتبطة بالجهات الحكومية) لقواعد إضافية بشأن\nمكان تخزين البيانات. تحقّق من متطلبات حماية البيانات والاستضافة المحلية السارية\nحاليًا لقطاعك قبل اختيار منطقة الخوادم السحابية.",
+  "new": "**البيانات والخصوصية.** يطبّق في السعودية نظام حماية البيانات الشخصية (PDPL) الذي تشرف عليه\nالهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا). دخل النظام حيز التنفيذ في 14 سبتمبر 2023\nمع مهلة امتثال انتهت في سبتمبر 2024، وله لائحة خاصة بنقل البيانات خارج المملكة. وقد تخضع\nبعض القطاعات (المالية والصحة والجهات الحكومية) لقواعد إضافية بشأن مكان تخزين البيانات،\nفتحقّق منها لقطاعك قبل اختيار منطقة الخوادم.",
+  "reason": "Fact (review #5): name PDPL/SDAIA with dates (Clyde & Co; official sdaia.gov.sa)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "كما تتجه الدولة نحو الفوترة الإلكترونية المنظَّمة. وما دمنا\nنكتب هذا المقال، فالتفاصيل والجداول الزمنية ما زالت تتطور، فتحقّق من الوضع الحالي\nمع مستشار مؤهَّل ولا تعتمد على مقال، بما في ذلك هذا المقال.",
+  "new": "وقد أعلنت وزارة المالية منظومة الفوترة الإلكترونية: بدأت مرحلة\nتجريبية في يوليو 2026، وتبدأ المرحلة الإلزامية الأولى للمنشآت الكبيرة في 1 يناير 2027، وبقية\nالمنشآت في 1 يوليو 2027. وقد تتغير المواعيد، فتحقّق من الوضع الحالي مع مستشار مؤهَّل.",
+  "reason": "Fact (review #7): UAE e-invoicing timeline announced by MoF UAE (official) + KPMG; no revenue threshold amount"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "**الضرائب والفواتير.** راجع الوضع الحالي لضريبة القيمة المضافة والفواتير لنوع\nنشاطك مع مستشار محلي، ولا تفترض أنه مطابق للسعودية أو الإمارات.",
+  "new": "**الضرائب والفواتير.** حتى وقت كتابة هذا التحديث لا تطبّق الكويت ضريبة القيمة المضافة، ولم\nتُدرجها في خطتها المالية 2026-2030 بحسب التقارير الضريبية المتخصصة. ومع ذلك راجع الوضع\nالحالي لنشاطك مع مستشار محلي قبل الإطلاق.",
+  "reason": "Fact (review #8): Kuwait has no VAT in force (VATupdate Jul 2026, PwC GCC Q3 2026)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "الدرس العملي هو أن تفصل المنطق الخاص بكل دولة (الدفع والضريبة والشحن والنصوص\nالقانونية) في وحدات مستقلة، ليمكن إضافة سوق أو تعديله دون المساس بجوهر المنتج.",
+  "new": "الدرس العملي هو أن تفصل المنطق الخاص بكل دولة (الدفع والضريبة والشحن والنصوص\nالقانونية) في وحدات مستقلة، ليمكن إضافة سوق أو تعديله دون المساس بجوهر المنتج.\n\nوكثير من التحديات هنا (الفوترة، والدفع، وواتساب، والمخزون) لا تُحل في التطبيق وحده، بل في\nالنظام الذي يقف خلفه. فإذا كانت منشأتك تحتاج إلى ربط المتجر بالمخزون والفواتير، فاقرأ عن\n[النظام المخصص لإدارة الأعمال](/ar/services/custom-software-development).",
+  "reason": "Commercial/internal link (review #13): bridge to custom systems service page"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "بينما انتقلت الإمارات إلى عطلة السبت والأحد لمعظم\nالأعمال مع دوام أقصر يوم الجمعة.",
+  "new": "بينما انتقلت الجهات الاتحادية في الإمارات منذ يناير\n2022 إلى عطلة السبت والأحد مع دوام أقصر يوم الجمعة، وتبعها معظم القطاع الخاص، في حين\nتعطّل حكومة الشارقة الجمعة والسبت والأحد.",
+  "reason": "Fact (review #10): UAE federal weekend since Jan 2022, Sharjah differs (u.ae, Khaleej Times)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "تعمل شركات خليجية كثيرة مع فرق في مصر، ويمكن أن ينجح ذلك جدًا إذا أُدير جيدًا.",
+  "new": "العمل مع فريق في مصر يمكن أن ينجح جدًا إذا أُدير جيدًا.",
+  "reason": "Rule: unsourced 'many Gulf companies' claim reads as client claim (review #11 logic)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "- **تقاطع التوقيت.** مصر متأخرة ساعة إلى ساعتين عن دول الخليج بحسب الدولة وفصل\n  السنة، فتتقاطع ساعات العمل معظم اليوم.",
+  "new": "- **فرق التوقيت.** السعودية والكويت على UTC+3 والإمارات على UTC+4 طوال السنة، بينما تطبّق\n  مصر التوقيت الصيفي من آخر جمعة في أبريل حتى آخر خميس في أكتوبر. لذلك لا يوجد فرق مع\n  السعودية والكويت صيفًا، ويكون ساعة شتاءً، أما مع الإمارات فساعة صيفًا وساعتان شتاءً. وفي\n  الحالتين تتقاطع ساعات العمل معظم اليوم.",
+  "reason": "Fact fix (review #3): 'one to two hours' was wrong; Egypt DST makes it 0-1 h with KSA/Kuwait (timeanddate, Law 34/2023)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "(مثل مدى وSTC Pay وApple Pay وتابي",
+  "new": "(مثل مدى وSTC Bank وApple Pay وتابي",
+  "reason": "Fact (review #9): STC Pay is now STC Bank"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "مدى وApple Pay وSTC Pay وتابي وتمارا في",
+  "new": "مدى وApple Pay وSTC Bank وتابي وتمارا في",
+  "reason": "Fact (review #9): STC Pay is now STC Bank"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "نعم، تعمل شركات خليجية كثيرة مع فرق في مصر، بشرط أن يفهم الفريق وسائل الدفع\nالمحلية وتجربة المستخدم العربية وعادات التواصل. اطلب أمثلة يمكنك التحقق منها،\nوجرّب [حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator) لتكوين فكرة أولية\nعن النطاق.",
+  "new": "نعم، بشرط أن يفهم الفريق وسائل الدفع المحلية وتجربة المستخدم العربية وعادات التواصل.\nاطلب أمثلة يمكنك فتحها وتجربتها، وتحقق من خبرته بنفسك.",
+  "reason": "Rule (review #11): drop unsourced 'many Gulf companies' and calculator (shows currency ranges)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body_ar",
+  "old": "للحصول على تقدير أولي واقعي لمشروعك في الخليج، جرّب\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator). وحين تكون جاهزًا لمناقشة\nسوقك ولغتك ووسائل الدفع مع فريق يعمل في السعودية والإمارات والكويت ومصر،\n[تواصل معنا](/ar/contact).",
+  "new": "ولترتيب المزايا التي تحتاجها في النسخة الأولى، يمكنك تجربة\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator). وحين تكون جاهزًا لمناقشة\nسوقك ولغتك ووسائل الدفع مع فريقنا في مصر، الذي يعمل عن بُعد،\n[تواصل معنا](/ar/contact).",
+  "reason": "P0 (review #1): remove unverified Gulf presence claim; calculator anchor no longer promises an estimate"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "**Apple Pay**, **STC Pay**, and buy-now-pay-later",
+  "new": "**Apple Pay**, **STC Bank (formerly stc pay)**, and buy-now-pay-later",
+  "reason": "Fact (review #9): stc pay became STC Bank"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "this can shape your architecture. As of writing,",
+  "new": "this can shape your architecture. Phase one (generation) started on 4 December 2021\nand phase two (integration) on 1 January 2023, rolled out in waves, with each business\nnotified of its wave at least six months ahead. As of writing,",
+  "reason": "Fact (review #6): ZATCA roll-out phases"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "**Data and privacy.** Saudi Arabia has a personal data protection framework, and\nsome sectors (finance, health, government-related work) can have additional rules\nabout where data is stored. Check current local data-protection and hosting\nrequirements for your sector before choosing your cloud region.",
+  "new": "**Data and privacy.** Saudi Arabia applies the Personal Data Protection Law (PDPL),\noverseen by the Saudi Data and AI Authority (SDAIA). It came into force on 14 September\n2023 with a compliance grace period that ended in September 2024, and it has a specific\nregulation on transferring data outside the Kingdom. Some sectors (finance, health,\ngovernment-related work) can have additional rules about where data is stored, so check\nthem for your sector before choosing your cloud region.",
+  "reason": "Fact (review #5): PDPL/SDAIA"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "The country has also been moving towards structured e-invoicing. As of\nwriting, the details and timelines are evolving, so verify the current position with\na qualified advisor rather than relying on a blog post, including this one.",
+  "new": "The Ministry of Finance has announced its e-invoicing system: a pilot phase\nstarted in July 2026, the first mandatory phase for large businesses starts on\n1 January 2027, and other businesses follow on 1 July 2027. Dates can change, so check\nthe current position with a qualified advisor.",
+  "reason": "Fact (review #7): UAE e-invoicing timeline (MoF UAE, KPMG); no revenue threshold amount"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "**Tax and invoicing.** Check the current VAT and invoicing position for your\nbusiness type with a local advisor. Do not assume it matches Saudi Arabia or the UAE.",
+  "new": "**Tax and invoicing.** At the time of this update Kuwait does not apply VAT, and\nspecialist tax reports say it is not part of its 2026-2030 fiscal plan. Still, check\nthe current position for your business with a local advisor before launch.",
+  "reason": "Fact (review #8): Kuwait has no VAT in force"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "legal text) in separate modules, so each market can be added or changed without\ntouching the core product.",
+  "new": "legal text) in separate modules, so each market can be added or changed without\ntouching the core product.\n\nMany of the challenges here (invoicing, payments, WhatsApp, inventory) are not solved\nin the app alone but in the system behind it. If your business needs its store\nconnected to inventory and invoicing, read about\n[custom business systems](/services/custom-software-development).",
+  "reason": "Commercial/internal link (review #13)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "while the UAE moved to a Saturday-Sunday\nweekend for most work with a shorter Friday.",
+  "new": "while UAE federal entities moved in January 2022\nto a Saturday-Sunday weekend with a shorter Friday, followed by most of the private\nsector, and the Sharjah government takes Friday to Sunday off.",
+  "reason": "Fact (review #10): UAE weekend detail incl. Sharjah"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "Many Gulf businesses work with teams in Egypt, and it can work very well when it is\nmanaged properly.",
+  "new": "Working with a team in Egypt can work very well when it is managed properly.",
+  "reason": "Rule: unsourced 'many Gulf businesses' claim"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "- **Timezone overlap.** Egypt is one to two hours behind the Gulf countries depending\n  on the country and the time of year, so working hours overlap for most of the day.",
+  "new": "- **Time difference.** Saudi Arabia and Kuwait are on UTC+3 and the UAE on UTC+4 all\n  year, while Egypt observes summer time from the last Friday of April to the last\n  Thursday of October. So there is no difference with Saudi Arabia and Kuwait in summer\n  and one hour in winter, and one hour with the UAE in summer and two in winter.\n  Working hours overlap for most of the day either way.",
+  "reason": "Fact fix (review #4): time difference was wrong"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "(for example mada, STC Pay,\n  Apple Pay,",
+  "new": "(for example mada, STC Bank,\n  Apple Pay,",
+  "reason": "Fact (review #9): STC Bank"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "mada, Apple Pay, STC Pay, Tabby and Tamara in",
+  "new": "mada, Apple Pay, STC Bank, Tabby and Tamara in",
+  "reason": "Fact (review #9): STC Bank"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "Many teams do this successfully by agreeing a daily overlap window,",
+  "new": "It works when you agree a daily overlap window,",
+  "reason": "Rule: avoid unsourced 'many teams' claim"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "Yes, many Gulf businesses work with teams in Egypt, provided the team understands\nlocal payments, Arabic UX and communication habits. Ask for relevant examples you\ncan verify, and use the [project cost calculator](/tools/project-cost-calculator)\nto get a first idea of scope.",
+  "new": "Yes, provided the team understands local payments, Arabic UX and communication\nhabits. Ask for examples you can open and try, and verify the team's experience\nyourself.",
+  "reason": "Rule (review #11): drop unsourced claim and calculator (shows currency ranges)"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "body",
+  "old": "To get a realistic first estimate for your Gulf project, try the\n[project cost calculator](/tools/project-cost-calculator). When you are ready to talk\nthrough your market, language and payment needs with a team that works across Saudi\nArabia, the UAE, Kuwait and Egypt, [contact us](/contact).",
+  "new": "To list the features you need in a first release, you can try the\n[project cost calculator](/tools/project-cost-calculator). When you are ready to talk\nthrough your market, language and payment needs with our Egypt-based team, working\nremotely, [get in touch](/contact).",
+  "reason": "P0 (review #2): remove unverified Gulf presence claim; calculator anchor no longer promises an estimate"
+ },
+ {
+  "slug": "build-app-for-gulf-market-saudi-uae-kuwait",
+  "field": "meta_title",
+  "old": "App Development in Saudi Arabia, UAE & Kuwait Guide",
+  "new": "Building Apps for Saudi Arabia, UAE and Kuwait",
+  "reason": "Meta (review #12): rendered title was 63 chars with suffix; now 46 (+ ' | ETQAN' = 54)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "**الإجابة المختصرة:** تبدأ تكلفة نظام ERP (تخطيط موارد المؤسسة) المخصص لشركة صغيرة\nأو متوسطة من **25,000 دولار فأكثر دون سقف**، وذلك عند تنفيذه بواسطة شركة تطوير\nجيدة. وتتراوح تكلفة نظام إدارة علاقات العملاء (CRM) المخصص عادةً بين **8,000 و25,000\nدولار**، وتكلفة أداة داخلية أو أتمتة مخصصة بين **2,000 و8,000 دولار**. أما\nالأنظمة الجاهزة مثل Odoo وZoho فتُسعَّر عادةً لكل مستخدم شهريًا، وهذا أرخص في البداية\nلكنه يزداد مع عدد الموظفين والإضافات والتخصيص. هذه نطاقات تقريبية للتخطيط وليست عرض\nسعر؛ فالرقم الفعلي يعتمد على الوحدات وعدد المستخدمين والتكاملات ونقل البيانات\nومتطلبات الامتثال. وتشرح الأقسام التالية ما الذي يرفع السعر وكيف تقرر بين الشراء\nوالبناء.",
+  "new": "**الإجابة المختصرة:** تكلفة نظام ERP (تخطيط موارد المؤسسة) أو نظام CRM (إدارة علاقات\nالعملاء) لا تُحسب برقم ثابت، بل تتحدد بخمسة عوامل: عدد الوحدات التي تحتاجها، وعدد أنواع\nالمستخدمين وصلاحياتهم، والتكاملات مع أنظمتك الحالية، ونقل بياناتك القديمة، ومتطلبات\nالفوترة والضرائب في سوقك. الأنظمة الجاهزة تُدفع غالبًا كاشتراك لكل مستخدم يكبر مع فريقك،\nوالنظام المخصص يُدفع غالبًا على مراحل مرتبطة بنطاق مكتوب. وأقل الطرق مخاطرةً في الحالتين\nهي البدء بوحدة واحدة تحل المشكلة الأكثر إيلامًا. تشرح الأقسام التالية كل عامل، وكيف\nتقارن العروض على أساس واحد، وكيف تقرر بين الشراء والبناء.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4); removes Odoo/Zoho 'cheaper' comparison and 'شركة تطوير جيدة'"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "## ما هي تكلفة نظام ERP؟ نظرة سريعة على النطاقات\n\nهذه هي النطاقات التي نستخدمها كافتراضات عمل للتطوير المخصص على يد شركة تطوير جيدة.\nاعتبرها نقطة انطلاق لوضع الميزانية، لا سعرًا لمشروعك.\n\n| ما تحتاجه | التكلفة التقريبية للتطوير المخصص (دولار) | المدة التقريبية |\n| --- | --- | --- |\n| أداة داخلية أو أتمتة لسير العمل | 2,000 - 8,000 | من شهر إلى شهرين |\n| نظام CRM (العملاء المحتملون، والصفقات، والمتابعات، والتقارير) | 8,000 - 25,000 | من شهرين إلى 4 أشهر |\n| نظام ERP (المبيعات، والمخزون، والمشتريات، والحسابات، والموارد البشرية، والتقارير) | 25,000 فأكثر، بلا سقف | 5 أشهر فأكثر |",
+  "new": "## ما الذي تدفع مقابله في نظام ERP أو CRM؟\n\nاعتبر الجدول التالي خريطة لحجم العمل، لا قائمة أسعار.\n\n| ما تحتاجه | ما يغطيه | أكثر ما يكبّر حجم العمل |\n| --- | --- | --- |\n| أداة داخلية أو أتمتة | دورة عمل واحدة مثل الموافقات أو عروض الأسعار | عدد الخطوات والتكاملات |\n| نظام CRM | العملاء المحتملون والصفقات والمتابعات والتقارير | عدد مراحل البيع والصلاحيات وربط واتساب والبريد |\n| نظام ERP | المبيعات والمخزون والمشتريات والحسابات والموارد البشرية | عدد الوحدات والفروع ونقل البيانات والفوترة الإلكترونية |",
+  "reason": "P0 brand rule: no price/currency figures (review A §4); price table replaced by a scope/factors table (review #2)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "وللحصول على رقم أقرب إلى حالتك، جرّب\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator).",
+  "new": "ولترتيب المزايا والوحدات التي تحتاجها قبل أن تطلب عرضًا، يمكنك تجربة\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator).",
+  "reason": "Calculator link kept (owner decision pending) but sentence no longer promises a price number"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "مركّز مع أتمتة أو اثنتين لإزالة معظم الاحتكاك اليومي بجزء صغير من التكلفة، ثم تنمو\nخطوة بخطوة.",
+  "new": "مركّز مع أتمتة أو اثنتين لإزالة معظم الاحتكاك اليومي بحجم عمل أصغر بكثير، ثم تنمو\nخطوة بخطوة.",
+  "reason": "Avoid implicit price comparison wording"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "## نظام ERP مخصص أم جاهز: متى يكون البناء المخصص أفضل؟",
+  "new": "## نظام ERP مخصص أم جاهز: متى يكون البناء المخصص هو الأنسب؟",
+  "reason": "Review #15: avoid 'أفضل' in H2"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "- **تصبح رسوم المستخدمين كبيرة.** مع فريق كبير أو مستخدمين كثيرين غير دائمين، قد\n  يكون البناء مرة واحدة مع الصيانة أرخص على مدى سنوات.",
+  "new": "- **تكبر رسوم المستخدمين مع فريقك.** مع فريق كبير أو مستخدمين كثيرين غير دائمين، احسب\n  التكلفة الإجمالية للخيارين على المدة نفسها قبل أن تقرر.",
+  "reason": "Review #3: remove 'cheaper' price comparison"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "وغالبًا ما يكون الحل الوسط هو الأفضل: استخدم منتجًا جاهزًا ومجرَّبًا للوظائف المعتادة\nمثل المحاسبة، وابنِ برمجيات مخصصة للأجزاء الخاصة بنشاطك، واربط بينها بالتكامل.",
+  "new": "وغالبًا ما يكون الحل الوسط هو الأنسب: استخدم منتجًا جاهزًا ومجرَّبًا للوظائف المعتادة\nمثل المحاسبة، وابنِ برمجيات مخصصة للأجزاء الخاصة بنشاطك، واربط بينها بالتكامل. اقرأ كيف\nنعمل على [أنظمة ERP وCRM المخصصة](/ar/services/custom-software-development).",
+  "reason": "Review #14: early link to service page; avoid 'الأفضل'"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "في السعودية. وفي الإمارات ومصر والكويت تؤثر ضريبة القيمة المضافة وإجراءات الضرائب\n  في بنية الفواتير والرموز الضريبية والتقارير. وتتغير المتطلبات والمواعيد، لذا تأكد\n  من القواعد الحالية مع محاسبك أو مستشارك الضريبي، وتأكد أن المزوّد تعامل معها من\n  قبل.",
+  "new": "في السعودية. وفي الإمارات ومصر تؤثر ضريبة القيمة المضافة ومنظومات الفوترة الإلكترونية\n  في بنية الفواتير والرموز الضريبية والتقارير (منظومة الفاتورة والإيصال الإلكتروني في مصر،\n  والفوترة الإلكترونية الإماراتية التي تبدأ مرحلتها الإلزامية الأولى في يناير 2027)، بينما\n  لا تطبّق الكويت ضريبة القيمة المضافة حتى وقت الكتابة. وتتغير المتطلبات والمواعيد، لذا\n  تأكد من القواعد الحالية مع محاسبك أو مستشارك الضريبي، وتأكد أن المزوّد تعامل معها من\n  قبل.",
+  "reason": "Review #10 fact fix: Kuwait has no VAT (VATupdate/PwC 2026); UAE e-invoicing first mandatory phase Jan 2027 (MoF UAE)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "- **البدء بالنظام الأكبر.** يظن كثيرون أن ERP شاملًا سيحل كل شيء دفعة واحدة، فتطول\n  المدة ويتعب الفريق ويضعف الاستخدام. الأفضل أن تبدأ بما يؤلمك أكثر.",
+  "new": "- **البدء بالنظام الأكبر.** يظن كثيرون أن ERP شاملًا سيحل كل شيء دفعة واحدة، فتطول\n  المدة ويتعب الفريق ويضعف الاستخدام. والأسلم أن تبدأ بما يؤلمك أكثر.",
+  "reason": "Review #15 (P2): avoid 'الأفضل'"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "### كم تكلفة نظام ERP؟\n\nيبدأ نظام ERP المخصص الذي تنفذه شركة تطوير جيدة من 25,000 دولار دون سقف، وتستغرق\nالمدة عادةً 5 أشهر فأكثر. أما الأنظمة الجاهزة فتُسعَّر لكل مستخدم شهريًا، فيعتمد\nالإجمالي على عدد الموظفين والوحدات والتخصيص.",
+  "new": "### كم تكلفة نظام ERP؟\n\nتتحدد بعدد الوحدات والمستخدمين والتكاملات ونقل البيانات ومتطلبات الفوترة في سوقك، لذلك\nلا يصلح رقم واحد لكل الشركات. الأدق أن تكتب العمليات الثلاث التي تكلّفك أكثر، وتطلب عرضًا\nمحدد النطاق لمرحلة أولى تغطيها. أما الأنظمة الجاهزة فتُسعَّر عادةً لكل مستخدم شهريًا،\nفيعتمد إجماليها على حجم فريقك والإضافات.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4) (review #4)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "### ما سعر نظام ERP للشركات الصغيرة؟\n\nكثير من الشركات الصغيرة لا تحتاج إلى ERP كامل في البداية. وقد تكفي أداة داخلية\n(2,000 - 8,000 دولار) أو نظام CRM مخصص (8,000 - 25,000 دولار) لإزالة معظم الاحتكاك\nاليومي، ثم تضيف وحدات ERP على مراحل لاحقة.",
+  "new": "### ما سعر نظام ERP للشركات الصغيرة؟\n\nكثير من الشركات الصغيرة لا تحتاج إلى ERP كامل في البداية. قد تكفي أداة داخلية أو نظام\nCRM مركّز يحل المشكلة الأكثر إيلامًا، ثم تضيف وحدات ERP على مراحل، فتدفع مقابل ما\nتستخدمه فعلًا.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4) (review #5)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "### نظام ERP مخصص أم جاهز: أيهما أرخص؟\n\nالجاهز أرخص في البداية، لكن رسوم المستخدمين والإضافات والتخصيص تزداد مع الوقت. أما\nالمخصص فتكلفته أعلى مبدئيًا، وقد يكون أرخص على مدى سنوات للفرق الكبيرة أو العمليات\nغير المعتادة. قارن التكلفة الإجمالية على ثلاث سنوات.",
+  "new": "### نظام ERP مخصص أم جاهز: كيف أقارن التكلفة؟\n\nلا توجد إجابة عامة. الجاهز يوزّع التكلفة على اشتراك يكبر مع عدد المستخدمين والإضافات،\nوالمخصص تتركز أغلب تكلفته في البناء ثم الصيانة. اجمع كل بنود الخيارين (الاشتراك أو\nالبناء، والتخصيص، والتكاملات، والتدريب، والدعم) على المدة نفسها، وقارن الإجمالي لا سعر\nالشهر الأول.",
+  "reason": "Review #6: remove 'which is cheaper' price comparison"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "### ما تكلفة نظام CRM للشركات الصغيرة؟\n\nيتراوح نظام CRM المخصص الذي يشمل العملاء المحتملين والصفقات والمتابعات والتقارير\nعادةً بين 8,000 و25,000 دولار، وتستغرق المدة من شهرين إلى 4 أشهر. أما الجاهز فغالبًا\nاشتراك شهري لكل مستخدم.",
+  "new": "### ما تكلفة نظام CRM للشركات الصغيرة؟\n\nتتحدد تكلفة CRM المخصص بعدد مراحل البيع التي يتابعها، وعدد المستخدمين وصلاحياتهم،\nوالتكاملات مثل واتساب والبريد والمتجر. أما الجاهز فغالبًا اشتراك شهري لكل مستخدم. ابدأ\nبمسار المتابعة الأساسي ثم وسّع.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4) (review #7)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "النطاقات المذكورة افتراضات عمل وليست أسعار سوق. قد تغيّر الاحتياجات المحلية النطاق،\nمثل دعم العربية واتجاه RTL وقواعد ضريبة القيمة المضافة والفوترة الإلكترونية والتكامل\nمع مزوّدي الدفع المحليين، لذا تأكد من المتطلبات الحالية مع محاسبك أو مستشارك الضريبي.",
+  "new": "نعم، قد يختلف النطاق لأن المتطلبات المحلية مختلفة: دعم العربية واتجاه RTL، وقواعد ضريبة\nالقيمة المضافة والفوترة الإلكترونية، والتكامل مع مزوّدي الدفع المحليين. تأكد من المتطلبات\nالحالية مع محاسبك أو مستشارك الضريبي.",
+  "reason": "Review #8: no reference back to removed ranges"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body_ar",
+  "old": "إذا كنت تقدّر تكلفة نظام ERP أو CRM أو أداة داخلية مخصصة، فابدأ بتقدير حجم المشروع عبر\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator). وحين تريد عرضًا محدد\nالنطاق لنشاطك، [تواصل معنا](/ar/contact) وأخبرنا عن عملياتك وسوقك. ويمكنك أيضًا\nمعرفة المزيد عن خدمة\n[تطوير البرمجيات المخصصة](/ar/services/custom-software-development) لدى إتقان، وهي\nشركة برمجة أنظمة ERP في مصر تخدم عملاء في السعودية والإمارات والكويت ومصر.",
+  "new": "إذا كنت تقدّر تكلفة نظام ERP أو CRM أو أداة داخلية مخصصة، فابدأ بكتابة العمليات التي\nتريد أن يغطيها، ويمكنك ترتيب المزايا عبر\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator). وحين تريد عرضًا محدد\nالنطاق لنشاطك، [تواصل معنا](/ar/contact) وأخبرنا عن عملياتك وسوقك. ويمكنك أيضًا\nمعرفة المزيد عن خدمة\n[تطوير البرمجيات المخصصة](/ar/services/custom-software-development) لدى إتقان، وهي\nشركة مصرية تبني أنظمة ERP وCRM مخصصة.",
+  "reason": "Review #9: remove unverified client-presence claim; calculator link kept with neutral wording"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "**Short answer:** ERP system cost for a small or mid-size company starts at\n**$25,000 and up, with no ceiling**, for a custom build by a quality agency. A custom\nCRM typically costs about **$8,000-$25,000**, and a custom internal tool or\nautomation about **$2,000-$8,000**. Off-the-shelf systems such as Odoo or Zoho are usually priced per\nuser per month, which is cheaper to start but adds up with headcount, add-ons and\ncustomization. These are typical working ranges, not a quote: your real number depends\non modules, users, integrations, data migration and compliance needs. The sections\nbelow explain what moves the price and how to decide between buying and building.",
+  "new": "**Short answer:** the cost of an ERP or CRM system is not one fixed number. It is set by\nfive things: the modules you need, the number of user types and permissions,\nintegrations with your current tools, moving your old data, and invoicing and tax rules\nin your market. Ready-made systems are usually paid as a per-user subscription that\ngrows with your team, and a custom system is usually paid in phases tied to a written\nscope. In both cases the lowest-risk route is to start with one module that solves your\nmost painful problem. The sections below explain each factor, how to compare quotes on\nthe same basis, and how to decide between buying and building.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4); removes Odoo/Zoho 'cheaper' comparison and 'quality agency' (review #11)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "## How much does an ERP system cost? Typical ranges at a glance\n\nThese are the ranges we use as working assumptions for a custom build by a quality\nagency. Treat them as a starting point for budgeting, not as a price for your project.\n\n| What you need | Typical custom build (USD) | Typical timeline |\n| --- | --- | --- |\n| Internal tool or workflow automation | $2,000-$8,000 | 1-2 months |\n| CRM (leads, pipeline, follow-ups, reporting) | $8,000-$25,000 | 2-4 months |\n| ERP (sales, inventory, purchasing, accounting, HR, reporting) | $25,000+, no ceiling | 5+ months |",
+  "new": "## What are you paying for in an ERP or CRM system?\n\nTreat the table below as a map of the size of the work, not a price list.\n\n| What you need | What it covers | What grows the work most |\n| --- | --- | --- |\n| Internal tool or automation | One workflow, such as approvals or quotations | Number of steps and integrations |\n| CRM | Leads, deals, follow-ups and reporting | Number of sales stages, permissions, WhatsApp and email links |\n| ERP | Sales, inventory, purchasing, accounting and HR | Number of modules and branches, data migration, e-invoicing |",
+  "reason": "P0 brand rule: no price/currency figures (review A §4); price table replaced by a scope/factors table"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "To get a number closer to your situation, try our\n[project cost calculator](/tools/project-cost-calculator).",
+  "new": "To list the features and modules you need before asking for a quote, you can try our\n[project cost calculator](/tools/project-cost-calculator).",
+  "reason": "Calculator link kept (owner decision pending) but sentence no longer promises a price number"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "automations can remove most of the daily friction for a fraction of the cost, and you\ncan grow from there.",
+  "new": "automations can remove most of the daily friction with far less work, and you\ncan grow from there.",
+  "reason": "Avoid implicit price comparison wording"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "- **Per-user fees will become large.** With a big team or many occasional users, a\n  one-time build plus maintenance can be cheaper over several years.",
+  "new": "- **Per-user fees grow with your team.** With a big team or many occasional users,\n  work out the total cost of both options over the same period before you decide.",
+  "reason": "Remove 'cheaper' price comparison"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "A middle path often works best: use a proven off-the-shelf product for commodity\nfunctions such as accounting, and build custom software for the parts that are specific\nto your business, connected through integrations.",
+  "new": "A middle path often fits well: use a proven off-the-shelf product for commodity\nfunctions such as accounting, and build custom software for the parts that are specific\nto your business, connected through integrations. Read how we work on\n[custom ERP and CRM systems](/services/custom-software-development).",
+  "reason": "Early link to service page (review #14)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "Arabia. In the UAE, Egypt and Kuwait, VAT and tax handling also shape how invoices,\n  tax codes and reports are structured. Requirements and timelines change, so confirm\n  the current rules with your accountant or tax advisor and make sure your vendor has\n  handled them before.",
+  "new": "Arabia. In the UAE and Egypt, VAT and e-invoicing systems also shape how invoices, tax\n  codes and reports are structured (Egypt's e-invoice and e-receipt system, and the UAE\n  e-invoicing system whose first mandatory phase starts in January 2027), while Kuwait\n  does not apply VAT at the time of writing. Requirements and timelines change, so\n  confirm the current rules with your accountant or tax advisor and make sure your\n  vendor has handled them before.",
+  "reason": "Fact fix: Kuwait has no VAT; UAE e-invoicing Jan 2027 (MoF UAE)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "  updates and fixes. A common rule of thumb is to budget a yearly amount for this;\n  agree it in writing instead of guessing.",
+  "new": "  updates and fixes. Budget a yearly amount for this and agree it in writing instead\n  of guessing.",
+  "reason": "Align with Arabic; drop vague 'rule of thumb'"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "### How much does an ERP system cost?\n\nA custom ERP built by a quality agency starts at $25,000 with no ceiling and usually\ntakes 5 months or more. Off-the-shelf ERP is priced per user per month instead, so\nthe total depends on your headcount, modules and customization.",
+  "new": "### How much does an ERP system cost?\n\nIt depends on the number of modules, users, integrations, data migration and the\ninvoicing rules in your market, so no single number fits every company. The more\naccurate route is to write down the three processes that cost you most and ask for a\nscoped proposal for a first phase that covers them. Off-the-shelf systems are usually\npriced per user per month, so their total depends on your team size and add-ons.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "### What is the ERP cost for small business?\n\nMany small businesses do not need a full ERP at first. A focused internal tool\n($2,000-$8,000) or a custom CRM ($8,000-$25,000) often removes most of the daily\nfriction, and you can add ERP modules in later phases.",
+  "new": "### What is the ERP cost for small business?\n\nMany small businesses do not need a full ERP at first. A focused internal tool or CRM\nthat solves the most painful problem may be enough, and you can add ERP modules in later\nphases, paying for what you actually use.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "### Custom ERP vs off-the-shelf: which is cheaper?\n\nOff-the-shelf is cheaper to start, but per-user fees, add-ons and customization grow\nover time. A custom build costs more up front and can be cheaper over several years\nfor larger teams or unusual processes. Compare total cost over three years.",
+  "new": "### Custom ERP vs off-the-shelf: how do I compare the cost?\n\nThere is no general answer. Off-the-shelf spreads the cost over a subscription that\ngrows with users and add-ons; most of the cost of a custom system sits in the build and\nthen maintenance. Add up every item for both options (subscription or build,\ncustomization, integrations, training and support) over the same period, and compare\nthe totals rather than the first month's price.",
+  "reason": "Remove 'which is cheaper' price comparison"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "### What is the CRM system cost for a small company?\n\nA custom CRM covering leads, pipeline, follow-ups and reporting typically costs about\n$8,000-$25,000 and takes 2-4 months. Off-the-shelf CRM is usually a monthly\nsubscription per user.",
+  "new": "### What is the CRM system cost for a small company?\n\nThe cost of a custom CRM depends on how many sales stages it tracks, the number of users\nand their permissions, and integrations such as WhatsApp, email and your store.\nOff-the-shelf CRM is usually a monthly subscription per user. Start with the core\nfollow-up flow and expand.",
+  "reason": "P0 brand rule: no price/currency figures (review A §4)"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "The ranges above are working assumptions, not market quotes. Local needs such as\nArabic and RTL support, VAT and e-invoicing rules, and integration with local payment\nproviders can change the scope, so confirm current requirements with your accountant\nor tax advisor.",
+  "new": "Yes, the scope can differ because local requirements differ: Arabic and RTL support,\nVAT and e-invoicing rules, and integration with local payment providers. Confirm current\nrequirements with your accountant or tax advisor.",
+  "reason": "No reference back to removed ranges"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "body",
+  "old": "If you are weighing a custom CRM, ERP or internal tool, start by estimating the size of\nthe project with our [project cost calculator](/tools/project-cost-calculator). When you\nwant a scoped proposal for your own business, [contact us](/contact) and tell us about\nyour processes and your market. ETQAN is a custom software development company in\nEgypt serving clients in Saudi Arabia, the UAE, Kuwait and Egypt; you can read more\nabout our [custom software development](/services/custom-software-development)\nservice.",
+  "new": "If you are weighing a custom CRM, ERP or internal tool, start by writing down the\nprocesses it should cover; you can list the features with our\n[project cost calculator](/tools/project-cost-calculator). When you want a scoped\nproposal for your own business, [contact us](/contact) and tell us about your processes\nand your market. ETQAN is an Egyptian company that builds custom ERP and CRM systems;\nyou can read more about our\n[custom software development](/services/custom-software-development) service.",
+  "reason": "Remove unverified client-presence claim; calculator link kept with neutral wording"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "meta_description_ar",
+  "old": "تكلفة نظام ERP وتكلفة نظام CRM للشركات الصغيرة والمتوسطة: نطاقات تقريبية للمخصص مقابل الجاهز والتكاليف الخفية. اطلب تقديرًا مبدئيًا لمشروعك.",
+  "new": "تكلفة نظام ERP وCRM للشركات الصغيرة: ما الذي يحددها، والجاهز مقابل المخصص، والتكاليف الخفية، وكيف تبدأ بمرحلة صغيرة. اطلب تقديرًا لنطاق مشروعك.",
+  "reason": "Review #12: meta no longer promises price ranges"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "meta_description",
+  "old": "ERP system cost for small business: how much an ERP or CRM system costs, custom vs off-the-shelf, and hidden costs. Get a realistic estimate.",
+  "new": "ERP and CRM cost for small businesses: what drives it, ready-made vs custom, hidden costs, and how to start small. Ask for a scoped estimate.",
+  "reason": "Review #12: meta no longer promises price figures"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "excerpt_ar",
+  "old": "تعرف على تكلفة نظام ERP للشركات الصغيرة والمتوسطة: نطاقات تقريبية للأنظمة المخصصة (ERP وCRM وأدوات داخلية) مقارنةً بالاشتراكات الجاهزة، مع عوامل التكلفة والتكاليف الخفية والإطلاق المرحلي وأسئلة تطرحها على المزوّد.",
+  "new": "تعرّف على ما يحدد تكلفة نظام ERP وCRM للشركات الصغيرة والمتوسطة: الجاهز مقابل المخصص، وعوامل التكلفة، والتكاليف الخفية، والإطلاق المرحلي، وأسئلة تطرحها على المزوّد.",
+  "reason": "Review #13: excerpt no longer promises price ranges"
+ },
+ {
+  "slug": "erp-crm-system-cost-small-business",
+  "field": "excerpt",
+  "old": "ERP system cost explained for small and mid-size companies: typical ranges for custom ERP, CRM and internal tools versus off-the-shelf subscriptions, plus cost drivers, hidden costs, phased rollout and questions to ask vendors.",
+  "new": "What drives ERP and CRM system cost for small and mid-size companies: ready-made vs custom, cost drivers, hidden costs, phased rollout and questions to ask vendors.",
+  "reason": "Review #13: excerpt no longer promises price ranges"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "title_ar",
+  "old": "تكلفة تصميم موقع إلكتروني في مصر والخليج 2026: دليل الأسعار",
+  "new": "سعر عمل موقع إلكتروني في مصر والخليج: ما الذي يحدد التكلفة؟",
+  "reason": "Review 5 #7: drop 2026 and 'دليل الأسعار' (promises prices); keyword «سعر عمل موقع» (04 AC strong)"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "title",
+  "old": "Website Development Cost in Egypt & the Gulf (2026 Guide)",
+  "new": "Website Development Cost in Egypt and the Gulf: What Drives the Price",
+  "reason": "Review 5 #7: drop 2026, no price-guide promise"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "meta_title_ar",
+  "old": "تكلفة تصميم موقع إلكتروني في مصر والخليج 2026",
+  "new": "سعر عمل موقع إلكتروني: ما الذي يحدد التكلفة؟",
+  "reason": "Review 5 #7: keyword «سعر عمل موقع» (04), no 2026, <=52 chars"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "meta_title",
+  "old": "Website Development Cost in Egypt & Gulf (2026)",
+  "new": "Website Development Cost: What Drives the Price",
+  "reason": "Review 5 #7: no 2026, <=52 chars"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "meta_description_ar",
+  "old": "تكلفة تصميم موقع إلكتروني وسعر تصميم موقع في مصر والسعودية والإمارات والكويت: نطاقات الأسعار وعوامل التكلفة. احصل على تقدير واقعي لمشروعك اليوم.",
+  "new": "سعر عمل موقع إلكتروني في مصر والخليج: ما الذي يحدد التكلفة، والقالب مقابل ووردبريس وشوبيفاي والتطوير المخصص، والتكاليف المتكررة، وما يجب أن يتضمنه العرض.",
+  "reason": "Review 5 #8: no price-range promise"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "meta_description",
+  "old": "Website development cost in Egypt, Saudi Arabia, the UAE and Kuwait: how much does a website cost? See price ranges, cost drivers and get a realistic estimate.",
+  "new": "Website development cost in Egypt and the Gulf: what drives the price, WordPress vs Shopify vs custom, running costs, and what a good quote includes.",
+  "reason": "Review 5 #8: no price-range promise, length <=155"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "excerpt_ar",
+  "old": "تكلفة تصميم موقع إلكتروني في 2026: نطاقات أسعار تقريبية للمواقع التعريفية والمتاجر الإلكترونية والمنصات المخصصة في مصر والخليج، مع عوامل التكلفة، ووردبريس وشوبيفاي والتطوير المخصص، والتكاليف المتكررة، وبوابات الدفع المحلية.",
+  "new": "سعر عمل موقع إلكتروني: ما الذي يحدد تكلفة المواقع التعريفية والمتاجر الإلكترونية والمنصات المخصصة في مصر والخليج، مع ووردبريس وشوبيفاي والتطوير المخصص، والتكاليف المتكررة، وبوابات الدفع المحلية.",
+  "reason": "Review 5: excerpt promised price ranges and 2026"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "excerpt",
+  "old": "Website development cost in 2026: typical price ranges for corporate sites, e-commerce stores and custom platforms in Egypt and the Gulf, plus cost drivers, WordPress vs Shopify vs custom, running costs and local payments.",
+  "new": "Website development cost: what drives the price of corporate sites, e-commerce stores and custom platforms in Egypt and the Gulf, plus WordPress vs Shopify vs custom, running costs and local payments.",
+  "reason": "Review 5: excerpt promised price ranges and 2026"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**الجواب المختصر:** تبلغ تكلفة تصميم موقع إلكتروني لدى شركة جيدة في عام 2026 عادةً\nنحو **800 إلى 3,000 دولار** للموقع التعريفي للشركات، ونحو **3,000 إلى 10,000 دولار**\nلمتجر التجارة الإلكترونية أو الموقع الغني بالمزايا، و**10,000 دولار فأكثر دون سقف**\nللمنصة الإلكترونية المخصصة. هذه\nنطاقات تقريبية للتخطيط وليست عروض أسعار. فالتكلفة الفعلية تعتمد على حجم المشروع: عدد\nالصفحات والمزايا، ودرجة تخصيص التصميم، والأنظمة التي سيرتبط بها الموقع، وهل يجب أن\nيعمل بالعربية والإنجليزية بجودة كاملة. وتكون تكلفة المشاريع الموجهة إلى السوق المصري\nعادةً أقل من مشاريع السوق الخليجي، لكن الفارق يرجع إلى حجم العمل وتوقعات العميل أكثر\nمما يرجع إلى الموقع الجغرافي.",
+  "new": "**الجواب المختصر:** سعر عمل موقع إلكتروني لا يتحدد بنوع الموقع وحده، بل بنطاقه: عدد قوالب\nالصفحات المختلفة، ودرجة تخصيص التصميم، ولوحة التحكم، والتكاملات مثل الدفع والشحن، وهل\nيعمل بالعربية والإنجليزية بجودة كاملة. الموقع التعريفي هو الأصغر عادةً، والمتجر الإلكتروني\nأكبر منه لأنه يضيف المنتجات والسلة والدفع والطلبات، والمنصة المخصصة هي الأكبر لأن لها\nمنطق عمل خاصًا. وتكون المشاريع الموجهة إلى السوق المصري عادةً أصغر نطاقًا من مشاريع\nالخليج المشابهة، والفارق يرجع إلى حجم العمل وتوقعات العميل أكثر مما يرجع إلى الموقع الجغرافي.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #1: short answer without ranges or 'شركة جيدة'"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "## كم تكلفة عمل موقع لشركة؟ نظرة سريعة على النطاقات السعرية\n\n| نوع المشروع | النطاق التقريبي (دولار) | المدة المعتادة | مناسب لـ |\n| --- | --- | --- | --- |\n| موقع تعريفي للشركات | 800 - 3,000 | 2 - 5 أسابيع | شركات وعيادات ومكاتب ومعارض أعمال تحتاج حضورًا موثوقًا على الإنترنت |\n| متجر تجارة إلكترونية | 3,000 - 10,000 | 5 - 10 أسابيع | أعمال تبيع منتجاتها عبر الإنترنت مع الدفع والتوصيل |\n| منصة ويب مخصصة | 10,000 فأكثر، بلا سقف | 3 أشهر فأكثر | أنظمة الحجز والأسواق الإلكترونية والبوابات ولوحات التحكم وكل ما له منطق عمل خاص |\n\nاعتبر هذه الأرقام للتخطيط فقط. الموقع البسيط من خمس صفحات بمتطلبات واضحة يقع قرب\nأدنى النطاق، والموقع ثنائي اللغة بتصميم مخصص وصفحات متنوعة وتكاملات كثيرة يقع قرب\nأعلاه. وإذا جاءك رقم أقل بكثير من النطاق فاسأل عمّا حُذف من العمل، وإذا جاءك رقم أعلى\nبكثير فاسأل عمّا أُضيف ولماذا.",
+  "new": "## كم تكلفة عمل موقع لشركة؟ ثلاثة أحجام شائعة\n\nاعتبر الجدول التالي خريطة لحجم العمل، لا قائمة أسعار.\n\n| نوع المشروع | ما الذي يكبّر حجمه | المدة المعتادة | مناسب لـ |\n| --- | --- | --- | --- |\n| موقع تعريفي للشركات | عدد القوالب واللغات | 2 - 5 أسابيع | شركات وعيادات ومكاتب ومعارض أعمال تحتاج حضورًا موثوقًا على الإنترنت |\n| متجر تجارة إلكترونية | عدد المنتجات وقواعد الشحن والدفع | 5 - 10 أسابيع | أعمال تبيع منتجاتها عبر الإنترنت مع الدفع والتوصيل |\n| منصة ويب مخصصة | منطق العمل والأدوار والتكاملات | 3 أشهر فأكثر | أنظمة الحجز والأسواق الإلكترونية والبوابات ولوحات التحكم وكل ما له منطق عمل خاص |\n\nالموقع البسيط من خمس صفحات بمتطلبات واضحة يقع في أصغر حجم، والموقع ثنائي اللغة بتصميم\nمخصص وتكاملات كثيرة يقع في أكبره. وإذا تفاوتت العروض التي تصلك كثيرًا، فاسأل عمّا حُذف\nمن العرض الأقل وعمّا أُضيف إلى الأعلى ولماذا.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #2-#3: price table replaced by a size/factor table"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "- لوحة تحكم لفريق التشغيل.\n",
+  "new": "- لوحة تحكم لفريق التشغيل.\n\nوإذا كان متجرك يستقبل طلبات من واتساب أيضًا، فاقرأ\n[كيف تجمع أوردرات الواتساب والموقع في مكان واحد](/ar/blog/organize-whatsapp-website-sheet-orders).\n",
+  "reason": "Review 5 links: internal link to organize-whatsapp (closest live Etqan-specialty post)"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "- **اختر شوبيفاي** إذا كان هدفك الأساسي بيع منتجات عادية وكنت مرتاحًا لرسومه الشهرية\n  ورسوم المبيعات.",
+  "new": "- **اختر شوبيفاي** إذا كان هدفك الأساسي بيع منتجات عادية وكنت مرتاحًا لنموذج رسومه.",
+  "reason": "Review 5 #9: no fee comparison with a global platform"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "### كم تكلفة تصميم موقع إلكتروني؟\n\nلدى شركة جيدة في عام 2026، يكلّف الموقع التعريفي عادةً نحو 800 إلى 3,000 دولار، والمتجر\nالإلكتروني نحو 3,000 إلى 10,000 دولار، والمنصة المخصصة 10,000 دولار فأكثر. ويتحدد الرقم\nالنهائي بعدد الصفحات والتصميم والتكاملات واللغات.",
+  "new": "### كم تكلفة تصميم موقع إلكتروني؟\n\nيتحدد بعدد الصفحات والتصميم والتكاملات واللغات، لذلك لا يصلح رقم واحد لكل المواقع.\nالأدق أن تكتب الصفحات والمزايا التي تحتاجها وتطلب عرضًا بنطاق عمل مكتوب.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "### كم سعر تصميم موقع في مصر؟\n\nسعر تصميم موقع في مصر يتبع النطاقات نفسها المرتبطة بحجم العمل: نحو 800 إلى 3,000 دولار\nلموقع الشركة، و3,000 إلى 10,000 دولار للمتجر. وتكون المشاريع في مصر غالبًا أقل من نظيرتها\nفي الخليج، لكن الفارق يرجع إلى حجم العمل والتوقعات. والتصميم المخصص ثنائي اللغة يقع قرب\nأعلى النطاق.",
+  "new": "### كم سعر تصميم موقع في مصر؟\n\nسعر تصميم موقع في مصر يتحدد بحجم العمل نفسه: عدد الصفحات والقوالب، والتصميم، ولوحة\nالتحكم، والتكاملات، واللغات. وتكون المشاريع في مصر غالبًا أصغر نطاقًا من نظيرتها في الخليج،\nلكن الفارق يرجع إلى حجم العمل والتوقعات. والتصميم المخصص ثنائي اللغة يقع في الحجم الأكبر.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "### ما أسعار تصميم المواقع في السعودية؟\n\nأسعار تصميم المواقع في السعودية تتبع الفئات نفسها: نحو 800 إلى 3,000 دولار للموقع\nالتعريفي، و3,000 إلى 10,000 دولار للتجارة الإلكترونية، و10,000 دولار فأكثر للمنصة\nالمخصصة. وتحتاج المتاجر عادةً إلى وسائل دفع محلية مثل مدى وApple Pay وتابي وتمارا،\nوكل وسيلة تضيف عمل ربط.",
+  "new": "### هل يختلف سعر عمل موقع في السعودية أو الإمارات أو الكويت؟\n\nيختلف النطاق لا الطريقة: تحتاج المتاجر هناك إلى وسائل دفع محلية مثل مدى وApple Pay\nوتابي وتمارا في السعودية، وكي نت في الكويت، وApple Pay وتابي وتمارا في الإمارات، وكل\nوسيلة تضيف عمل ربط، إضافة إلى حجم المحتوى العربي والإنجليزي. فتأكد من كل وسيلة دفع مع\nمزوّدها مبكرًا.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ: Saudi + UAE/Kuwait merged into one question per review"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "تقع تكلفة إنشاء متجر إلكتروني عادةً بين 3,000 و10,000 دولار، وتستغرق نحو 5 إلى 10 أسابيع.\nوتزيد حجم العمل تنويعات المنتجات وأكواد الخصم وحسابات العملاء وقواعد الشحن وبوابات الدفع.\nوقد ينتقل المتجر الذي يحتاج منطقًا مخصصًا عميقًا إلى نطاق المنصات المخصصة.",
+  "new": "تتحدد تكلفة إنشاء متجر إلكتروني بحجم العمل فيه، ويستغرق بناء المتجر عادةً نحو 5 إلى 10 أسابيع.\nوتزيد حجم العمل تنويعات المنتجات وأكواد الخصم وحسابات العملاء وقواعد الشحن وبوابات الدفع.\nوقد ينتقل المتجر الذي يحتاج منطقًا مخصصًا عميقًا إلى حجم المنصات المخصصة.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "تكلفة عمل موقع لشركة تبلغ عادةً نحو 800 إلى 3,000 دولار لموقع تعريفي بصفحات قليلة،\nويستغرق نحو 2 إلى 5 أسابيع.",
+  "new": "تكلفة عمل موقع لشركة تتحدد بعدد الصفحات والقوالب والتصميم، والموقع التعريفي بصفحات قليلة\nيستغرق عادةً نحو 2 إلى 5 أسابيع.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "### كم تكلفة موقع ويب في الإمارات والكويت؟\n\nتبقى الفئات كما هي: 800 إلى 3,000 دولار، و3,000 إلى 10,000 دولار، و10,000 دولار فأكثر.\nوالذي يتغير هو نطاق العمل، مثل كي نت في الكويت أو Apple Pay وتابي وتمارا في الإمارات،\nوحجم المحتوى العربي والإنجليزي. فتأكد من كل وسيلة دفع مع مزوّدها مبكرًا.\n\n",
+  "new": "",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4 FAQ: merged into the Saudi/UAE/Kuwait question above"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "## سعر تصميم موقع في مصر: احصل على رقم واقعي لمشروعك\n\nتساعدك النطاقات على التخطيط، لكن مشروعك يحتاج إلى تقدير خاص به. جرّب\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator) للحصول على رقم مبدئي بحسب نوع\nموقعك ومزاياه. وإذا أردت مناقشة مشروعك مع شركة تصميم مواقع تبني مواقع عربية وثنائية اللغة لعملاء\nفي مصر والسعودية والإمارات والكويت، فتعرّف على\n[خدمات تطوير الويب](/ar/services/web-development) أو\n[تواصل معنا](/ar/contact) مع وصف موجز لما تحتاجه.",
+  "new": "## سعر تصميم موقع في مصر: ابدأ بنطاق واضح لمشروعك\n\nيحتاج مشروعك إلى تقدير خاص به يُبنى على نطاقه. جرّب\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator) لترتيب نوع موقعك ومزاياه قبل\nأن تطلب عرضًا. وإذا أردت مناقشة مشروعك مع فريق يبني مواقع عربية وثنائية اللغة، فتعرّف على\n[خدمات تطوير الويب](/ar/services/web-development) أو\n[تواصل معنا](/ar/contact) مع وصف موجز لما تحتاجه.",
+  "reason": "Review 5 #5: remove client-presence claim; calculator anchor no longer promises a figure"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**Short answer:** website development cost for a quality agency in 2026 typically runs\nabout **$800-$3,000** for a corporate (brochure) website, about **$3,000-$10,000** for an\ne-commerce or feature-rich site, and **$10,000 and up, with no ceiling** for a custom web\nplatform. So how much does a website cost? These are typical ranges, not\nquotes. Your real price depends on scope: the number of pages and features, how much\ncustom design you need, which systems you connect, and whether the site must work\nproperly in Arabic and English. Projects for the Egyptian market usually cost less than\ncomparable projects for Gulf clients, but the gap is driven by scope and expectations\nmore than by geography.",
+  "new": "**Short answer:** the price of a website is not set by the type of site alone but by its\nscope: the number of distinct page layouts, how much custom design you need, the admin\npanel, integrations such as payments and shipping, and whether the site must work\nproperly in Arabic and English. A corporate (brochure) site is usually the smallest, an\ne-commerce store is larger because it adds products, a cart, payments and orders, and a\ncustom web platform is the largest because it has its own business logic. Projects for\nthe Egyptian market are usually smaller in scope than comparable Gulf projects, and the\ngap is driven by scope and expectations more than by geography.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #1/#6: short answer without ranges or 'quality agency'"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "## How much does a website cost? Typical price ranges at a glance\n\n| Type of project | Typical range (USD) | Typical timeline | Best for |\n| --- | --- | --- | --- |\n| Corporate / brochure website | $800-$3,000 | 2-5 weeks | Companies, clinics, offices, portfolios that need a credible online presence |\n| E-commerce store | $3,000-$10,000 | 5-10 weeks | Businesses selling products online with payments and delivery |\n| Custom web platform | $10,000+, no ceiling | 3+ months | Booking systems, marketplaces, portals, dashboards, anything with its own business logic |\n\nRead these as planning figures. A simple five-page site with a clear brief sits near\nthe bottom of its range; a bilingual site with a custom design, many page types and\nintegrations sits near the top. If a number falls far below the range, ask what has\nbeen left out. If it falls far above, ask what is being added and why.",
+  "new": "## How much does a website cost? Three common sizes\n\nRead the table below as a map of effort, not a price list.\n\n| Type of project | What makes it bigger | Typical timeline | Suits |\n| --- | --- | --- | --- |\n| Corporate / brochure website | Number of layouts and languages | 2-5 weeks | Companies, clinics, offices, portfolios that need a credible online presence |\n| E-commerce store | Number of products, shipping and payment rules | 5-10 weeks | Businesses selling products online with payments and delivery |\n| Custom web platform | Business logic, roles and integrations | 3+ months | Booking systems, marketplaces, portals, dashboards, anything with its own business logic |\n\nA simple five-page site with a clear brief is the smallest size; a bilingual site with a\ncustom design and many integrations is the largest. If the proposals you receive differ a\nlot, ask what was left out of the lower one and what was added to the higher one, and why.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #2-#3/#6: price table replaced by a size/factor table"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "- An admin dashboard for your operations team.\n",
+  "new": "- An admin dashboard for your operations team.\n\nIf your store also takes orders on WhatsApp, read\n[how to bring WhatsApp and website orders into one place](/blog/organize-whatsapp-website-sheet-orders).\n",
+  "reason": "Review 5 links: internal link to organize-whatsapp"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "- **Choose Shopify** when you mainly need to sell standard products and you are\n  comfortable with its monthly and per-sale fees.",
+  "new": "- **Choose Shopify** when you mainly need to sell standard products and you are\n  comfortable with its fee model.",
+  "reason": "Review 5 #9: no fee comparison with a global platform"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "For a quality agency in 2026, a corporate website usually costs about $800-$3,000, an\ne-commerce store about $3,000-$10,000, and a custom platform $10,000 and up. The exact\nfigure depends on pages, design, integrations and languages.",
+  "new": "It depends on pages, design, integrations and languages, so no single number fits every\nwebsite. The most accurate route is to list the pages and features you need and ask for a\nproposal with a written scope.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "Website design cost in Egypt follows the same scope-based ranges: about $800-$3,000 for a\ncorporate site and $3,000-$10,000 for a store. Egyptian projects often cost less than\ncomparable Gulf projects, but the difference comes mainly from scope and expectations.\nA custom, bilingual design sits near the top of its range.",
+  "new": "Website design cost in Egypt is set by the same scope: pages and layouts, design, admin\npanel, integrations and languages. Egyptian projects are often smaller in scope than\ncomparable Gulf projects, but the difference comes mainly from scope and expectations.\nA custom, bilingual design sits at the larger end.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "### What is the website cost in Saudi Arabia?\n\nWebsite cost in Saudi Arabia uses the same tiers: about $800-$3,000 for a brochure site,\n$3,000-$10,000 for e-commerce, and $10,000+ for a custom platform. Stores usually need\nlocal payment options such as mada, Apple Pay, Tabby and Tamara, and each one adds\nintegration work.",
+  "new": "### Does website cost differ in Saudi Arabia, the UAE or Kuwait?\n\nThe scope changes, not the approach: stores there need local payment options such as\nmada, Apple Pay, Tabby and Tamara in Saudi Arabia, KNET in Kuwait, and Apple Pay, Tabby\nand Tamara in the UAE, and each one adds integration work, plus the amount of Arabic and\nEnglish content. Confirm each payment method with its provider early.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ: Saudi + UAE/Kuwait merged"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "An e-commerce website cost typically falls between $3,000 and $10,000 and takes about 5-10\nweeks. Variants, discount codes, customer accounts, shipping rules and payment gateways all\nadd scope. A store with deep custom logic can move into the custom platform range.",
+  "new": "E-commerce website cost depends on the scope of the store, and a store usually takes about\n5-10 weeks to build. Variants, discount codes, customer accounts, shipping rules and payment\ngateways all add scope. A store with deep custom logic can move into the custom platform size.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "The cost of building a company website is usually about $800-$3,000 for a brochure site\nwith a few pages, built in about 2-5 weeks.",
+  "new": "The cost of building a company website depends on the number of pages, layouts and\ndesign, and a brochure site with a few pages is usually built in about 2-5 weeks.",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "### Does website development cost differ in the UAE and Kuwait?\n\nThe tiers stay the same: $800-$3,000, $3,000-$10,000 and $10,000+. What changes is the\nscope, such as KNET in Kuwait or Apple Pay, Tabby and Tamara in the UAE, plus the amount of\nArabic and English content. Confirm each payment method with its provider early.\n\n",
+  "new": "",
+  "reason": "P0 brand rule: no price/currency figures (review 5) #4/#6 FAQ: merged into the Saudi/UAE/Kuwait question above"
+ },
+ {
+  "slug": "website-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "## Website design cost in Egypt: get a realistic number for your project\n\nRanges help you plan, but your own project needs its own estimate. Try our\n[project cost calculator](/tools/project-cost-calculator) to get a starting figure\nbased on your type of site and features. If you would like to discuss it with a website\ndevelopment company in Egypt that builds Arabic and bilingual websites for clients in Egypt, Saudi Arabia, the UAE\nand Kuwait, see our [web development services](/services/web-development) or\n[contact us](/contact) with a short description of what you need.",
+  "new": "## Website design cost in Egypt: start with a clear scope\n\nYour project needs its own estimate, built on its scope. Try our\n[project cost calculator](/tools/project-cost-calculator) to organise your type of site\nand features before you ask for a proposal. If you would like to discuss it with a team\nthat builds Arabic and bilingual websites, see our [web development services](/services/web-development) or\n[contact us](/contact) with a short description of what you need.",
+  "reason": "Review 5 #5/#6: remove client-presence claim and 2026/agency wording; calculator anchor no longer promises a figure"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "title_ar",
+  "old": "تكلفة تطوير تطبيق موبايل في 2026: كم يكلف في مصر والخليج؟",
+  "new": "سعر عمل تطبيق موبايل في مصر والخليج: ما الذي يحدد التكلفة؟",
+  "reason": "SEO: review A §6 #9: drop «2026», target «سعر عمل تطبيق» (04, AC strong)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "title",
+  "old": "Mobile App Development Cost in 2026: Egypt, Saudi & Gulf Guide",
+  "new": "Mobile App Development Cost in Egypt and the Gulf: What Drives It",
+  "reason": "SEO: review A §6 #9: drop 2026, factor-based intent"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "meta_title_ar",
+  "old": "تكلفة تطوير تطبيق موبايل في 2026 | مصر والسعودية",
+  "new": "سعر عمل تطبيق موبايل: ما الذي يحدد التكلفة؟",
+  "reason": "SEO: review A §6 #9 (≤52 incl. suffix, no 2026, no extra «|»)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "meta_title",
+  "old": "Mobile App Development Cost in 2026 (Egypt & Gulf)",
+  "new": "Mobile App Development Cost: What Drives It",
+  "reason": "SEO: review A §6 #9 (current renders 62 chars with suffix)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "meta_description_ar",
+  "old": "تكلفة تطوير تطبيق موبايل في 2026: كم تكلفة عمل تطبيق في مصر والسعودية، من 2,000 دولار إلى 20,000 دولار فأكثر. احسب تكلفة تطبيقك الآن بحاسبتنا المجانية.",
+  "new": "سعر عمل تطبيق موبايل في مصر والخليج: العوامل التي تحدد التكلفة، والتكاليف بعد الإطلاق، والأصلي مقابل متعدد المنصات، وكيف توفّر دون أن تضر المنتج.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #1: price shown in Google snippet"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "meta_description",
+  "old": "Mobile app development cost in 2026: how much it costs to build an app in Egypt and Saudi Arabia, from $2,000 to $20,000+. Try our cost calculator.",
+  "new": "What drives mobile app cost in Egypt and the Gulf: features, backend, integrations, post-launch costs, native vs cross-platform, and how to save.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #1"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "excerpt_ar",
+  "old": "تكلفة تطوير تطبيق موبايل في 2026 في مصر والخليج: كم تكلفة عمل تطبيق صغير أو متوسط أو كبير، وما يحدد السعر، والتكاليف المخفية، والتطبيق الأصلي مقابل متعدد المنصات، وكيف توفّر.",
+  "new": "سعر عمل تطبيق موبايل في مصر والخليج: الأحجام الثلاثة الشائعة للتطبيق، وما يحدد التكلفة، والتكاليف المخفية، والتطبيق الأصلي مقابل متعدد المنصات، وكيف توفّر.",
+  "reason": "Remove «2026» and price-range promise"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "excerpt",
+  "old": "Mobile app development cost in 2026 for Egypt and the Gulf: how much it costs to build an app, ranges for small, medium and large apps, what drives the price, hidden costs, native vs cross-platform, and how to spend less.",
+  "new": "Mobile app development cost in Egypt and the Gulf: the three common app sizes, what drives the price, hidden costs, native vs cross-platform, and how to spend less.",
+  "reason": "Remove 2026 and price-range promise"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**الإجابة المختصرة:** تكلفة تطوير تطبيق موبايل (أو تطبيق جوال) متعدد المنصات (iOS وAndroid) على يد شركة جيدة\nتتراوح في عام 2026 تقريبًا بين **2,000 و7,000 دولار للتطبيق الصغير**،\nوبين **7,000 و20,000 دولار للتطبيق المتوسط**، و**20,000 دولار فأكثر للتطبيق الكبير أو\nالمنصة**، دون سقف ثابت للشريحة الأعلى. هذه تقديرات للتخطيط وليست عرض سعر. فالتكلفة الفعلية\nتتوقف على نطاق المشروع: عدد الشاشات والمزايا، والخلفية البرمجية، والتكاملات، ودرجة إتقان\nالتصميم. وتكون المشاريع الموجّهة إلى السوق المصري عادةً أقل تكلفة من مشاريع مشابهة موجّهة\nإلى الخليج، لكن الفرق يختلف بحسب نطاق كل مشروع ومتطلباته، لذلك خذ أي رقم منفرد بحذر.",
+  "new": "**الإجابة المختصرة:** سعر عمل تطبيق موبايل متعدد المنصات (iOS وAndroid) لا يتحدد بكلمة «صغير» أو «كبير»، بل بنطاقه: عدد الشاشات والمزايا، والخلفية البرمجية، ولوحة التحكم، والتكاملات مثل الدفع والخرائط وواتساب، ودرجة إتقان التصميم. التطبيق الصغير (نسخة أولى بميزة رئيسية واحدة) يحتاج عادةً من 4 إلى 8 أسابيع، والمتوسط من شهرين إلى 4 أشهر، والكبير أو المنصة أكثر من ذلك، وهي مدد تقريبية تختلف حسب النطاق. وتكون المشاريع الموجّهة إلى السوق المصري عادةً أصغر نطاقًا من مشاريع الخليج المشابهة.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #2 (intro price ranges)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "يشرح هذا الدليل ما تتضمنه هذه النطاقات، وما الذي يرفع التكلفة أو يخفضها",
+  "new": "يشرح هذا الدليل ما الذي يحدد حجم التطبيق، وما الذي يرفع التكلفة أو يخفضها",
+  "reason": "Refers to removed price ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "## كم تكلفة عمل تطبيق؟ النطاقات الثلاثة المعتادة\n\nيعرض الجدول التالي النطاقات التي نعتمدها عند تخطيط مشاريع التطبيقات. وهي تفترض قاعدة\nشيفرة واحدة تعمل على iOS وAndroid، وتصميمًا احترافيًا، وخلفية برمجية عند الحاجة. وهي\nتقديرات للاسترشاد فقط.\n\n| نوع التطبيق | التكلفة المعتادة (دولار) | المدة المعتادة | ما يشمله عادةً |\n| --- | --- | --- | --- |\n| تطبيق صغير (أساسي أو MVP) | 2,000 - 7,000 | 4 - 8 أسابيع | عدد قليل من الشاشات الأساسية، وميزة رئيسية واحدة، وتسجيل دخول بسيط، وخلفية برمجية بسيطة أو بدونها، وإشعارات |\n| تطبيق متوسط | 7,000 - 20,000 | 2 - 4 أشهر | أدوار للمستخدمين، ومدفوعات، وواجهة أغنى، ولوحة تحكم إدارية، وعدة تكاملات، وتحليلات |\n| تطبيق كبير أو منصة | 20,000 فأكثر، بلا سقف | أكثر من 4 أشهر | أسواق إلكترونية، وتقنية مالية، ولوجستيات، ومزايا لحظية، وأنواع متعددة من المستخدمين، وتكاملات متقدمة، وأدوات إدارة ثقيلة، ومتطلبات أمان عالية، ومزايا ذكاء اصطناعي |\n\nوهناك بعض الملاحظات على قراءة هذا الجدول:\n\n- **النطاقات متداخلة عن قصد.** قد يكلّف تطبيق «بسيط» ذو متطلب غير معتاد أكثر من تطبيق\n  «متوسط» عادي. النطاق هو ما يحدد السعر، وليس التسمية.\n- **المدة والتكلفة تتحركان معًا.** أسابيع العمل التي يقضيها المصممون والمطورون\n  والمختبرون هي أهم ما تدفع مقابله.\n- **لا سقف للشريحة الأعلى.** فالأسواق الإلكترونية والمنتجات المالية ومنصات اللوجستيات\n  والتطبيقات ذات لوحات الإدارة الكبيرة قد تتجاوز 20,000 دولار بكثير إلى مئات الآلاف وأكثر.\n- **النطاق ليس وعدًا.** لا يظهر رقم ثابت إلا بعد مراجعة مزاياك بالتفصيل، ولهذا تطرح\n  الشركة الجيدة أسئلة قبل التسعير.",
+  "new": "## كم تكلفة عمل تطبيق؟ الأحجام الثلاثة الشائعة\n\nيعرض الجدول التالي الأحجام الثلاثة الشائعة لمشاريع التطبيقات، وهو خريطة لحجم العمل لا قائمة أسعار. ويفترض قاعدة شيفرة واحدة تعمل على iOS وAndroid، وتصميمًا احترافيًا، وخلفية برمجية عند الحاجة. والمدد تقريبية وتختلف حسب النطاق.\n\n| نوع التطبيق | ما الذي يكبّر حجمه | المدة التقريبية | ما يشمله عادةً |\n| --- | --- | --- | --- |\n| تطبيق صغير (أساسي أو MVP) | عدد الشاشات وطريقة تسجيل الدخول ووجود خلفية برمجية | 4 - 8 أسابيع | عدد قليل من الشاشات الأساسية، وميزة رئيسية واحدة، وتسجيل دخول بسيط، وخلفية برمجية بسيطة أو بدونها، وإشعارات |\n| تطبيق متوسط | عدد الأدوار والتكاملات وحجم لوحة التحكم | 2 - 4 أشهر | أدوار للمستخدمين، ومدفوعات، وواجهة أغنى، ولوحة تحكم إدارية، وعدة تكاملات، وتحليلات |\n| تطبيق كبير أو منصة | أنواع المستخدمين والمزايا اللحظية ومتطلبات الأمان | أكثر من 4 أشهر | أسواق إلكترونية، وتقنية مالية، ولوجستيات، ومزايا لحظية، وأنواع متعددة من المستخدمين، وتكاملات متقدمة، وأدوات إدارة ثقيلة، ومتطلبات أمان عالية، ومزايا ذكاء اصطناعي |\n\nوهناك بعض الملاحظات على قراءة هذا الجدول:\n\n- **الأحجام متداخلة عن قصد.** قد يحتاج تطبيق «بسيط» ذو متطلب غير معتاد إلى عمل أكثر من تطبيق\n  «متوسط» عادي. النطاق هو ما يحدد التكلفة، وليس التسمية.\n- **المدة والتكلفة تتحركان معًا.** أسابيع العمل التي يقضيها المصممون والمطورون\n  والمختبرون هي أهم ما تدفع مقابله.\n- **لا سقف للحجم الأكبر.** فالأسواق الإلكترونية والمنتجات المالية ومنصات اللوجستيات\n  والتطبيقات ذات لوحات الإدارة الكبيرة قد تكبر كثيرًا مع كل نوع مستخدم وتكامل.\n- **التقدير ليس وعدًا.** لا يظهر رقم ثابت إلا بعد مراجعة مزاياك بالتفصيل، ولهذا تطرح\n  الشركة الجادة أسئلة قبل التسعير.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #3/#4: price table replaced by size table without amounts"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "ولهذا افترضنا في النطاقات أعلاه العمل متعدد المنصات",
+  "new": "ولهذا افترضنا في الجدول أعلاه العمل متعدد المنصات",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "وهناك قاعدة\nعملية شائعة تقضي بتخصيص نحو **15-20% من تكلفة البناء الأصلية سنويًا** للصيانة والتحسينات\nالصغيرة وتحديثات التوافق. هذه قاعدة عملية وليست نسبة ثابتة، ويعتمد الرقم المناسب على مدى\nنشاط منتجك.",
+  "new": "لذلك خصّص ميزانية سنوية للصيانة والتحديثات واتفق عليها كتابةً. وحجمها يعتمد على مدى نشاط منتجك وعدد تكاملاته.",
+  "reason": "Review A §6 #8: unsourced 15-20% figure (no invented numbers)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "تكون المشاريع الموجّهة إلى السوق المصري عادةً أقل تكلفة من مشاريع مشابهة موجّهة إلى\nالخليج.",
+  "new": "تكون المشاريع الموجّهة إلى السوق المصري عادةً أصغر نطاقًا من مشاريع مشابهة موجّهة إلى\nالخليج.",
+  "reason": "Frame the gap as scope, not price"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "عمليًا، تميل تكلفة تطوير تطبيق موبايل في مصر إلى الجزء الأدنى من كل نطاق أعلاه، بينما تقع تكلفة التطبيق في السعودية والإمارات والكويت غالبًا في الجزء المتوسط أو الأعلى، ويعود ذلك أساسًا إلى النطاق. لا ننشر نسبة ثابتة للفرق لأنها تختلف من مشروع إلى آخر.",
+  "new": "عمليًا، تكون مشاريع التطبيقات الموجّهة إلى مصر غالبًا أصغر نطاقًا، بينما تحمل مشاريع السعودية والإمارات والكويت في الغالب تكاملات ومتطلبات أكثر، ويعود الفرق أساسًا إلى النطاق. لا ننشر نسبة ثابتة للفرق لأنها تختلف من مشروع إلى آخر.",
+  "reason": "Refers to removed price ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "وكثيرًا ما يكفي\n   تطبيق صغير ضمن نطاق 2,000-7,000 دولار للإطلاق والتعلم وتحديد الخطوة التالية.",
+  "new": "وكثيرًا ما يكفي\n   تطبيق صغير للإطلاق والتعلم وتحديد الخطوة التالية.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #5"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "تستطيع أن تضع مشروعك في أحد النطاقات الثلاثة أعلاه",
+  "new": "تستطيع أن تضع مشروعك في أحد الأحجام الثلاثة أعلاه",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**كم تكلفة عمل تطبيق؟** للتطبيق متعدد المنصات (iOS وAndroid) تبلغ تكلفة التطبيق الصغير عادةً من 2,000 إلى 7,000 دولار، والمتوسط من 7,000 إلى 20,000 دولار، والكبير أو المنصة 20,000 دولار فأكثر دون سقف ثابت. ويتحدد الرقم الفعلي بحسب المزايا والخلفية البرمجية والتكاملات والتصميم.",
+  "new": "**كم تكلفة عمل تطبيق؟** تتحدد بالمزايا والخلفية البرمجية والتكاملات والتصميم، لذلك لا يصلح رقم واحد لكل التطبيقات. اكتب أنواع المستخدمين والمسارات الأساسية والمزايا الضرورية للإطلاق، واطلب عرضًا بنطاق مكتوب.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**كم سعر تطبيق موبايل في مصر؟** تكون المشاريع الموجّهة إلى السوق المصري عادةً أقل من مشاريع الخليج المشابهة، فتميل إلى الجزء الأدنى من النطاقات أعلاه. ويبقى الرقم النهائي مرتبطًا بنطاق المشروع، فقارن العروض على المزايا نفسها.",
+  "new": "**كم سعر تطبيق موبايل في مصر؟** تكون المشاريع الموجّهة إلى السوق المصري عادةً أصغر نطاقًا من مشاريع الخليج المشابهة. ويبقى السعر النهائي مرتبطًا بنطاق المشروع، فقارن العروض على المزايا نفسها.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7 (referred to removed ranges)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**كم تكلفة تطبيق جوال في السعودية؟** تنطبق النطاقات الثلاثة نفسها كنقطة بداية، لكن المشاريع السعودية تتضمن غالبًا تكاملات إضافية مثل مدى وApple Pay وتابي وتمارا، مع توقعات أمنية أعلى وعناية أكبر بالواجهة العربية من اليمين إلى اليسار. ولذلك تقع غالبًا في الجزء المتوسط أو الأعلى من النطاق.",
+  "new": "**كم تكلفة تطبيق جوال في السعودية؟** تنطبق العوامل نفسها، لكن المشاريع السعودية تتضمن غالبًا تكاملات إضافية مثل مدى وApple Pay وتابي وتمارا، مع توقعات أمنية أعلى وعناية أكبر بالواجهة العربية من اليمين إلى اليسار، وهذا ما يكبّر نطاقها في الغالب.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7 (referred to removed ranges)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "ولهذا افترضناه في النطاقات أعلاه.",
+  "new": "ولهذا افترضناه في الجدول أعلاه.",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "وتقع بحسب الحجم ضمن النطاقات الثلاثة أعلاه، ويظهر الرقم الثابت بعد مراجعة المزايا بالتفصيل.",
+  "new": "ويظهر الرقم الثابت بعد مراجعة المزايا بالتفصيل وكتابة نطاق العمل.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "**هل أستطيع بناء تطبيق بمبلغ 2,000 دولار؟** للتطبيق الصغير الأساسي نعم: بضع شاشات وميزة رئيسية\nواحدة وخلفية برمجية محدودة أو بدونها. أما النسخة الأولى المركّزة بمزايا أكثر فتقع عادةً في الجزء\nالأعلى من الشريحة الصغيرة، قرابة 7,000 دولار. ولا يغطي أيٌّ منهما سوقًا إلكترونيًا أو تطبيقًا كثيف المدفوعات أو نظام إدارة كبيرًا.",
+  "new": "**هل أستطيع البدء بميزانية صغيرة؟** نعم، إذا بدأت بنسخة أولى (MVP) فيها بضع شاشات وميزة رئيسية واحدة، وأجّلت الباقي لمراحل لاحقة. لكن النسخة الصغيرة لن تغطي سوقًا إلكترونيًا أو تطبيقًا كثيف المدفوعات أو نظام إدارة كبيرًا.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #6: explicit price commitment «تطبيق بـ 2,000 دولار؟ نعم»"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body_ar",
+  "old": "كل رقم عن تكلفة تطوير تطبيق موبايل في هذا المقال هو نطاق للتخطيط، ولمشروعك شكله الخاص. استخدم\n[حاسبة تكلفة تطوير تطبيق موبايل](/ar/tools/project-cost-calculator) للحصول على نقطة انطلاق سريعة\nوغير ملزمة بحسب مزاياك، ثم [تواصل معنا](/ar/contact) بفكرتك وسنراجع النطاق معك ونعطيك\nرأيًا صريحًا في التكلفة والمدة.",
+  "new": "لكل مشروع شكله الخاص، ولا يظهر رقم دقيق لتكلفة تطوير تطبيق موبايل إلا بعد مراجعة مزاياك. [تواصل معنا](/ar/contact) بفكرتك وسنراجع النطاق معك ونعطيك\nرأيًا صريحًا في التكلفة والمدة.",
+  "reason": "Review A §6 #10: calculator link removed (calculator shows currency ranges; owner decision)"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**Short answer:** mobile app development cost for a cross-platform app (iOS and Android) built by a quality agency\ntypically falls in these working ranges in 2026: roughly **$2,000-$7,000 for a small app**,\n**$7,000-$20,000 for a medium app**, and **$20,000 and up for a large app or platform**,\nwith no fixed ceiling at the top. These are planning estimates, not a quote. The real figure depends on scope:\nthe number of screens and features, the backend, the integrations, and how polished the\ndesign needs to be. Projects aimed at the Egyptian market usually land lower than\ncomparable projects aimed at the Gulf, but the difference depends on the scope and the\nrequirements of each project, so treat any single number with caution.",
+  "new": "**Short answer:** the cost of a cross-platform mobile app (iOS and Android) is not set by the words \"small\" or \"large\" but by its scope: the number of screens and features, the backend, the admin dashboard, integrations such as payments, maps and WhatsApp, and how polished the design needs to be. A small app (a first version with one main feature) usually takes 4-8 weeks, a medium one 2-4 months, and a large app or platform longer; these timelines are approximate and depend on scope. Projects aimed at the Egyptian market usually have a smaller scope than comparable Gulf projects.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #2 EN"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "explains what sits inside those mobile app development cost ranges, what pushes",
+  "new": "explains what sets the size of a mobile app project, what pushes",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "## How much does it cost to build an app? The three typical ranges\n\nThe table below shows the working ranges we use when we plan mobile projects. They\nassume one cross-platform codebase that serves both iOS and Android, a professional\ndesign and a backend where one is needed. They are estimates for orientation only.\n\n| Type of app | Typical cost (USD) | Typical timeline | What it usually includes |\n| --- | --- | --- | --- |\n| Small app (basic app or MVP) | $2,000-$7,000 | 4-8 weeks | A few core screens, one main feature, simple sign-in, a basic or no backend, push notifications |\n| Medium app | $7,000-$20,000 | 2-4 months | User roles, payments, a richer interface, an admin dashboard, several integrations, analytics |\n| Large app or platform | $20,000+, no ceiling | 4+ months | Marketplaces, fintech, logistics, real-time features, multiple user types, advanced integrations, heavy back-office tooling, high security needs, AI features |\n\nA few points about reading this table:\n\n- **The ranges overlap on purpose.** A \"simple\" app with an unusual requirement can cost\n  more than a plain \"medium\" one. Scope decides the price, not the label.\n- **Timeline and cost move together.** Weeks of work from designers, developers and\n  testers are the main thing you pay for.\n- **The top tier has no ceiling.** Marketplaces, fintech products, logistics platforms\n  and apps with large back offices can reach far beyond $20,000, into six figures and more.\n- **A range is not a promise.** A firm figure only comes after someone has reviewed your\n  features in detail, which is why a good agency will ask questions before pricing.",
+  "new": "## How much does it cost to build an app? The three common sizes\n\nThe table below shows the three common sizes of app projects. It is a map of the work, not a price list. It assumes one cross-platform codebase that serves both iOS and Android, a professional design and a backend where one is needed. Timelines are approximate and depend on scope.\n\n| Type of app | What makes it bigger | Approximate timeline | What it usually includes |\n| --- | --- | --- | --- |\n| Small app (basic app or MVP) | Number of screens, sign-in method, whether a backend is needed | 4-8 weeks | A few core screens, one main feature, simple sign-in, a basic or no backend, push notifications |\n| Medium app | Number of roles, integrations and the size of the admin dashboard | 2-4 months | User roles, payments, a richer interface, an admin dashboard, several integrations, analytics |\n| Large app or platform | User types, real-time features and security needs | 4+ months | Marketplaces, fintech, logistics, real-time features, multiple user types, advanced integrations, heavy back-office tooling, high security needs, AI features |\n\nA few points about reading this table:\n\n- **The sizes overlap on purpose.** A \"simple\" app with an unusual requirement can need\n  more work than a plain \"medium\" one. Scope decides the cost, not the label.\n- **Timeline and cost move together.** Weeks of work from designers, developers and\n  testers are the main thing you pay for.\n- **The largest size has no ceiling.** Marketplaces, fintech products, logistics platforms\n  and apps with large back offices can grow a lot with every user type and integration.\n- **An estimate is not a promise.** A firm figure only comes after someone has reviewed your\n  features in detail, which is why a serious agency will ask questions before pricing.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #3/#4 EN: price table replaced"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "which is why our ranges above assume\ncross-platform.",
+  "new": "which is why the table above assumes\ncross-platform.",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "A common rule of thumb is to budget around **15-20% of the original build cost per\nyear** for maintenance, small improvements and compatibility updates. This is a rule of\nthumb, not a fixed rate, and the right number depends on how active your product is.",
+  "new": "So set aside an annual budget for maintenance and updates and agree on it in writing. Its size depends on how active your product is and how many integrations it has.",
+  "reason": "Review A §6 #8: unsourced 15-20% figure"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "Projects aimed at the Egyptian market typically cost less than comparable projects aimed\nat the Gulf.",
+  "new": "Projects aimed at the Egyptian market typically have a smaller scope than comparable projects aimed\nat the Gulf.",
+  "reason": "Frame the gap as scope, not price"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "In practice, mobile app development cost in Egypt tends to sit toward the lower part of each range above, while app development cost in Saudi Arabia, the UAE and Kuwait more often sits toward the middle or upper part, mainly because of scope. We do not publish a fixed percentage gap because it varies per project.",
+  "new": "In practice, app projects aimed at Egypt usually have a smaller scope, while projects for Saudi Arabia, the UAE and Kuwait more often carry extra integrations and requirements; the difference comes mainly from scope. We do not publish a fixed percentage gap because it varies per project.",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "A small app in the $2,000-$7,000 range is often enough to launch, learn and\n   decide what to build next.",
+  "new": "A small app is often enough to launch, learn and\n   decide what to build next.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #5 EN"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "place yourself in one of the three ranges above",
+  "new": "place yourself in one of the three sizes above",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**How much does it cost to build an app?** For a cross-platform app on iOS and Android, a small app typically costs $2,000-$7,000, a medium app $7,000-$20,000, and a large app or platform $20,000 and up with no fixed ceiling. The real mobile app development cost depends on features, backend, integrations and design.",
+  "new": "**How much does it cost to build an app?** It depends on features, backend, integrations and design, so no single number fits every app. Write down your user types, core flows and must-have launch features, and ask for a quote with a written scope.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7 EN"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**What is the app development cost in Egypt?** Projects aimed at the Egyptian market usually land lower than comparable Gulf projects, so they tend to sit toward the lower part of the ranges above. The exact figure still depends on scope, so compare quotes on the same features.",
+  "new": "**What is the app development cost in Egypt?** Projects aimed at the Egyptian market usually have a smaller scope than comparable Gulf projects. The final price still depends on scope, so compare quotes on the same features.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7 EN"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**What is the app development cost in Saudi Arabia?** The same three ranges apply as a starting frame, but Saudi projects more often include extra integrations such as mada, Apple Pay, Tabby or Tamara, plus stricter security and Arabic RTL polish. That scope usually moves them toward the middle or upper part of a range.",
+  "new": "**What is the app development cost in Saudi Arabia?** The same factors apply, but Saudi projects more often include extra integrations such as mada, Apple Pay, Tabby or Tamara, plus stricter security and Arabic RTL polish, and that is usually what makes their scope larger.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #7 EN"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "which is why our ranges assume it.",
+  "new": "which is why the table above assumes it.",
+  "reason": "Refers to removed ranges"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "**Can I build an app for $2,000?** For a small, basic app, yes: a few screens, one main\nfeature and little or no backend. A focused MVP with more features usually lands higher in\nthe small range, nearer $7,000. Neither will cover a marketplace, a payment-heavy app or a large admin system.",
+  "new": "**Can I start with a small budget?** Yes, if you start with an MVP: a few screens and one main feature, with the rest moved to later phases. A small first version will not cover a marketplace, a payment-heavy app or a large admin system.",
+  "reason": "P0 brand rule: no prices/currency figures (review A §6) #6 EN: explicit $2,000 commitment"
+ },
+ {
+  "slug": "mobile-app-development-cost-egypt-gulf",
+  "field": "body",
+  "old": "Every mobile app development cost figure in this article is a planning range, and your project will have its own\nshape. Use our [app development cost calculator](/tools/project-cost-calculator) for a quick,\nno-obligation starting point based on your features, then [contact us](/contact) with\nyour idea and we will review the scope with you and give an honest view of cost and\ntimeline.",
+  "new": "Every project has its own shape, and a precise mobile app development cost only comes after your features are reviewed. [Contact us](/contact) with\nyour idea and we will review the scope with you and give an honest view of cost and\ntimeline.",
+  "reason": "Review A §6 #10: calculator link removed (calculator shows currency ranges; owner decision)"
+ },
+ {
+  "slug": "arabic-rtl-ux-mistakes",
+  "field": "body_ar",
+  "old": "نصمم ونبني منتجات عربية أولًا وثنائية اللغة، ونتولى تصميم واجهات المستخدم باللغة العربية\nRTL من البداية إلى النهاية، ومنها متجر [Original\nSoftware](/ar/projects/original-software) الذي بنيناه من البداية إلى النهاية. وإذا",
+  "new": "نصمم ونبني منتجات عربية أولًا وثنائية اللغة، ونتولى تصميم الواجهات العربية RTL وبناءها،\nومنها متجر [Original Software](/ar/projects/original-software). وتنطبق القواعد نفسها على\nالأنظمة الداخلية التي يستخدمها فريقك يوميًا، مثل [أنظمة ERP وCRM المخصصة](/ar/services/custom-software-development). وإذا",
+  "reason": "Language: «من البداية إلى النهاية» repeated twice in one sentence; commercial bridge to custom systems (review 7 #1, #2)"
+ },
+ {
+  "slug": "arabic-rtl-ux-mistakes",
+  "field": "body",
+  "old": "We design and build Arabic-first, bilingual products and handle Arabic RTL UX design\nend to end, such as the [Original\nSoftware](/projects/original-software) store we built end to end. If your Arabic",
+  "new": "We design and build Arabic-first, bilingual products and handle Arabic RTL UX design\nand build, such as the [Original Software](/projects/original-software) store. The same\nrules apply to the internal systems your team uses every day, such as [custom ERP and CRM\nsystems](/services/custom-software-development). If your Arabic",
+  "reason": "Language: 'end to end' repeated; commercial bridge to custom systems (review 7 #1, #2)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "title",
+  "old": "Flutter vs React Native in 2026: Which Is Better for Your App?",
+  "new": "Flutter vs React Native: Which Is Better for Your App?",
+  "reason": "SEO: drop the year, it dates the page (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "title_ar",
+  "old": "فلاتر أم رياكت نيتف (Flutter vs React Native) 2026: أيهما تختار؟",
+  "new": "فلاتر أم رياكت نيتف (Flutter vs React Native): أيهما تختار؟",
+  "reason": "SEO: drop the year (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "meta_title",
+  "old": "Flutter vs React Native 2026: Which to Choose?",
+  "new": "Flutter vs React Native: Which to Choose?",
+  "reason": "SEO: meta title recommended by review 8 #3 (41 chars)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "meta_title_ar",
+  "old": "فلاتر أم رياكت نيتف؟ Flutter vs React Native 2026",
+  "new": "فلاتر أم رياكت نيتف؟ Flutter vs React Native",
+  "reason": "SEO: meta title recommended by review 8 #3"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body_ar",
+  "old": "Native\nيتجاوز عدد مستخدميه النشطين 60,000 مستخدم وفق بيانات Google Play Console. ويعتمد",
+  "new": "Native\nتجاوز عدد تنزيلاته 100 ألف على Google Play. ويعتمد",
+  "reason": "Fact: internal active-user figure is not publicly verifiable; use the public Google Play download count shown on the project page (review 8 #1)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body",
+  "old": "Native that has more than 60,000 active users according to Google Play Console. It",
+  "new": "Native that has passed 100,000 downloads on Google Play. It",
+  "reason": "Fact: use the publicly visible download count (review 8 #1)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body_ar",
+  "old": "وهذا ينطبق على الإطارين. ولتقدير تقريبي لمشروعك، جرّب [حاسبة تكلفة\nالمشاريع](/ar/tools/project-cost-calculator) أو اقرأ دليلنا عن [تكلفة تطوير تطبيقات\nالجوال في مصر والخليج](/ar/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "وهذا ينطبق على الإطارين. ولمعرفة العوامل التي تحدد تكلفة مشروعك، اقرأ دليلنا عن [سعر عمل\nتطبيق موبايل في مصر والخليج](/ar/blog/mobile-app-development-cost-egypt-gulf). وأغلب تطبيقات\nالأعمال تحتاج إلى لوحة إدارة أو نظام خلفي يربطها بالطلبات والمخزون، وهنا تتركز خبرتنا في\n[الأنظمة المخصصة](/ar/services/custom-software-development).",
+  "reason": "Rule: calculator shows currency ranges, so stop sending readers there for a price; anchor matches the rewritten cost guide; commercial bridge (review 8 #4)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body",
+  "old": "building two separate native apps, and that is true for both frameworks. For a rough\nestimate of your own project, try our [project cost\ncalculator](/tools/project-cost-calculator) or read our guide to [mobile app\ndevelopment cost in Egypt and the Gulf](/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "building two separate native apps, and that is true for both frameworks. To see what\ndrives the cost of your own project, read our guide to [what drives mobile app\ndevelopment cost in Egypt and the Gulf](/blog/mobile-app-development-cost-egypt-gulf). Most\nbusiness apps also need an admin panel or a backend that connects them to orders and\nstock, and that is where our experience in [custom systems](/services/custom-software-development) is focused.",
+  "reason": "Rule: calculator shows currency ranges; commercial bridge (review 8 #4)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body_ar",
+  "old": "## أفضل إطار عمل لتطبيقات الجوال في 2026: الخلاصة بصراحة",
+  "new": "## أي إطار عمل تختار لتطبيق الجوال؟ الخلاصة بصراحة",
+  "reason": "SEO/rule: drop the year and the 'best' heading (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body_ar",
+  "old": "### ما أفضل إطار عمل لتطبيقات الجوال في 2026؟",
+  "new": "### ما أفضل إطار عمل لتطبيقات الجوال؟",
+  "reason": "SEO: drop the year from the FAQ question (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body",
+  "old": "## The best framework for a mobile app in 2026: the honest bottom line",
+  "new": "## Which framework should you pick for a mobile app? The honest bottom line",
+  "reason": "SEO/rule: drop the year and the 'best' heading (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body",
+  "old": "### What is the best framework for a mobile app in 2026?\n\nThere is no single best framework. Flutter and React Native are both strong choices\nthis year,",
+  "new": "### What is the best framework for a mobile app?\n\nThere is no single best framework. Flutter and React Native are both strong choices\ntoday,",
+  "reason": "SEO: drop the year from the FAQ (review 8 #3)"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body",
+  "old": "know well. Our [project cost calculator](/tools/project-cost-calculator) can help you\nestimate.",
+  "new": "know well. For an estimate based on your own scope, [tell us about your app](/contact).",
+  "reason": "Rule: the calculator shows currency ranges (owner decision pending), so the FAQ points to contact for a scoped estimate"
+ },
+ {
+  "slug": "flutter-vs-react-native",
+  "field": "body_ar",
+  "old": "الفريق. يمكنك تقدير تكلفة مشروعك عبر [حاسبة تكلفة المشاريع](/ar/tools/project-cost-calculator).",
+  "new": "الفريق. ولتقدير مبني على نطاق مشروعك، [احكِ لنا عن تطبيقك](/ar/contact).",
+  "reason": "Rule: the calculator shows currency ranges (owner decision pending), so the FAQ points to contact for a scoped estimate"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "- **ما القيود؟** موعد الإطلاق، ونطاق الميزانية، ومَن يملك قرار الموافقة في فريقك.\n",
+  "new": "- **ما القيود؟** موعد الإطلاق، ونطاق الميزانية، ومَن يملك قرار الموافقة في فريقك.\n\nوإذا كان المشروع نظامًا لإدارة الشركة، فاقرأ أولًا\n[ما الذي يحدد تكلفة نظام ERP أو CRM](/ar/blog/erp-crm-system-cost-small-business).\n",
+  "reason": "Internal link recommended by review 9 #5 (linkmap 34)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "## علامات تحذيرية في شركات البرمجة انتبه لها\n",
+  "new": "## 8. برنامج جاهز أم نظام مخصص؟ اسأل هذا السؤال قبل المقارنة\n\nقبل أن تقارن شركات البرمجة، تأكد أنك تحتاج إلى بناء أصلًا. فإذا كانت عملياتك معتادة\n(بيع ومخزون وحسابات بالطريقة الشائعة)، فقد يغطيها برنامج جاهز بقليل من الضبط. أما إذا\nكانت طريقة عملك نفسها ميزتك، أو كنت تبيع من أكثر من قناة بمخزون مشترك وخطوات خاصة، أو\nكان البرنامج الجاهز يحتاج إلى تخصيص كبير على أي حال، فالنظام المخصص يستحق النظر.\n\nوالشركة الجادة ستسألك عن ذلك قبل أن تعرض عليك البناء، وقد تنصحك ببرنامج جاهز إن كان\nيكفيك. اسألها:\n\n- ما الذي في عملياتنا لا يغطيه برنامج جاهز؟\n- هل يمكن البدء بوحدة واحدة (مثل الطلبات والمخزون أو متابعة العملاء) بدل نظام كامل؟\n- كيف سيرتبط النظام بما نستخدمه اليوم: المتجر وواتساب وبرنامج الحسابات؟\n- مَن يملك البيانات، وكيف نصدّرها لو غيّرنا الجهة لاحقًا؟\n\n## علامات تحذيرية في شركات البرمجة انتبه لها\n",
+  "reason": "Content: add the ready-made vs custom section other posts link to as that comparison (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "قيّم كل شركة وفق القائمة نفسها: فهم الأهداف، وأعمال مشابهة، وفريق واضح، ومنهجية مرئية،",
+  "new": "قيّم كل شركة وفق القائمة نفسها: التأكد من الحاجة إلى البناء أصلًا، وفهم الأهداف، وأعمال مشابهة، وفريق واضح، ومنهجية مرئية،",
+  "reason": "Summary list updated for the new section 8 (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "في هذه الجوانب السبعة كلها.",
+  "new": "في هذه الجوانب الثمانية كلها.",
+  "reason": "Summary count seven → eight after adding section 8 (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "الجوال](/ar/services/mobile-app-development)، وعلى الميزانيات المعتادة في دليل\n[تكلفة تطوير تطبيق جوال في مصر والخليج](/ar/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "الجوال](/ar/services/mobile-app-development)، وعلى العوامل التي تحدد التكلفة في دليل\n[سعر عمل تطبيق موبايل](/ar/blog/mobile-app-development-cost-egypt-gulf).",
+  "reason": "Link text no longer promises budgets once prices are removed from the target (review 9 #3)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "ضع العروض في جدول واحد وقيّم كل عرض وفق النقاط السبع في الخلاصة. وبعد ذلك استخدم\n[حاسبة تكلفة المشروع](/ar/tools/project-cost-calculator) لتقدير ما إذا كانت الأسعار\nالمعروضة منطقية.",
+  "new": "ضع العروض في جدول واحد وقيّم كل عرض وفق النقاط الثماني في الخلاصة. وبعد ذلك اطلب من كل\nشركة تفصيل السعر على مراحل، فالعرض الذي لا يُفصَّل لا يمكن مقارنته.",
+  "reason": "P0 site-level: calculator shows currency figures; replaced with phase breakdown advice; count eight (review 9 #4)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body_ar",
+  "old": "إذا كنت تبحث عن شركة تطوير مواقع وتطبيقات لعملاء في مصر أو السعودية أو\nالإمارات، فيمكنك",
+  "new": "إذا كنت تبحث عن شركة تطوير مواقع وتطبيقات وأنظمة، وجمهورك في مصر أو الخليج،\nفيمكنك",
+  "reason": "Wording could read as a claim about Etqan's clients (review 9 #6)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "- **What are your constraints?** Launch date, budget range, and who on your side makes\n  decisions.\n",
+  "new": "- **What are your constraints?** Launch date, budget range, and who on your side makes\n  decisions.\n\nIf the project is a system for running your company, first read\n[what determines the cost of an ERP or CRM system](/blog/erp-crm-system-cost-small-business).\n",
+  "reason": "Internal link recommended by review 9 #5 (linkmap 34)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "## Software development company red flags to watch for\n",
+  "new": "## 8. Ready-made software or a custom system? Ask this before comparing\n\nBefore you compare software companies, make sure you need something built at all. If your\noperations are standard (selling, stock and accounting done the usual way), ready-made\nsoftware with a little configuration may cover them. If the way you work is itself your\nadvantage, if you sell through several channels with shared stock and your own steps, or if\nready-made software would need heavy customisation anyway, a custom system is worth\nconsidering.\n\nA serious company will ask you about this before proposing a build, and may recommend\nready-made software if it is enough for you. Ask it:\n\n- What in our operations would ready-made software not cover?\n- Can we start with one module (such as orders and stock, or customer follow-up) instead\n  of a full system?\n- How will the system connect to what we use today: the store, WhatsApp and the\n  accounting software?\n- Who owns the data, and how do we export it if we change vendors later?\n\n## Software development company red flags to watch for\n",
+  "reason": "Content: add the ready-made vs custom section other posts link to as that comparison (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "score every company against the same checklist: goals understood, comparable work, a",
+  "new": "score every company against the same checklist: whether you need a build at all, goals understood, comparable work, a",
+  "reason": "Summary list updated for the new section 8 (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "rarely win on all seven.",
+  "new": "rarely win on all eight.",
+  "reason": "Summary count seven → eight (review 9 #1)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "and see typical budgets in our guide to [mobile app development cost in Egypt and the\nGulf](/blog/mobile-app-development-cost-egypt-gulf).",
+  "new": "and see what drives the cost in our guide to [mobile app development cost in Egypt and the\nGulf](/blog/mobile-app-development-cost-egypt-gulf).",
+  "reason": "Link text no longer promises budgets once prices are removed from the target (review 9 #3)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "It should cover goals understood, comparable work, a clear team, a visible process,\nfull ownership, support after launch and Arabic capability where it matters. Score\neach company on the same points, then use the [project cost\ncalculator](/tools/project-cost-calculator) to sanity-check the proposals you receive.",
+  "new": "It should cover whether you need a build at all, goals understood, comparable work, a\nclear team, a visible process, full ownership, support after launch and Arabic capability\nwhere it matters. Score each company on the same points, then ask each one to break its\nprice down by phase: a quote that is not broken down cannot be compared.",
+  "reason": "P0 site-level: calculator shows currency figures; replaced with phase breakdown advice (review 9 #4)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "body",
+  "old": "If you are planning a website, a web platform or a mobile app for customers in Egypt,\nSaudi Arabia or the UAE, feel free",
+  "new": "If you are planning a website, a web platform, a mobile app or a business system, and your\naudience is in Egypt or the Gulf, feel free",
+  "reason": "Wording could read as a claim about Etqan's clients (review 9 #6)"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "excerpt_ar",
+  "old": "قائمة تحقق عملية: الأهداف،",
+  "new": "قائمة تحقق عملية: الأهداف، وهل تحتاج برنامجًا جاهزًا أم نظامًا مخصصًا،",
+  "reason": "Excerpt reflects the new ready-made vs custom section"
+ },
+ {
+  "slug": "how-to-choose-a-software-development-company",
+  "field": "excerpt",
+  "old": "a buyer's checklist covering goals, real case studies,",
+  "new": "a buyer's checklist covering goals, ready-made vs custom, real case studies,",
+  "reason": "Excerpt reflects the new ready-made vs custom section"
+ }
+]
