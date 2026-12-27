@@ -1,0 +1,98 @@
+[
+ {
+  "id": "e958b535-0297-4af2-9272-99e253832c09",
+  "slug": "difference-between-erp-and-crm",
+  "field": "body_ar",
+  "old": "اقرا [CRM لشركة خدمات صغيرة](/ar/blog/crm-for-small-service-company)",
+  "new": "شوف [إزاي بنبني نظام CRM](/ar/services/crm-development)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "e958b535-0297-4af2-9272-99e253832c09",
+  "slug": "difference-between-erp-and-crm",
+  "field": "body",
+  "old": "read [CRM for a small service company](/blog/crm-for-small-service-company)",
+  "new": "see [how we build a custom CRM](/services/crm-development)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "ولو عايز تفهم إزاي الأنظمة بتكلم بعض أصلًا، اقرا [يعني إيه API وربط الأنظمة](/ar/blog/what-is-api-and-system-integration-simple-explanation).",
+  "new": "وتفاصيل الخدمة نفسها في صفحة [ربط المتجر بالمخزون والواتساب](/ar/services/store-inventory-whatsapp-integration).",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "To see how systems talk to each other in the first place, read [what an API is](/blog/what-is-api-and-system-integration-simple-explanation).",
+  "new": "The service itself is described in [store, inventory and WhatsApp integration](/services/store-inventory-whatsapp-integration).",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": " وعشان تعرف البوت يقدر يعمل إيه بالظبط، شوف [بوت حالة الطلب وحدوده](/ar/blog/whatsapp-order-status-bot-what-it-does-and-its-limits).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): drop the sentence; restore when the target is live"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": " For what a bot can and cannot do, see [the order-status bot and its limits](/blog/whatsapp-order-status-bot-what-it-does-and-its-limits).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): drop the sentence; restore when the target is live"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": " وللمرتجعات والشحن بالتفصيل، اقرا عن [تتبع الشحنات والمرتجعات](/ar/blog/order-tracking-and-returns-management-for-online-stores).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): drop the sentence; restore when the target is live"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": " For returns and shipping in detail, read about [shipment tracking and returns](/blog/order-tracking-and-returns-management-for-online-stores).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): drop the sentence; restore when the target is live"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body_ar",
+  "old": "شوف [ربط مخزون الفرع بالمتجر الأونلاين](/ar/blog/unify-online-and-branch-sales)",
+  "new": "شوف [نظام المخزون والمبيعات](/ar/services/inventory-sales-system)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "9cead559-3437-4fbd-9cde-59b515ac5fd3",
+  "slug": "connect-store-inventory-whatsapp-in-one-system",
+  "field": "body",
+  "old": "see [unifying branch and online stock](/blog/unify-online-and-branch-sales)",
+  "new": "see [our inventory and sales system](/services/inventory-sales-system)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "47f8bd8f-e025-467b-b29f-4d3e9d3ec033",
+  "slug": "what-is-erp-simple-explanation",
+  "field": "body_ar",
+  "old": "والطريقة بالتفصيل في [ابدأ بموديول واحد بدل نظام ضخم](/ar/blog/start-with-one-module-instead-of-a-huge-system).",
+  "new": "وطريقة الشغل موجودة في صفحة [تطوير أنظمة ERP](/ar/services/erp-system-development).",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "47f8bd8f-e025-467b-b29f-4d3e9d3ec033",
+  "slug": "what-is-erp-simple-explanation",
+  "field": "body",
+  "old": "More in [start with one module instead of a huge system](/blog/start-with-one-module-instead-of-a-huge-system).",
+  "new": "See [custom ERP development](/services/erp-system-development) for how we work.",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ }
+]

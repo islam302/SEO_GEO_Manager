@@ -1,0 +1,50 @@
+[
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body",
+  "old": "More on [following up quotations](/blog/quotations-sales-follow-up-in-one-system).",
+  "new": "A [custom CRM](/services/crm-development) can record the next step and its date for you.",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body",
+  "old": " One practical use is [summarizing customer chats inside a CRM](/blog/ai-customer-conversation-summary-inside-crm).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): sentence removed, no equivalent live page"
+ },
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body",
+  "old": "consider [a CRM for a small service company](/blog/crm-for-small-service-company)",
+  "new": "consider [a custom CRM](/services/crm-development)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body_ar",
+  "old": " وشرحنا [متابعة عروض الأسعار](/ar/blog/quotations-sales-follow-up-in-one-system) بالتفصيل في مقال لوحده.",
+  "new": " و[نظام CRM مخصص](/ar/services/crm-development) ممكن يسجل الخطوة الجاية وميعادها.",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ },
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body_ar",
+  "old": " ومن الاستخدامات العملية [تلخيص محادثات العملاء جوه الـCRM](/ar/blog/ai-customer-conversation-summary-inside-crm).",
+  "new": "",
+  "reason": "broken link (target article still scheduled, 404): sentence removed, no equivalent live page"
+ },
+ {
+  "id": "ed2cd211-4b41-42ca-a95f-71b79208f5ce",
+  "slug": "whatsapp-customers-getting-lost-follow-up",
+  "field": "body_ar",
+  "old": "فكر في [CRM مخصص لشركة الخدمات الصغيرة](/ar/blog/crm-for-small-service-company)",
+  "new": "فكر في [نظام CRM مخصص](/ar/services/crm-development)",
+  "reason": "broken link (target article still scheduled, 404): point to a live service page"
+ }
+]
