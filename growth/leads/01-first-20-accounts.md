@@ -485,3 +485,8 @@ Removed by owner decision (conflict of interest). Slot to be refilled in the nex
 |---|---|---|---|---|---|
 | 2026-12-21 | Maramzy | إيميل ahlan@maramzy.com | admin@etqanpp.com | اتبعت بموافقة إسلام | متابعة واحدة 2026-12-24 لو مفيش رد |
 | 2026-12-21 | MIDO's For Distribution | إيميل contactus@midos-eg.com | admin@etqanpp.com | اتبعت بموافقة إسلام | متابعة واحدة 2026-12-24 لو مفيش رد |
+| 2026-12-27 | ForeFront | إيميل info@forefronteg.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
+| 2026-12-27 | Jude Benhalim | إيميل info@judebenhalim.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:15 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
+| 2026-12-27 | Chehab Egypt | إيميل info@chehabegypt.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:30 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
+| 2026-12-27 | Electro Power (Epemall) | إيميل sales@epemall.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:45 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
+| 2026-12-27 | Some Skin Care | إيميل Egypt@thesomeshop.com (إنجليزي) | admin@etqanpp.com | اتبعت 8:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
