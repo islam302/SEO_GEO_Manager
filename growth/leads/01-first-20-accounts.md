@@ -490,3 +490,5 @@ Removed by owner decision (conflict of interest). Slot to be refilled in the nex
 | 2026-12-27 | Chehab Egypt | إيميل info@chehabegypt.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:30 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
 | 2026-12-27 | Electro Power (Epemall) | إيميل sales@epemall.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:45 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
 | 2026-12-27 | Some Skin Care | إيميل Egypt@thesomeshop.com (إنجليزي) | admin@etqanpp.com | اتبعت 8:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
+| 2026-12-28 | Living In Interiors | إيميل info@livingin.com (إنجليزي) | admin@etqanpp.com | مجدول 7:45 الصبح بموافقة إسلام | متابعة واحدة 2026-12-31 لو مفيش رد |
+| 2026-12-28 | Top Laser | إيميل info@toplaser-eg.com (إنجليزي) | admin@etqanpp.com | مجدول 8:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-31 لو مفيش رد |
