@@ -492,3 +492,14 @@ Removed by owner decision (conflict of interest). Slot to be refilled in the nex
 | 2026-12-27 | Some Skin Care | إيميل Egypt@thesomeshop.com (إنجليزي) | admin@etqanpp.com | اتبعت 8:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-30 لو مفيش رد |
 | 2026-12-28 | Living In Interiors | إيميل info@livingin.com (إنجليزي) | admin@etqanpp.com | اتبعت 7:45 الصبح بموافقة إسلام | متابعة واحدة 2026-12-31 لو مفيش رد |
 | 2026-12-28 | Top Laser | إيميل info@toplaser-eg.com (إنجليزي) | admin@etqanpp.com | اتبعت 8:00 الصبح بموافقة إسلام | متابعة واحدة 2026-12-31 لو مفيش رد |
+| 2026-12-30 | Feathers | إيميل info@featherswholesale.com (إنجليزي) | admin@etqanpp.com | مجدول 7:00 الصبح بموافقة إسلام | متابعة واحدة 2027-01-03 لو مفيش رد |
+| 2026-12-30 | ForeFront | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:10 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-30 | Jude Benhalim | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:20 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-30 | Chehab Egypt | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:30 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-30 | Electro Power (Epemall) | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:40 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-30 | Some Skin Care | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:50 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-30 | Maramzy | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 8:00 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-31 | RESET by EO (السعودية) | إيميل Eo@eogroup.info (إنجليزي) | admin@etqanpp.com | مجدول 7:00 الصبح بموافقة إسلام | متابعة واحدة 2027-01-04 لو مفيش رد |
+| 2026-12-31 | MIDO's For Distribution | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:30 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-31 | Living In Interiors | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 7:45 الصبح بموافقة إسلام | آخر متابعة |
+| 2026-12-31 | Top Laser | رد على نفس الثريد | admin@etqanpp.com | متابعة مجدولة 8:00 الصبح بموافقة إسلام | آخر متابعة |
